@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 11 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 11,
- "to": 63,
+ "to": 64,
  "rows": [
   {
    "id": "radianmodel1",
@@ -8948,10 +8948,10 @@
    "maker": "Extar",
    "model": "EP9",
    "chambering": "9mm",
-   "category": "Semi-auto rifle",
+   "category": "Semi-auto pistol",
    "family": "EXTAR",
    "tier": 3,
-   "group": "Rifles",
+   "group": "Pistols",
    "chamberings": [
     "9mm"
    ],
@@ -23226,10 +23226,10 @@
    "maker": "CZ",
    "model": "BREN 2Ms Pistol",
    "chambering": "5.56/7.62x39",
-   "category": "Semi-auto rifle",
+   "category": "Semi-auto pistol",
    "family": "BREN2",
    "tier": 3,
-   "group": "Rifles",
+   "group": "Pistols",
    "chamberings": [
     "5.56 / .223",
     "7.62x39"
@@ -26028,6 +26028,89 @@
    "cal": "{\"chs\":[\"5.56 / .223\",\".22-250\",\".300 Win Mag\",\"6.5 Creedmoor\",\"6.5 PRC\",\"7mm-08\"]}",
    "calSha256": "339be9383558e11b3da00d327d24df138970fe5a8dc4de44f1c0a16c4ff4ffcd",
    "calV": 63
+  },
+  {
+   "id": "tikkat3xforest",
+   "maker": "Tikka",
+   "model": "T3x Forest",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "BOLT-TIKKA",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".222 Rem",
+    ".22-250",
+    ".243 Win",
+    ".270 Win",
+    ".270 WSM",
+    ".300 Win Mag",
+    ".300 WSM",
+    ".308 Win",
+    ".30-06",
+    "6.5 Creedmoor",
+    "6.5x55 SE",
+    "7mm-08",
+    "7mm Rem Mag"
+   ],
+   "guide": true,
+   "guideId": "tikkat3xforest",
+   "guideSha256": "16078358f47ea006012c158e402e14210b09346917752cc9c8c841f64f36f32e",
+   "cal": "{\"chs\":[\".222 Rem\",\".22-250\",\".243 Win\",\".270 Win\",\".270 WSM\",\".300 Win Mag\",\".300 WSM\",\".308 Win\",\".30-06\",\"6.5 Creedmoor\",\"6.5x55 SE\",\"7mm-08\",\"7mm Rem Mag\"]}",
+   "calSha256": "4ae135f547c4582fcadcf4bb4ba2d4615a0b0f0a9a6813835213aa9938d65889",
+   "calV": 64
+  },
+  {
+   "id": "tikkat3xhunter",
+   "maker": "Tikka",
+   "model": "T3x Hunter",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "BOLT-TIKKA",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223",
+    ".243 Win",
+    ".270 Win",
+    ".300 Win Mag",
+    ".308 Win",
+    ".30-06",
+    ".350 Legend",
+    "6.5 Creedmoor",
+    "6.5x55 SE",
+    "7mm PRC",
+    "7mm-08",
+    "7mm Rem Mag"
+   ],
+   "guide": true,
+   "guideId": "tikkat3xhunter",
+   "guideSha256": "c74d85a3e206cef0f234525691a81620110a48837646f003e826a815d89bc842",
+   "cal": "{\"chs\":[\"5.56 / .223\",\".243 Win\",\".270 Win\",\".300 Win Mag\",\".308 Win\",\".30-06\",\".350 Legend\",\"6.5 Creedmoor\",\"6.5x55 SE\",\"7mm PRC\",\"7mm-08\",\"7mm Rem Mag\"]}",
+   "calSha256": "3695e348b21ad8c2b2efe59c78375d3066369336676a45dcac0e53eb5e36fdd9",
+   "calV": 64
+  },
+  {
+   "id": "tikkat3xsporter",
+   "maker": "Tikka",
+   "model": "T3x Sporter",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "BOLT-TIKKA",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223",
+    ".308 Win",
+    "6.5 Creedmoor",
+    "6.5x55 SE"
+   ],
+   "guide": true,
+   "guideId": "tikkat3xsporter",
+   "guideSha256": "398ae82bdcdfe0ed6b065857757b5af54e36772316f784f736a1790aeb8849a5",
+   "cal": "{\"chs\":[\"5.56 / .223\",\".308 Win\",\"6.5 Creedmoor\",\"6.5x55 SE\"]}",
+   "calSha256": "63249216d40ff7024b1383b4d4a430c895f9ab33ac0c9788d2e68a9c03d1f35b",
+   "calV": 64
   }
  ],
  "removed": [
