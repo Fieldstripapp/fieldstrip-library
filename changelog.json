@@ -2,6 +2,36 @@
  "_doc": "One entry per published index version, newest first. `added` is the row ids whose guide first appeared at that version, so a client holding version N can ask for everything since N without a redesign.",
  "versions": [
   {
+   "version": 63,
+   "publishedAt": "2026-11-29",
+   "appCommit": "1604bec09c0a95014d35f10b3addb0c2020458e7",
+   "counts": {
+    "catalogRows": 1311,
+    "guides": 1278,
+    "plates": 0
+   },
+   "added": [
+    "tikkat3xacegame",
+    "tikkat3xarctic",
+    "tikkat3xcompacttacticalrifle",
+    "tikkat3xlaminatedstainless",
+    "tikkat3xsuperlite",
+    "tikkat3xvarmint"
+   ],
+   "changed": [],
+   "removed": [],
+   "platesAdded": [],
+   "rowsChanged": [
+    "tikkat3xacegame",
+    "tikkat3xarctic",
+    "tikkat3xcompacttacticalrifle",
+    "tikkat3xlaminatedstainless",
+    "tikkat3xsuperlite",
+    "tikkat3xvarmint"
+   ],
+   "rowsRemoved": []
+  },
+  {
    "version": 62,
    "publishedAt": "2026-11-29",
    "appCommit": "1bea7bd2058aebf82e992a778ffdf028148a8c45",
