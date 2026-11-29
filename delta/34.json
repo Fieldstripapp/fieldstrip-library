@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 34 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 34,
- "to": 61,
+ "to": 62,
  "rows": [
   {
    "id": "feinwerkbauaw93",
@@ -4061,6 +4061,27 @@
    "calV": 34
   },
   {
+   "id": "alchemycustomweaponryblackarmy1911",
+   "maker": "Alchemy Custom Weaponry",
+   "model": "Black Army 1911",
+   "chambering": "—",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ALCHEMYCUS-BLACKARMY1911",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".45 ACP",
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "alchemycustomweaponryblackarmy1911",
+   "guideSha256": "33d2c810f04ca22779611a940e0c98812395bbeb4181db715eb792fd44942266",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".45 ACP\",\"9mm\"]}",
+   "calSha256": "c4695fb564f026baed457802b65bb9e2e45281e458544081cbb6d1c710c0365a",
+   "calV": 34
+  },
+  {
    "id": "sigsauermcxrattler",
    "maker": "SIG Sauer",
    "model": "MCX Rattler",
@@ -5798,6 +5819,46 @@
    "cal": "{\"rl\":[\"9mm\",\".45 ACP\",\"5.56 / .223\",\".308 Win\"],\"rc\":{\"9mm\":\"Not Pistol Rated\",\".45 ACP\":\"Not Pistol Rated\"}}",
    "calSha256": "0c9fbb38423f1f668a8d8aa8dadc9f8cb3a11e82bae30b9658133cf9566a0316",
    "calV": 59
+  },
+  {
+   "id": "rostmartinrm1c",
+   "maker": "Rost Martin",
+   "model": "RM1C",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ROSTMARTIN-RM1C",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "rostmartinrm1c",
+   "guideSha256": "0ec0c94477a5da7f76818f206951c7209761207c70de36acd0502f515c5937b1",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "calV": 62
+  },
+  {
+   "id": "rostmartinrm1s",
+   "maker": "Rost Martin",
+   "model": "RM1S",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ROSTMARTIN-RM1S",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "rostmartinrm1s",
+   "guideSha256": "81dd100bdebe1fafc368431611dd29246316d4bd127d25e27a78164b428e1895",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "calV": 62
   }
  ],
  "removed": []
