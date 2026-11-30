@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 40 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 40,
- "to": 67,
+ "to": 68,
  "rows": [
   {
    "id": "griffinarmamentduallok5am",
@@ -324,6 +324,25 @@
    "guideSha256": "7122f903b372ea0f12daef94d78e5f35c058bd63b82b413611ab68bb4a5ddc70",
    "cal": "{\"chs\":[\"9mm\"]}",
    "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "calV": 38
+  },
+  {
+   "id": "smithwessonmodel1917classic",
+   "maker": "Smith & Wesson",
+   "model": "Model 1917 Classic",
+   "chambering": ".45 ACP",
+   "category": "Revolver",
+   "family": "NEW-SMITHWESSO-MODEL1917CLASS",
+   "tier": 3,
+   "group": "Revolvers",
+   "chamberings": [
+    ".45 ACP"
+   ],
+   "guide": true,
+   "guideId": "smithwessonmodel1917classic",
+   "guideSha256": "a10fbf2ac82ecca42c5656415842267c0a178e2a87cc3f4eb43fd78187d3d6ab",
+   "cal": "{\"chs\":[\".45 ACP\"]}",
+   "calSha256": "effdc7f0f05c128ab4808095f2d27f957f4d35d6e79c90e415c96d45f958fae6",
    "calV": 38
   },
   {

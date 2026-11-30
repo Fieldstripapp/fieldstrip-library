@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 62 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 62,
- "to": 67,
+ "to": 68,
  "rows": [
   {
    "id": "extarep9",
@@ -41,6 +41,25 @@
    "cal": "{\"chs\":[\"5.56 / .223\",\"7.62x39\"]}",
    "calSha256": "dc1f58e1038851807b1ba81e16c8f48ba56bb675a7139987ff664fbd0c5b6c59",
    "calV": 34
+  },
+  {
+   "id": "smithwessonmodel1917classic",
+   "maker": "Smith & Wesson",
+   "model": "Model 1917 Classic",
+   "chambering": ".45 ACP",
+   "category": "Revolver",
+   "family": "NEW-SMITHWESSO-MODEL1917CLASS",
+   "tier": 3,
+   "group": "Revolvers",
+   "chamberings": [
+    ".45 ACP"
+   ],
+   "guide": true,
+   "guideId": "smithwessonmodel1917classic",
+   "guideSha256": "a10fbf2ac82ecca42c5656415842267c0a178e2a87cc3f4eb43fd78187d3d6ab",
+   "cal": "{\"chs\":[\".45 ACP\"]}",
+   "calSha256": "effdc7f0f05c128ab4808095f2d27f957f4d35d6e79c90e415c96d45f958fae6",
+   "calV": 38
   },
   {
    "id": "tunacans556s",

@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 7 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 7,
- "to": 67,
+ "to": 68,
  "rows": [
   {
    "id": "radianmodel1",
@@ -24652,8 +24652,7 @@
    ],
    "guide": true,
    "guideId": "smithwessonmodel1917classic",
-   "guideSha256": "963cdf1cd7c90991d719e81c70a603d48b4bb928f1151307693d9c8356917ab6",
-   "bestPractices": true,
+   "guideSha256": "a10fbf2ac82ecca42c5656415842267c0a178e2a87cc3f4eb43fd78187d3d6ab",
    "cal": "{\"chs\":[\".45 ACP\"]}",
    "calSha256": "effdc7f0f05c128ab4808095f2d27f957f4d35d6e79c90e415c96d45f958fae6",
    "calV": 38

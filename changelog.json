@@ -2,6 +2,26 @@
  "_doc": "One entry per published index version, newest first. `added` is the row ids whose guide first appeared at that version, so a client holding version N can ask for everything since N without a redesign.",
  "versions": [
   {
+   "version": 68,
+   "publishedAt": "2026-11-29",
+   "appCommit": "f5db7bc3806bda8699a8789387e06cfcaca47f35",
+   "counts": {
+    "catalogRows": 1321,
+    "guides": 1288,
+    "plates": 0
+   },
+   "added": [],
+   "changed": [
+    "smithwessonmodel1917classic"
+   ],
+   "removed": [],
+   "platesAdded": [],
+   "rowsChanged": [
+    "smithwessonmodel1917classic"
+   ],
+   "rowsRemoved": []
+  },
+  {
    "version": 67,
    "publishedAt": "2026-11-29",
    "appCommit": "6237319a495c0cec133a51f98a15df1b5ad560cc",
