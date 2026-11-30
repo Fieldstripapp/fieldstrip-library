@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 54 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 54,
- "to": 65,
+ "to": 66,
  "rows": [
   {
    "id": "griffinarmamentduallok5am",
@@ -1025,6 +1025,60 @@
    "cal": "{\"rl\":[\"9mm\",\".380 ACP\",\"Subsonic .357\",\".300 BLK\"],\"rc\":{\".300 BLK\":\"Semi-Auto & Bolt-Action Only\"}}",
    "calSha256": "777365d2b04b912d1b4ccddf8c0b1ec8695f068105cfac6aa96fb0452eeaed9f",
    "calV": 65
+  },
+  {
+   "id": "tunacansfat9s",
+   "maker": "Tuna Cans",
+   "model": "FAT9 S",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "tunacansfat9s",
+   "guideSha256": "03285f147a8ef7f4863d0bf60457589132f85e2ff70137994f7ec7eb0f404905",
+   "bestPractices": true,
+   "cal": "{\"rl\":[\"9mm\",\".380 ACP\",\"Subsonic .357\",\".300 BLK\"],\"rc\":{\".300 BLK\":\"Semi-Auto & Bolt-Action Only\"}}",
+   "calSha256": "777365d2b04b912d1b4ccddf8c0b1ec8695f068105cfac6aa96fb0452eeaed9f",
+   "calV": 66
+  },
+  {
+   "id": "tunacansfat9l",
+   "maker": "Tuna Cans",
+   "model": "FAT9 L",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "tunacansfat9l",
+   "guideSha256": "751862cd71ba95c5a3979427c936fd2d4012dd7a323ad3e04c68f4dbb0fce675",
+   "bestPractices": true,
+   "cal": "{\"rl\":[\"9mm\",\".380 ACP\",\"Subsonic .357\",\".300 BLK\"],\"rc\":{\".300 BLK\":\"Semi-Auto & Bolt-Action Only\"}}",
+   "calSha256": "777365d2b04b912d1b4ccddf8c0b1ec8695f068105cfac6aa96fb0452eeaed9f",
+   "calV": 66
+  },
+  {
+   "id": "tunacansfat9xl",
+   "maker": "Tuna Cans",
+   "model": "FAT9 XL",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "tunacansfat9xl",
+   "guideSha256": "3e9439d6dc9860d678e912a3317fbbc076b256f6aea71faba31ddc4d98dd72a8",
+   "bestPractices": true,
+   "cal": "{\"rl\":[\"9mm\",\".380 ACP\",\"Subsonic .357\",\".300 BLK\"],\"rc\":{\".300 BLK\":\"Semi-Auto & Bolt-Action Only\"}}",
+   "calSha256": "777365d2b04b912d1b4ccddf8c0b1ec8695f068105cfac6aa96fb0452eeaed9f",
+   "calV": 66
   }
  ],
  "removed": []
