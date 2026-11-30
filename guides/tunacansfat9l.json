@@ -4,7 +4,7 @@
  "model": "FAT9 L",
  "sourcedFrom": "Silencer Cleaning Instructions — ABSENT — the page prints no revision, date or edition line (read 2026-11-29) (ABSENT — no year is printed on the page; fetched 2026-11-29)",
  "sourceSha256": "3f72eb6199106af23666db9543b5390629a291262faab1420f851b3c3e4b03a2",
- "cleanIntro": "This guide follows Tuna Cans' own Silencer Cleaning Instructions page, which covers every Tuna Cans silencer by its metal, not by model. This can's own product page says it is 7075 aluminum (\"Material: Aero-grade 7075 aluminum\"), so this guide uses the page's rules for every can, its 7075 aluminum section and its storage practices. The product page does not say the can is serviceable, so this guide opens nothing: the wipe-down, the oil and storage, and no take-apart.",
+ "cleanIntro": "This guide follows Tuna Cans' own Silencer Cleaning Instructions page, which covers every Tuna Cans silencer by its metal, not by model. This can's own product page says it is 7075 aluminum (\"Material: Aero-grade 7075 aluminum\"), so this guide uses the page's rules for every can, its 7075 aluminum section and its storage practices. The product page says the can is modular (Tuna Cans files it under \"Modular Silencers.\"), so DEEP CLEAN carries the aluminum section's own take-apart soak — the page prints no take-apart sequence, and none is invented here.",
  "steps": [
   {
    "phase": "Clear",
@@ -21,8 +21,9 @@
   {
    "phase": "Strip",
    "title": "Off the host",
-   "action": "With the host clear and the can cool, turn the can off its mount by hand, holding the can itself rather than the host's handguard. That is the whole strip: this guide opens nothing, because Tuna Cans' product page for this can does not say it is serviceable.",
-   "box": "none"
+   "action": "With the host clear and the can cool, turn the can off its mount by hand, holding the can itself rather than the host's handguard. That is all the field strip there is; opening the can is Deep Clean.",
+   "box": "none",
+   "branch": true
   },
   {
    "phase": "Clean",
@@ -113,7 +114,96 @@
    "cite": "Silencer Cleaning Instructions — ABSENT — the page prints no revision, date or edition line (read 2026-11-29) — Tuna Cans, Silencer Cleaning Instructions (tuna-cans.com) — Storage Practices (Critical for Appearance)"
   }
  ],
- "deepAbsentReason": "TUNA CANS PUBLISHES NO TAKE-APART FOR THIS CAN. Its cleaning page says only \"Disassemble (if serviceable)\" for stainless and \"Disassemble carefully\" for aluminum, and prints no sequence for either; and this can's own product page (https://tuna-cans.com/product/fat9-l-9mm-silencer-9-baffle-affordable-silencer/) does not say it is serviceable. So this guide opens nothing and authors no soak: a take-apart written here would be invention. Fouling inside it, a rattle, a strike or a can that will not come apart goes to Tuna Cans.",
+ "deepSteps": [
+  {
+   "phase": "Deep",
+   "title": "Take it apart carefully — Tuna Cans prints no sequence for it",
+   "action": "Tuna Cans builds this can modular, and its cleaning page says to take an aluminum can apart carefully before the soak. The page publishes no take-apart sequence, so this guide gives none: take it apart by hand, gently, the way it was built, and lay the parts out in the order they came off. Raw aluminum marks easily, so no tools on the tube or the baffles.",
+   "box": "none",
+   "quote": "Disassemble carefully",
+   "cite": "Silencer Cleaning Instructions — ABSENT — the page prints no revision, date or edition line (read 2026-11-29) — Tuna Cans, Silencer Cleaning Instructions (tuna-cans.com) — Raw 7075 Aluminum Silencer Cleaning Instructions"
+  },
+  {
+   "phase": "Deep",
+   "title": "Soak the parts 15 to 30 minutes — no longer",
+   "action": "The parts go into the soak for fifteen to thirty minutes, and thirty is the most. Aluminum is soft and oxidizes, so set a timer rather than leaving it to soak while you do something else.",
+   "box": "none",
+   "quote": "Soak 15–30 minutes MAX in:",
+   "cite": "Silencer Cleaning Instructions — ABSENT — the page prints no revision, date or edition line (read 2026-11-29) — Tuna Cans, Silencer Cleaning Instructions (tuna-cans.com) — Raw 7075 Aluminum Silencer Cleaning Instructions"
+  },
+  {
+   "phase": "Deep",
+   "title": "Warm water and mild dish soap",
+   "action": "The soak is warm water with a little mild dish soap in it. Nothing stronger is needed for this metal.",
+   "box": "none",
+   "quote": "Warm water + mild dish soap",
+   "cite": "Silencer Cleaning Instructions — ABSENT — the page prints no revision, date or edition line (read 2026-11-29) — Tuna Cans, Silencer Cleaning Instructions (tuna-cans.com) — Raw 7075 Aluminum Silencer Cleaning Instructions"
+  },
+  {
+   "phase": "Deep",
+   "title": "Or a suppressor cleaner that says it is safe for aluminum",
+   "action": "If you use a suppressor cleaner instead, it must be one sold as safe for aluminum. A cleaner made for steel cans can stain or eat into raw 7075.",
+   "box": "none",
+   "quote": "OR aluminum-safe suppressor cleaner",
+   "cite": "Silencer Cleaning Instructions — ABSENT — the page prints no revision, date or edition line (read 2026-11-29) — Tuna Cans, Silencer Cleaning Instructions (tuna-cans.com) — Raw 7075 Aluminum Silencer Cleaning Instructions"
+  },
+  {
+   "phase": "Deep",
+   "title": "Nylon brush, gentle pressure",
+   "action": "Work the loosened carbon off with a nylon brush and a light hand. No steel, no bronze, and no bearing down: the metal scratches before the carbon gives.",
+   "box": "none",
+   "quote": "Nylon brush only — gentle pressure",
+   "cite": "Silencer Cleaning Instructions — ABSENT — the page prints no revision, date or edition line (read 2026-11-29) — Tuna Cans, Silencer Cleaning Instructions (tuna-cans.com) — Raw 7075 Aluminum Silencer Cleaning Instructions"
+  },
+  {
+   "phase": "Deep",
+   "title": "Rinse it thoroughly",
+   "action": "Rinse every part thoroughly so no soap or cleaner is left on it or trapped between the baffles.",
+   "box": "none",
+   "quote": "Rinse thoroughly",
+   "cite": "Silencer Cleaning Instructions — ABSENT — the page prints no revision, date or edition line (read 2026-11-29) — Tuna Cans, Silencer Cleaning Instructions (tuna-cans.com) — Raw 7075 Aluminum Silencer Cleaning Instructions"
+  },
+  {
+   "phase": "Deep",
+   "title": "Dry it straight away",
+   "action": "Dry every part immediately: blow it off with compressed air, then let it air-dry the rest of the way. Water left standing on raw aluminum is what stains it.",
+   "box": "none",
+   "quote": "Dry immediately (compressed air + air drying)",
+   "cite": "Silencer Cleaning Instructions — ABSENT — the page prints no revision, date or edition line (read 2026-11-29) — Tuna Cans, Silencer Cleaning Instructions (tuna-cans.com) — Raw 7075 Aluminum Silencer Cleaning Instructions"
+  },
+  {
+   "phase": "Deep",
+   "title": "A very thin protective oil layer",
+   "action": "Before it goes back together, a very thin layer of protective oil on the parts. Thin is the point: a film you cannot see, not a coat that collects dust.",
+   "box": "none",
+   "quote": "Apply very thin protective oil layer",
+   "cite": "Silencer Cleaning Instructions — ABSENT — the page prints no revision, date or edition line (read 2026-11-29) — Tuna Cans, Silencer Cleaning Instructions (tuna-cans.com) — Raw 7075 Aluminum Silencer Cleaning Instructions"
+  },
+  {
+   "phase": "Deep",
+   "title": "⛔ Never soak it overnight",
+   "action": "However dirty it is, the soak ends at thirty minutes. An overnight soak is the one way to ruin this can at the sink.",
+   "box": "limit",
+   "quote": "Never soak overnight",
+   "cite": "Silencer Cleaning Instructions — ABSENT — the page prints no revision, date or edition line (read 2026-11-29) — Tuna Cans, Silencer Cleaning Instructions (tuna-cans.com) — Raw 7075 Aluminum Silencer Cleaning Instructions"
+  },
+  {
+   "phase": "Deep",
+   "title": "⛔ Never in an ultrasonic cleaner",
+   "action": "Not the tube and not the baffles: no ultrasonic tank for any part of an aluminum can.",
+   "box": "limit",
+   "quote": "Never ultrasonic clean",
+   "cite": "Silencer Cleaning Instructions — ABSENT — the page prints no revision, date or edition line (read 2026-11-29) — Tuna Cans, Silencer Cleaning Instructions (tuna-cans.com) — Raw 7075 Aluminum Silencer Cleaning Instructions"
+  },
+  {
+   "phase": "Deep",
+   "title": "⛔ No ammonia or acid in anything that touches it",
+   "action": "Read the label of anything you soak or wipe it with. Ammonia and acidic cleaners are out for this metal.",
+   "box": "limit",
+   "quote": "Never use ammonia or acidic cleaners",
+   "cite": "Silencer Cleaning Instructions — ABSENT — the page prints no revision, date or edition line (read 2026-11-29) — Tuna Cans, Silencer Cleaning Instructions (tuna-cans.com) — Raw 7075 Aluminum Silencer Cleaning Instructions"
+  }
+ ],
  "cleaning": [
   {
    "name": "WHAT TOUCHES IT",
@@ -175,7 +265,8 @@
   ]
  },
  "reassembly": [
-  "Nothing to reassemble — the can was not opened.",
+  "Tuna Cans' page prints no reassembly sequence. Put the can back together the way it came apart, by hand and gently, with its very thin film of oil on.",
+  "If any part will not go back together smoothly, stop and ask Tuna Cans before the can goes back on a barrel.",
   "Back on its mount by hand, the host still clear."
  ],
  "fncheck": "With the host still clear, the can goes back on by hand and is snug on its mount. Look through it from the back with the host pointed safely and confirm the bore is clear and the can sits straight. If anything looks off-centre, or the can rattles, it does not get fired: it goes to Tuna Cans."

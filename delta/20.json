@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 20 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 20,
- "to": 68,
+ "to": 69,
  "rows": [
   {
    "id": "radianmodel1",
@@ -26122,7 +26122,7 @@
    "chamberings": [],
    "guide": true,
    "guideId": "tunacansorca9s",
-   "guideSha256": "b543b4cc24d1a196c1ce7e58cc2b508b181fb6cd62b134c7a925e9d536872a1f",
+   "guideSha256": "8177c0404dbfdfb35374be14f0d9a043b0f856fb25126673dd8a6152930cda0a",
    "cal": "{\"rl\":[\"9mm\",\".380 ACP\",\"Subsonic .357\",\".300 BLK\"],\"rc\":{\".300 BLK\":\"Semi-Auto & Bolt-Action Only\"}}",
    "calSha256": "777365d2b04b912d1b4ccddf8c0b1ec8695f068105cfac6aa96fb0452eeaed9f",
    "calV": 65
@@ -26139,7 +26139,7 @@
    "chamberings": [],
    "guide": true,
    "guideId": "tunacansorca9m",
-   "guideSha256": "a732fe263dc0b98460db9b2f54480b04e7f95a8c8cef344d98d5e3216527f130",
+   "guideSha256": "b4ea1629da84f253fef17ee7779c02f6b9ef214ce92655e59b76d8782a6dda1b",
    "cal": "{\"rl\":[\"9mm\",\".380 ACP\",\"Subsonic .357\",\".300 BLK\"],\"rc\":{\".300 BLK\":\"Semi-Auto & Bolt-Action Only\"}}",
    "calSha256": "777365d2b04b912d1b4ccddf8c0b1ec8695f068105cfac6aa96fb0452eeaed9f",
    "calV": 65
@@ -26156,7 +26156,7 @@
    "chamberings": [],
    "guide": true,
    "guideId": "tunacansorca9l",
-   "guideSha256": "3ec8a46207859efe73a973c10cb1f598d893c85a2d370fd7cd3d6defd72e34a0",
+   "guideSha256": "e6701b2e0893f7636a1edca2e05cdf313fb9f758a4077a028994bf28b5deb560",
    "cal": "{\"rl\":[\"9mm\",\".380 ACP\",\"Subsonic .357\",\".300 BLK\"],\"rc\":{\".300 BLK\":\"Semi-Auto & Bolt-Action Only\"}}",
    "calSha256": "777365d2b04b912d1b4ccddf8c0b1ec8695f068105cfac6aa96fb0452eeaed9f",
    "calV": 65
@@ -26173,7 +26173,7 @@
    "chamberings": [],
    "guide": true,
    "guideId": "tunacansorca9xl",
-   "guideSha256": "5422ebbc98b6af0cd8d816098da8152b8a60e7f0afceff8e0e9428dddcd61dff",
+   "guideSha256": "24c3daad3a626386e0b893e3fa3eb905b40c5d0c331cd47b2ce0e6de80a6a39c",
    "cal": "{\"rl\":[\"9mm\",\".380 ACP\",\"Subsonic .357\",\".300 BLK\"],\"rc\":{\".300 BLK\":\"Semi-Auto & Bolt-Action Only\"}}",
    "calSha256": "777365d2b04b912d1b4ccddf8c0b1ec8695f068105cfac6aa96fb0452eeaed9f",
    "calV": 65
@@ -26190,7 +26190,7 @@
    "chamberings": [],
    "guide": true,
    "guideId": "tunacansfat9s",
-   "guideSha256": "3603e1ba2fb0d9243107ed78d668f20d19c216f58e6e6028fabe08edeef2d1ec",
+   "guideSha256": "82ef7b99f0d8faeb403ce728bc68174e41675a7dff4e4d44f1c876e577440eb7",
    "cal": "{\"rl\":[\"9mm\",\".380 ACP\",\"Subsonic .357\",\".300 BLK\"],\"rc\":{\".300 BLK\":\"Semi-Auto & Bolt-Action Only\"}}",
    "calSha256": "777365d2b04b912d1b4ccddf8c0b1ec8695f068105cfac6aa96fb0452eeaed9f",
    "calV": 66
@@ -26207,7 +26207,7 @@
    "chamberings": [],
    "guide": true,
    "guideId": "tunacansfat9l",
-   "guideSha256": "6cf8d76526ef846c6187809e05704b04751c7ed9750af97885b0331eb6f09a23",
+   "guideSha256": "3f776cdf1349ae9796d7cbc0b3842905e188d5af65dd5c88fe8cba90f13cc237",
    "cal": "{\"rl\":[\"9mm\",\".380 ACP\",\"Subsonic .357\",\".300 BLK\"],\"rc\":{\".300 BLK\":\"Semi-Auto & Bolt-Action Only\"}}",
    "calSha256": "777365d2b04b912d1b4ccddf8c0b1ec8695f068105cfac6aa96fb0452eeaed9f",
    "calV": 66
@@ -26224,10 +26224,30 @@
    "chamberings": [],
    "guide": true,
    "guideId": "tunacansfat9xl",
-   "guideSha256": "7af0e0f44a772973ade1b0d22ec625693313146cb29b051b681c704cf54c849f",
+   "guideSha256": "51c3d7ed57fc9886cd1bbf9f58409611f972ebb1d6de7d7696358dd004f8a137",
    "cal": "{\"rl\":[\"9mm\",\".380 ACP\",\"Subsonic .357\",\".300 BLK\"],\"rc\":{\".300 BLK\":\"Semi-Auto & Bolt-Action Only\"}}",
    "calSha256": "777365d2b04b912d1b4ccddf8c0b1ec8695f068105cfac6aa96fb0452eeaed9f",
    "calV": 66
+  },
+  {
+   "id": "tunacansfishsticksd",
+   "maker": "Tuna Cans",
+   "model": "FishstickSD",
+   "chambering": "5.56",
+   "category": "AR-pattern rifle",
+   "family": "NEW-TUNACANS-FISHSTICKSD",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223"
+   ],
+   "guide": true,
+   "guideId": "tunacansfishsticksd",
+   "guideSha256": "c4885326f8abac0cfcdb3c46356f0be6fdce5ecb8d63e0c9a927a343643d224c",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"5.56 / .223\"]}",
+   "calSha256": "0a14a58185a59bf7b8cbb05dfcb3652cbd2be162d67efade3ed87034c295930d",
+   "calV": 69
   }
  ],
  "removed": [
