@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 67 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 67,
- "to": 69,
+ "to": 70,
  "rows": [
   {
    "id": "smithwessonmodel1917classic",
@@ -21,6 +21,44 @@
    "cal": "{\"chs\":[\".45 ACP\"]}",
    "calSha256": "effdc7f0f05c128ab4808095f2d27f957f4d35d6e79c90e415c96d45f958fae6",
    "calV": 38
+  },
+  {
+   "id": "rostmartinrm1c",
+   "maker": "Rost Martin",
+   "model": "RM1C",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ROSTMARTIN-RM1C",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "rostmartinrm1c",
+   "guideSha256": "24191853d783a128f57827ac3856ba0f20d9ec2c2f823380a30c4291d1cdcecf",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "calV": 62
+  },
+  {
+   "id": "rostmartinrm1s",
+   "maker": "Rost Martin",
+   "model": "RM1S",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ROSTMARTIN-RM1S",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "rostmartinrm1s",
+   "guideSha256": "583e78a830f202423a25fa972b0f8ddcb42b14be6268906bc05834abe4ad08e5",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "calV": 62
   },
   {
    "id": "tunacansorca9s",

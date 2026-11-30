@@ -1,142 +1,404 @@
 {
- "bpLabel": "Fieldstrip Best Practices guide. Fieldstrip does not yet have a guide built from a maker's manual for this model, so we built this from general best practices for this type of firearm. It does not represent manufacturer data. If you obtain the factory manual, follow it over this guide. Never take a firearm further apart than this guide goes unless its maker documents it.",
- "bpClass": "FA-SAP",
- "bpTemplateVersion": 1,
  "row": "rostmartinrm1c",
  "make": "Rost Martin",
  "model": "RM1C",
- "cleanIntro": "Fieldstrip does not yet have a guide built from a maker's manual for this model, so this guide works from what is true of every pistol of its kind and asks you to look before it asks you to do anything. It clears the pistol, then strips it only if yours shows one of three takedown controls that come apart the same way on every pistol that has them. If yours shows none of them, the slide stays on and the pistol is cleaned locked open — that is a complete clean, not a lesser one.\n\nListed in Fieldstrip as 9mm. The chambering marked on the gun itself is the one that counts — not this guide, and not the listing.",
+ "sourcedFrom": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") (not printed (the PDF's metadata records it made 2024-12-13 in Adobe InDesign 20.0; that is a file date, not a printed one))",
+ "sourceSha256": "e1388eb710e25c63419faa29ef730f3f7c7aa7f03bc776a4c8cd284050082df8",
+ "cleanIntro": "This guide follows Rost Martin's RM1S Operator's Manual. Rost Martin says that one manual covers both the RM1C and the RM1S, so every step here is the manual's own, as the manual prints it for the RM1S, and it prints no step for one model only.\n\nThe RM1C is a striker-fired 9mm with Rost Martin's Double Action Striker trigger and a disassembly latch on both sides of the frame. The field strip is short — slide off, recoil spring assembly out, barrel out — and the book sends everything past it to a qualified gunsmith or a certified Rost Martin armorer. DEEP CLEAN is the book's Extensive Cleaning: the magazine apart, and every part rinsed or immersed in solvent.",
  "steps": [
   {
    "phase": "Clear",
-   "title": "Ammunition out of the room, muzzle somewhere safe",
-   "action": "Before you start, put every loose cartridge, loaded magazine and box of ammunition in another room — a cleaning bench with live rounds on it is where unintended discharges happen. Keep the muzzle pointed where a shot would hurt no one, and keep your finger outside the trigger guard the whole time. Wear eye protection whenever you use solvent or work near a spring, and work where the air moves.",
+   "title": "Muzzle safe, finger outside the guard",
+   "action": "Point the muzzle in a safe direction and keep your fingers off the trigger and outside the trigger guard for everything that follows. Do all of this before the pistol goes anywhere near the bench.",
    "box": "none",
-   "prose": "A safety, if yours has one, is never a substitute for an empty chamber, and nothing in this guide relies on one."
+   "prose": "Rost Martin opens every procedure in this book the same way. The RM1C is a striker-fired pistol with no magazine disconnect, so nothing about it is safe until the clearing steps below are done.",
+   "quote": "1. Point the muzzle of the RM1S in a safe direction.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Instructions for Use, Section 4 — Clearing, printed pp.20–21 (PDF p.11)"
   },
   {
    "phase": "Clear",
-   "title": "Magazine out first, then the slide",
-   "action": "Press the magazine release and take the magazine out of the grip before you touch the slide. Then pull the slide fully back and lock it open on the slide stop if your pistol has one; if it will not lock, hold it back. The order is the whole point: working the slide with a magazine still in puts a fresh round in the chamber, and that is the classic way an empty pistol stops being empty.",
+   "title": "Magazine out first",
+   "action": "Press either side of the ambidextrous magazine release and take the magazine out of the magazine well. Set it aside where it cannot be mistaken for an empty one.",
    "box": "none",
-   "prose": "If the magazine will not come out, stop and contact Rost Martin, with the pistol pointed somewhere safe."
+   "prose": "The magazine comes out before the slide moves, every time. If the slide is worked with a loaded magazine still in, it simply chambers the next round.",
+   "quote": "2. Remove the magazine. Depress either side of the ambidextrous magazine release button and remove the magazine from the magazine well (see Figure 33).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Instructions for Use, Section 4 — Clearing, printed pp.20–21 (PDF p.11)",
+   "warn": "WARNING: The RM1S pistol does not feature a magazine disconnect, and it is able to fire even if the magazine is removed."
   },
   {
    "phase": "Clear",
-   "title": "Look, then feel — and do it twice",
-   "action": "With the action open, look into the chamber and down into the empty magazine well, then put a fingertip into the chamber: a cartridge that hides in a dark chamber cannot hide from a finger. Close the action under control, open it again, and check the same way a second time.",
+   "title": "Rack it, watch the port, then rack it again",
+   "action": "Grip the front or rear slide serrations and rack the slide briskly all the way back and let it go, watching for a cartridge or an empty case to come out of the ejection port. Pull it fully back a second time and hold it, or push the slide catch up to lock it open. If a second cartridge comes out, stop: the magazine is still in — take it out and start again.",
    "box": "none",
-   "prose": "⛔ If anything will not come out, stop: never pry it out with a tool, and contact Rost Martin with the gun pointed somewhere safe."
+   "prose": "Two full strokes is Rost Martin's check, not one. A second cartridge on the second stroke means the magazine was never out, and that is exactly the case this step exists to catch.",
+   "quote": "Retract the slide fully the second time (see Figure 35). If another cartridge is ejected, STOP immediately and remove the magazine from the pistol (go back to step 2).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Instructions for Use, Section 4 — Clearing, printed pp.20–21 (PDF p.11)"
+  },
+  {
+   "phase": "Clear",
+   "title": "Look into the chamber and the magazine well",
+   "action": "With the slide held back, look through the open ejection port and confirm the chamber is empty, then confirm there is no magazine in the well. If you cannot see well enough, feel the chamber with a finger through the port — with the slide locked back, never held by hand.",
+   "box": "none",
+   "prose": "The loaded chamber indicator window on top of the slide is not this check. Eyes or a finger on the chamber is the only proof the book accepts.",
+   "quote": "Verify that the magazine is not present in the magazine well (see Figure 36); if it is present, STOP immediately and remove the magazine from the pistol (go back to step 2).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Instructions for Use, Section 4 — Clearing, printed pp.20–21 (PDF p.11)",
+   "warn": "WARNING: If the slide is closed when the finger is inside the ejection port, injury may occur."
+  },
+  {
+   "phase": "Clear",
+   "title": "Anything left comes out — then it is clear",
+   "action": "Take out any cartridge or empty case that did not eject, from the chamber and from inside the magazine well. Magazine out, slide open, chamber empty: only now is the RM1C clear.",
+   "box": "none",
+   "prose": "Move every loose round and loaded magazine off the bench and into another room before you go on. Clear is a state you have proved, not one you remember.",
+   "quote": "5. Remove any ammunition. Remove any cartridges or empty cases that were not ejected, from the chamber and from within the magazine well of the pistol.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Instructions for Use, Section 4 — Clearing, printed pp.22–23 (PDF p.12)",
+   "warn": "WARNING: Never rely solely on a loaded chamber indicator window to confirm that the pistol is unloaded."
   },
   {
    "phase": "Strip",
-   "title": "Which takedown does yours have? Look before you touch",
-   "action": "With the pistol empty and the slide locked open, look at the frame just above the trigger. One of three things decides your next step: two small serrated tabs, one on each side of the frame just above the front of the trigger guard; a single lever on the left side of the frame, made to rotate; or a trigger guard whose front end is made to pull down away from the frame. Follow only the step written for what you see, and skip the other two.",
+   "title": "Cleared pistol: trigger pressed once, muzzle safe",
+   "action": "With the pistol proved clear and the muzzle in a safe direction, let the slide go forward and press the trigger once. If the red dot was showing in the slide cover plate, the striker decocks as you do it.",
    "box": "none",
-   "prose": "⛔ If you see none of these, more than one, or you are not sure, this is where your strip ends: leave the slide on and go straight to the cleaning steps, which work with the pistol locked open. Never press a trigger, push on a pin or press a button to find out how a pistol comes apart."
+   "prose": "The RM1C does not need the trigger worked to come apart, but Rost Martin asks for it after clearing, before the disassembly. It is a press on an empty pistol, and only on one you have just proved empty.",
+   "quote": "The pistol should, however, be disassembled after the trigger has been depressed following the clearing procedure.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Disassembly, printed pp.12–13 (PDF p.7)",
+   "warn": "WARNING: Never start disassembly until you clear the pistol and ensure it is devoid of all ammunition"
   },
   {
    "phase": "Strip",
-   "title": "Two tabs: release the striker, then slide forward off the frame",
-   "action": "Only if your pistol has the two takedown tabs. Let the slide run forward, point the muzzle at a safe backstop, and press the trigger once — on pistols built this way the striker has to be released before the slide will come off, and you will hear it click. Then grip the pistol so your fingers draw the slide back a few millimetres, pull both tabs down with your other hand and hold them there, and let the slide run forward off the front of the frame.",
+   "title": "Slide back less than 2 mm, and hold it",
+   "action": "With the slide in battery, draw it back less than 2 millimetres and hold it there. Hook your index finger over the rear sight and pull back slightly, with your thumb against the back of the grip.",
    "box": "none",
-   "prose": "⛔ Only after the chamber has been proven empty twice. If yours is a rimfire (.22) pistol, do not press the trigger: stop here and clean it with the slide on. If the slide will not move forward with both tabs held down, let go and stop — never force it."
+   "prose": "Two millimetres is very little: the usual mistake is pulling too far. Hold that small offset steady — the next step needs your other hand free.",
+   "quote": "2. When the slide is “in battery”, move the slide back for less than 2 millimeters and hold it in that position.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Disassembly, printed pp.12–13 (PDF p.7)"
   },
   {
    "phase": "Strip",
-   "title": "A takedown lever: turn it down, then ease the slide off",
-   "action": "Only if your pistol has a takedown lever. Rotate the lever down until it stops, usually about a quarter turn. Some pistols let it turn with the slide locked open and others only with the slide forward, and some also have a small button on the right side of the frame that has to be held in while the lever turns. Once it has turned, hold the slide, let it run forward under control, and ease it off the front of the frame.",
+   "title": "Disassembly latch down on both sides",
+   "action": "Keeping the slide held just slightly back, pull the disassembly latch down on both sides of the frame with your other hand, and keep it held down.",
    "box": "none",
-   "prose": "⛔ If the lever will not turn by hand either way, stop here and clean the pistol with the slide on. Never use a tool on the lever, and never press the trigger to make it move."
+   "prose": "The latch has a tab on each side of the frame and both come down together. If it will not move, ease the slide a hair rather than forcing the latch.",
+   "quote": "3. With slide held just slightly back, the disassembly latch may be pulled down on both sides of the frame using the other hand (see Figure 5).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Disassembly, printed pp.12–13 (PDF p.7)"
   },
   {
    "phase": "Strip",
-   "title": "A pull-down trigger guard: slide back, up and off",
-   "action": "Only if the front of your trigger guard pulls down. Pull the front of the trigger guard down; on most pistols built this way it then tips a little to one side and rests against the frame, holding itself open. Draw the slide all the way back, lift its rear end up off the frame, and ease it forward off the barrel. The barrel stays fixed to the frame and the recoil spring stays on the barrel — on this pattern neither is taken out.",
+   "title": "Slide forward about 4 mm, then lift it off",
+   "action": "With the latch still held down, let the slide go, push it forward about 4 millimetres, and lift it up off the frame.",
    "box": "none",
-   "prose": "Push the trigger guard back into place once the slide is off, so it cannot catch on anything while you clean."
+   "prose": "This slide lifts off the frame rather than running off the front of the rails. A short push forward frees it; then it comes straight up.",
+   "quote": "4. With disassembly latch held down, release the slide and push it forward approx. 4 millimeters and lift it from the frame (see Figure 6).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Disassembly, printed pp.12–13 (PDF p.7)"
   },
   {
    "phase": "Strip",
-   "title": "Tabs or lever: spring and barrel out of the slide",
-   "action": "Turn the slide upside down. The recoil spring and its guide rod sit under the barrel and are still under some pressure: push the guide rod gently forward, lift its rear end clear of the barrel, and let it out slowly under your thumb. Note which way round it sat — which end faced the barrel — because it goes back the same way. Then lift the barrel out by its chamber end.",
+   "title": "Recoil spring assembly out — it stays in one piece",
+   "action": "Turn the slide upside down, push the recoil spring assembly forward a few millimetres, and lift it carefully out of the slide.",
    "box": "none",
-   "prose": "A pull-down trigger guard pistol skips this step: its barrel stays where it is."
+   "prose": "The recoil spring is captive on its guide: the assembly comes out whole and is never taken apart. Note which end faced the muzzle — it can only go back one way.",
+   "quote": "5.Keep the slide turned upside down, push the recoil spring assembly forward a few millimeters and carefully lift it out of slide (see Figure 7).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Disassembly, printed pp.12–13 (PDF p.7)"
   },
   {
    "phase": "Strip",
-   "title": "That is the whole strip",
-   "action": "Nothing else comes apart. The firing pin or striker, the extractor, the sights and everything inside the frame stay exactly as they are — on a pistol with no published procedure, those are work for Rost Martin. Lay the parts out in the order they came off, on a clean cloth, away from the edge of the bench.",
+   "title": "Barrel up through the ejection port and out",
+   "action": "With the slide still upside down, push up on the rear of the barrel through the ejection port, lift it out and separate it from the slide.",
    "box": "none",
-   "prose": "If any part came loose that this guide did not ask for, stop and contact Rost Martin before you put the pistol back together."
+   "prose": "With the barrel out, look down the bore against a light before any brush goes in. A bore that is not clear is a pistol that is not fired.",
+   "quote": "6. With the slide still upside down, take the barrel out of the slide by pushing up on the rear portion of the barrel through the ejection port, lifting it out, and separating it from the slide (see Figure 8).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Disassembly, printed pp.12–13 (PDF p.7)"
+  },
+  {
+   "phase": "Strip",
+   "title": "Field strip complete",
+   "action": "Frame, slide, recoil spring assembly and barrel — and the magazine. That is the whole of the field strip Rost Martin publishes for the RM1C, and it is enough for its cleaning and maintenance.",
+   "box": "limit",
+   "prose": "Everything past this point — the striker, the striker block, the extractor and the trigger parts — is for a qualified gunsmith or a certified Rost Martin armorer, not the bench. The one further thing the book takes apart is the magazine, and DEEP CLEAN walks it.",
+   "caution": "WARNING: Do not attempt to disassemble your pistol beyond the point explained in this manual.",
+   "quote": "Further disassembly should only be done by a qualified gunsmith or certified Rost Martin armorers.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Disassembly, printed pp.12–13 (PDF p.7)",
+   "branch": true
   },
   {
    "phase": "Clean",
-   "title": "The bore, from the chamber end whenever you can",
-   "action": "With the barrel out, push a brush wet with bore solvent through from the chamber end, a few passes, then dry patches until they come out clean. If your barrel stayed in, lock the slide open and feed a pull-through cord in at the chamber through the ejection port, or work from the muzzle with a rod guide so the rod never rubs the crown. Finish with a lightly oiled patch for storage, and run a dry patch through before you shoot.",
+   "title": "Solvent into the bore, then set the barrel aside",
+   "action": "Wet a bronze or nylon bore brush with solvent and push it through the bore from the chamber end to the muzzle, one or two passes, in one direction. Then set the barrel aside to let the solvent work while you do the slide and frame.",
    "box": "none",
-   "prose": "The crown — the edge of the muzzle — is what decides where the shot goes; a rod dragged across it does lasting harm."
+   "prose": "Chamber to muzzle, one way, is the whole technique: it pushes the fouling out of the muzzle instead of dragging it back into the chamber.",
+   "quote": "Saturate the bronze or nylon bore brush with solvent and push it through the bore from chamber to muzzle one or two passes, one direction preferably.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Cleaning & Maintenance, Section 5 — Cleaning, Regular Cleaning, printed pp.32–33 (PDF p.17)"
   },
   {
    "phase": "Clean",
-   "title": "Breech face, rails and the feed ramp",
-   "action": "Wipe the breech face — the flat at the back of the slide where the cartridge sits — and the slide's rails and the frame's rails with a cloth and a little solvent, using a small nylon brush on the carbon. Wipe the feed ramp at the bottom of the chamber mouth until it is smooth and bright. Use solvent sparingly and keep it out of the frame's internals and the firing-pin hole: what runs in there cannot be wiped back out.",
-   "box": "none"
+   "title": "Five passes after the soak, then patches until clean",
+   "action": "After the solvent has sat in the bore for 5 to 10 minutes, run the bore brush through from chamber to muzzle at least five times, one direction. Then run patches through the same way, changing them until one comes out of the muzzle clean, and wipe the outside of the barrel with the nylon brush and a solvent-damp rag.",
+   "box": "none",
+   "prose": "Rost Martin does not recommend a steel bore brush: it scratches the bore and costs accuracy over time. Bronze or nylon only.",
+   "quote": "After leaving the solvent in the bore for 5-10 minutes, run the bronze or nylon bore brush through the bore from chamber to muzzle at least five passes, one direction preferably, to remove any fouling.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Cleaning & Maintenance, Section 5 — Cleaning, Regular Cleaning, printed pp.32–33 (PDF p.17)"
   },
   {
    "phase": "Clean",
-   "title": "Oil lightly where metal slides on metal",
-   "action": "A thin film of gun oil goes on the slide rails, the frame rails, the outside of the barrel where it rubs the slide, and the barrel's locking surfaces. A drop is enough on each; wipe off anything that runs. No oil goes into the firing-pin hole or into the frame from the outside.",
+   "title": "Slide inside and out, and the recoil spring assembly",
+   "action": "Brush every internal surface of the slide gently with the nylon brush and solvent, then wipe the fouling off its inside and outside with a rag. Clean the visible fouling off the recoil spring assembly with solvent and a nylon brush or a rag.",
    "box": "none",
-   "prose": "Too much oil collects grit and, in the cold, slows the parts it was meant to help."
+   "prose": "Gently is the book's word: the breech face and extractor area carry the carbon, but nothing inside the slide comes out.",
+   "quote": "Gently brush all internal surfaces of the slide using the nylon brush moistened with solvent.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Cleaning & Maintenance, Section 5 — Cleaning, Regular Cleaning, printed pp.34–35 (PDF p.18)"
   },
   {
-   "phase": "Inspect",
-   "title": "Look for the things that mean stop",
-   "action": "Hold the barrel up to the light and look through it: you want a clean, unbroken bore with no obstruction, no bulge and no dark ring. Look over the slide, the frame and the barrel for cracks, the recoil spring for kinks or a broken coil, and for anything loose or missing. A screw or pin that has worked loose is reported, not tightened — how tight it should be is a question for Rost Martin.",
+   "phase": "Clean",
+   "title": "Frame: scrub where the carbon is, wipe the rest",
+   "action": "Scrub the visible internal surfaces of the frame wherever carbon fouling shows, using the nylon brush. Then take the fouling off the internal surfaces you can reach and all the external ones with a rag and patches.",
    "box": "none",
-   "prose": "Any one of these means the gun is not fired until Rost Martin has seen it."
+   "prose": "The frame is polymer and needs no oil; what it needs is the carbon off the rails and the frame guides so the slide runs clean.",
+   "quote": "Scrub all visible internal surfaces where carbon fouling is present using the nylon brush.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Cleaning & Maintenance, Section 5 — Cleaning, Regular Cleaning, printed pp.34–35 (PDF p.18)"
+  },
+  {
+   "phase": "Clean",
+   "title": "Magazine follower and feed lips",
+   "action": "Scrub the magazine follower and the feed lips with the nylon brush and solvent, and wipe the fouling off the outside of the magazine with a rag.",
+   "box": "none",
+   "prose": "In the regular clean the magazine stays together. Taking it apart is part of the Extensive Cleaning, in DEEP CLEAN.",
+   "quote": "Scrub the magazine follower and feed lips, using the nylon brush moistened with solvent.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Cleaning & Maintenance, Section 5 — Cleaning, Regular Cleaning, printed pp.34–35 (PDF p.18)"
+  },
+  {
+   "phase": "Clean",
+   "title": "Look it over while it is apart",
+   "action": "During and after the clean, look over every part for damage, missing parts, cracks, burrs or dents, springs that have lost their tension, parts that will not move freely, and corrosion. A pistol that shows any of them is not used until Rost Martin has said whether it goes in for service.",
+   "box": "none",
+   "prose": "Rost Martin also asks for the recoil spring assembly to be changed every 5,000 cartridges — it is the high-workload part, and it comes out whole in the field strip.",
+   "quote": "During and after cleaning, visually inspect the pistol and its components for any irregularities that may cause problems or stoppages/jams during operation.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Cleaning & Maintenance, Section 5 — Inspection, printed pp.34–35 (PDF p.18)"
+  },
+  {
+   "phase": "Clean",
+   "title": "Medium oil at the working points",
+   "action": "Use a good firearm oil. Oil to \"medium\" — slippery to the touch, but not running down a vertical surface — the enlarged rear of the barrel (its stepped forward edge and the guiding lug), the barrel unlocking block in the frame, the slide grooves and frame guides, the extractor, and the trigger axle and firing mechanism.",
+   "box": "none",
+   "prose": "Those are the surfaces that rub. Everything else made of metal gets only a light film; nothing on the pistol needs heavy oil.",
+   "quote": "Medium lubrication (surface feels slippery to the touch, but oil does not run down vertically held surfaces).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Cleaning & Maintenance, Section 5 — Lubrication, printed pp.36–37 (PDF p.19)",
+   "warn": "Do not use lubricants that claim to be able to “creep” or penetrate metal as these substances may incapacitate primers in ammunition."
+  },
+  {
+   "phase": "Clean",
+   "title": "A light film elsewhere — and the frame left dry",
+   "action": "Give the barrel exterior, the metal parts, the internal parts of the slide and frame, the magazine spring and housing, and the recoil spring assembly a light film. Leave the frame and every plastic part, the sights, the external levers, any accessories and the ammunition dry. Oil the bore and chamber only for storage.",
+   "box": "none",
+   "prose": "Light means visible but barely slick. Over-oiling only collects grit; heat from firing burns oil off, so re-oil after shooting rather than flooding it now.",
+   "quote": "No lubrication (surface feels dry and is not slippery to the touch).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Cleaning & Maintenance, Section 5 — Lubrication, printed pp.34–35 (PDF p.18)"
   }
  ],
- "deepAbsentReason": "There is no deep clean for the Rost Martin RM1C, and this guide will not invent one. Fieldstrip does not yet have a guide built from a maker's manual for this model, so nothing about the inside of it can be known from a document. Anything that needs more than this guide goes to Rost Martin, not onto the bench.",
+ "deepSteps": [
+  {
+   "phase": "Deep",
+   "title": "Extensive Cleaning: when, and what it adds",
+   "action": "Do the Extensive Cleaning every 2,500 cartridges, or whenever the pistol has been in sand, dust, water — seawater above all — or anything else foreign. It is the regular clean plus two things: the magazine comes apart, and the parts are rinsed in or immersed in solvent.",
+   "box": "none",
+   "prose": "Field strip the RM1C and do the regular clean first; the steps here take it the rest of the way the book goes, and no further.",
+   "quote": "Extensive cleaning is the same as regular cleaning except that:",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Cleaning & Maintenance, Section 5 — Extensive Cleaning, printed pp.34–35 (PDF p.18)"
+  },
+  {
+   "phase": "Deep",
+   "title": "Regular magazine: lift the floorplate detent",
+   "action": "For a standard-capacity magazine: with a flat screwdriver, lift the locking detent in the floorplate slightly and keep it lifted. Keep the base of the magazine pointed away from your face, and wear eye protection.",
+   "box": "none",
+   "prose": "The spring inside is under tension the moment the floorplate starts to move. A light lift on the detent is all it takes; you are freeing the plate, not prying it.",
+   "quote": "1. Using a flat screwdriver, slightly lift the locking detent located in the floorplate and keep it lifted (see Figure 9).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Disassembly of Regular-Capacity Magazines, printed pp.12–13 (PDF p.7)",
+   "warn": "CAUTION: Be aware the magazine spring is under tension when removing and installing the magazine floorplate."
+  },
+  {
+   "phase": "Deep",
+   "title": "Floorplate forward, thumb over the base",
+   "action": "Slowly slide the floorplate forward off the magazine housing, with your thumb over the base of the magazine to control the spring as it comes free.",
+   "box": "none",
+   "prose": "Slowly, and with the thumb covering it. The spring wants to leave; your thumb decides how fast.",
+   "quote": "2. Slowly slide the floorplate forward off the magazine housing with thumb over the base of the magazine to control the release of the magazine spring (see Figure 10).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Disassembly of Regular-Capacity Magazines, printed pp.12–13 (PDF p.7)"
+  },
+  {
+   "phase": "Deep",
+   "title": "Let the spring out and take it out with the follower",
+   "action": "Let the magazine spring expand gradually and take it, with the follower, out of the magazine housing. Note which way round the follower sat.",
+   "box": "none",
+   "prose": "That is as far as the book takes the magazine, and it is enough to clean every part of it.",
+   "quote": "3. Gradually allow the magazine spring to expand and take it out of the magazine housing (see Figure 11).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Disassembly of Regular-Capacity Magazines, printed pp.12–13 (PDF p.7)"
+  },
+  {
+   "phase": "Deep",
+   "title": "Extended magazine: slide the locking plate tab clear",
+   "action": "For an extended (+2) magazine instead: with the tip of your thumb or a thumbnail, slide the slotted locking plate tab on the back of the magazine away and clear of the floorplate, and hold it there.",
+   "box": "none",
+   "prose": "The extended magazine is held by a locking plate, not a detent, so it opens differently. Use the steps for the magazine you actually have.",
+   "quote": "1. Use the tip of your thumb or thumbnail to slide the slotted locking plate tab located on the back side of the magazine away and clear of the magazine floorplate and hold it there (see Figure 13).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Disassembly of Extended Magazine, printed pp.14–15 (PDF p.8)"
+  },
+  {
+   "phase": "Deep",
+   "title": "Hold the locking plate, slide the floorplate forward",
+   "action": "Still pressing the locking plate by its tab against the back of the magazine, slowly slide the floorplate forward off the housing.",
+   "box": "none",
+   "prose": "Keep the base pointed away from your face: the spring and the locking plate are both under tension behind it.",
+   "quote": "2. While pressing the locking plate by the tab against the back side of the magazine, slowly slide the floorplate forward off the magazine housing (see Figure 14).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Disassembly of Extended Magazine, printed pp.14–15 (PDF p.8)"
+  },
+  {
+   "phase": "Deep",
+   "title": "Palm over the base; plate, spring and follower out",
+   "action": "Cover the base of the magazine with your palm and let the spring and the locking plate expand out of the housing gradually. Then take out the locking plate, the spring and the follower.",
+   "box": "none",
+   "prose": "Lay the three parts out in the order they came out; they go back in the reverse order.",
+   "quote": "3. Place the palm of either hand over the base of the magazine to control the expansion of the magazine spring and locking plate gradually, allowing the locking plate and magazine spring to expand out of the magazine housing (see Figure 15).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Disassembly of Extended Magazine, printed pp.14–15 (PDF p.8)"
+  },
+  {
+   "phase": "Deep",
+   "title": "Rinse or immerse, and scrub with nylon",
+   "action": "Rinse every part in cleaning solvent, or immerse it completely, and scrub it thoroughly with a nylon brush — the field-stripped parts and the magazine parts alike.",
+   "box": "none",
+   "prose": "Use a solvent that is safe on your skin: Rost Martin does not recommend one that is not. Wear eye protection and follow the solvent maker's own precautions.",
+   "quote": "All parts should be either rinsed with or completely immersed in cleaning solvent and thoroughly scrubbed with a nylon brush.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Cleaning & Maintenance, Section 5 — Extensive Cleaning, printed pp.34–35 (PDF p.18)"
+  },
+  {
+   "phase": "Deep",
+   "title": "Compressed air: fouling off, everything dry",
+   "action": "Blow off the loosened fouling and the excess solvent with compressed air, and dry every assembly and part with it.",
+   "box": "none",
+   "prose": "Dry means dry. Solvent left in a recess is solvent that later carries grit back into the parts you just cleaned.",
+   "quote": "Compressed air should then be used to remove the loose fouling/contaminants and excess solvent and to dry all assemblies and components.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Cleaning & Maintenance, Section 5 — Extensive Cleaning, printed pp.34–35 (PDF p.18)"
+  },
+  {
+   "phase": "Deep",
+   "title": "Dried and oiled before anything goes back together",
+   "action": "Every part that was in solvent is dried completely and oiled as the lubrication steps say before you reassemble anything. An ultrasonic cleaner is not needed and Rost Martin does not recommend one.",
+   "box": "none",
+   "prose": "Ultrasonic cleaning can take off the coloured safety markings on the striker and, where fitted, the slide — the red dot you read the striker by.",
+   "quote": "All components must be thoroughly dried and properly lubricated after being immersed in solvents or cleaning solutions of any kind before reassembly.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Cleaning & Maintenance, Section 5 — Inspection, printed pp.34–35 (PDF p.18)",
+   "warn": "Use of ultrasonic cleaning is normally neither necessary nor recommended."
+  },
+  {
+   "phase": "Deep",
+   "title": "Regular magazine back together: spring into the follower",
+   "action": "Fit the spring into the follower with the narrower end of the spring under the follower and the front of the follower pointing up. Push the follower and spring into the housing, compressing the spring.",
+   "box": "none",
+   "prose": "A follower in backwards still goes in and still feels right. Front up, narrow end of the spring under it.",
+   "quote": "1. Place the magazine spring in the magazine follower so the narrower end of the spring rests under the follower in a way that the front part of the follower is pointing up (see Figure 25).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Assembly of Regular-Capacity Magazines, printed pp.16–17 (PDF p.9)"
+  },
+  {
+   "phase": "Deep",
+   "title": "Hold the spring down, slide the floorplate on until the detent locks",
+   "action": "Holding the spring down inside the housing, slide the floorplate all the way onto its guides until the detent locks in place, and check the detent is down, not standing proud.",
+   "box": "none",
+   "prose": "Eye protection on, base pointed away from you: this is the moment the spring is most compressed.",
+   "quote": "3. Push the spring into the magazine housing and hold it there while sliding the floorplate all the way onto the guides until the detent locks in place (see Figure 27).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Assembly of Regular-Capacity Magazines, printed pp.16–17 (PDF p.9)",
+   "warn": "WARNING: The magazine spring is brought under tension in this process."
+  },
+  {
+   "phase": "Deep",
+   "title": "Extended magazine back together: locking plate onto the spring",
+   "action": "Fit the spring into the follower with the top loop of its narrower end under the follower, front of the follower up. Guide the wider end of the spring through the loop of the locking plate, slotted tab up and toward the back of the magazine. Push it all into the housing, compressing the spring, and hold the locking plate at the bottom with its tab outside the back of the housing.",
+   "box": "none",
+   "prose": "The tab has to end up on the outside of the back of the magazine — it is what you will press next time to open it.",
+   "quote": "2. Place the locking plate onto the wider end of the magazine spring by guiding the spring through the loop in the plate orienting the slotted tab up and toward the back of the magazine.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Assembly of Extended Magazine, printed pp.18–19 (PDF p.10)"
+  },
+  {
+   "phase": "Deep",
+   "title": "Floorplate on from the front until the locking plate catches it",
+   "action": "Line the floorplate up on its guides and slide it on from the front all the way, until the locking plate slips into it and holds it. Check the floorplate is held.",
+   "box": "none",
+   "prose": "If the plate will not catch, the locking plate is not seated at the bottom; take it back out under control rather than forcing the floorplate.",
+   "quote": "5. Align the floorplate onto guides and slide it from the front all the way until the locking plate slips into the floorplate arresting it (see Figures 30, 31).",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Assembly of Extended Magazine, printed pp.18–19 (PDF p.10)"
+  },
+  {
+   "phase": "Deep",
+   "title": "Check the magazine moves as it should",
+   "action": "Push the follower down and let it up: it should slide freely under spring tension, and come to rest at the top of the housing with its highest edge almost level with the feed lips.",
+   "box": "none",
+   "prose": "A follower that sticks or sits low is a magazine that will not lock the slide back on empty. Fix it here, not at the range.",
+   "quote": "Check the magazine for proper function by ensuring that the follower slides up and down within the magazine housing freely under spring tension.",
+   "cite": "RM1S Operator’s Manual (9×19) — none printed — no edition, form number or revision appears on any page (the PDF's own metadata names the source file \"RM1S_RM_USER_MANUAL_RND_1.indd\") — Disassembly & Assembly, Section 3 — Assembly of Regular-Capacity Magazines, printed pp.16–17 (PDF p.9)"
+  }
+ ],
  "cleaning": [
   {
-   "name": "BORE",
+   "name": "BARREL",
    "tasks": [
-    "Brush wet with bore solvent, from the chamber end whenever the barrel is out",
-    "Dry patches until clean, then a lightly oiled patch for storage",
-    "A dry patch through before the next shot"
+    "Bronze or nylon bore brush wet with solvent, chamber to muzzle, one direction",
+    "Solvent left in the bore 5–10 minutes while the slide and frame are cleaned",
+    "At least five brush passes, then patches chamber to muzzle until one comes out clean",
+    "Outside of the barrel brushed or wiped with the nylon brush and a solvent-damp rag",
+    "Do not use a steel bore brush — Rost Martin does not recommend it"
    ]
   },
   {
-   "name": "BREECH, RAILS & FEED RAMP",
+   "name": "SLIDE & RECOIL SPRING ASSEMBLY",
    "tasks": [
-    "Breech face wiped, carbon off with a nylon brush",
-    "Slide rails and frame rails wiped",
-    "Feed ramp wiped smooth and bright",
-    "⛔ No solvent or oil into the firing-pin hole or the frame's internals"
+    "All internal surfaces of the slide brushed gently with the nylon brush and solvent",
+    "Fouling wiped off the inside and outside of the slide with a rag",
+    "Visible fouling off the recoil spring assembly with solvent and a nylon brush or rag",
+    "Do not take the recoil spring assembly apart — the spring is captive"
+   ]
+  },
+  {
+   "name": "FRAME",
+   "tasks": [
+    "Visible internal surfaces with carbon fouling scrubbed with the nylon brush",
+    "Reachable internal and all external surfaces wiped with a rag and patches"
+   ]
+  },
+  {
+   "name": "MAGAZINE",
+   "tasks": [
+    "Follower and feed lips scrubbed with the nylon brush and solvent",
+    "All external surfaces of the magazine wiped with a rag"
+   ]
+  },
+  {
+   "name": "INSPECTION",
+   "tasks": [
+    "Damaged or missing parts",
+    "Improper assembly or function, no free movement or no spring tension where there should be",
+    "Cracks, burrs, dents or other signs of damage or stress",
+    "No stops or clicks where there should be",
+    "Lubrication too little or too heavy; corrosion or worn surfaces",
+    "Recoil spring assembly changed every 5,000 cartridges"
    ]
   },
   {
    "name": "LUBRICATION",
    "tasks": [
-    "A thin film on the slide rails and the frame rails",
-    "A drop on the barrel where it rubs the slide, and on its locking surfaces",
-    "Excess wiped off"
-   ]
-  },
-  {
-   "name": "EXTERIOR",
-   "tasks": [
-    "Wiped with a lightly oiled cloth",
-    "No solvent on wood, finishes or optics"
+    "A high-quality oil made for firearms",
+    "Medium: barrel rear (stepped forward edge and guiding lug), barrel unlocking block, slide grooves and frame guides, extractor, trigger axle and firing mechanism",
+    "Light: barrel exterior, metal parts, internal parts of slide and frame, magazine spring and housing, recoil spring assembly",
+    "Dry: the frame and all plastic parts, sights, external levers, accessories, ammunition",
+    "Bore and chamber oiled only for storage",
+    "Do not use a lubricant that claims to \"creep\" or penetrate metal",
+    "Re-oil after firing — heat burns the oil off"
    ]
   },
   {
    "name": "STORAGE",
    "tasks": [
-    "Stored dry — never shut in a closed case while damp",
-    "Looked over for rust at every clean"
+    "No cartridge in the chamber, in the magazine, or in its case",
+    "Slide forward (closed)",
+    "Clean and lubricated, and cleaned and lubricated again at least every 12 months in storage",
+    "Clean, dry, dust-free, at a stable room temperature",
+    "Pistol and ammunition stored apart and locked"
    ]
   }
  ],
@@ -145,40 +407,55 @@
    {
     "g": 0,
     "steps": [
-     9
+     12,
+     13
     ]
    },
    {
     "g": 1,
     "steps": [
-     10
+     14
     ]
    },
    {
     "g": 2,
     "steps": [
-     11
+     15
     ]
    },
    {
-    "s": 12
-   },
-   {
     "g": 3,
-    "steps": []
+    "steps": [
+     16
+    ]
    },
    {
     "g": 4,
+    "steps": [
+     17
+    ]
+   },
+   {
+    "g": 5,
+    "steps": [
+     18,
+     19
+    ]
+   },
+   {
+    "g": 6,
     "steps": []
    }
   ]
  },
  "reassembly": [
-  "Tabs or lever: the barrel back into the slide, then the recoil spring and guide rod back under it, the same way round as they came out.",
-  "Tabs or lever: the slide back onto the frame rails from the front and drawn fully back — it should glide without catching. On a lever pistol, turn the lever back up until it stops.",
-  "Pull-down trigger guard: trigger guard down, the slide fitted over the barrel from the front, drawn fully back, its rear lowered onto the frame and let run forward; then the trigger guard pushed back into place.",
-  "Work the slide several times by hand with an empty magazine in: it should run smoothly, and lock open on the empty magazine if your pistol has a slide stop.",
-  "Take the magazine out again before the function check."
+  "Before it goes back together, check the striker block: slide upside down, pull the striker back and try to push it forward — it must not come out through the breech face. Rost Martin says never use the pistol if it fails this check.",
+  "Slide still upside down: the barrel goes in muzzle first, with the flat side of its enlarged rear portion facing down, until it seats in the ejection port.",
+  "Recoil spring assembly: the stepped end (the yellow spring cups) into the opening at the front of the slide, below the muzzle. Compress it slightly and set the flat end of the guide in front of the barrel's guiding lug, on its circular recess. The wrong way round, the pistol cannot be assembled.",
+  "No magazine in the magazine well. Set the slide onto the frame with the four cutouts under it on the four frame guides — it sits slightly forward of closed.",
+  "Push the slide down against the disassembly latch spring and move it back slightly until you hear and see the latch spring up on both sides of the frame.",
+  "Then the function check, every time — and contact Rost Martin if any part will not go back together or the check fails."
  ],
- "fncheck": "Magazine out and the chamber empty. Work the slide: it runs fully back and returns fully forward, and it locks open on an empty magazine if your pistol has a slide stop. Any safety or decocker you can see moves through each of its positions on the empty pistol. This check never asks you to press the trigger — whether a pistol of unknown design tolerates dry firing is a question for Rost Martin."
+ "fncheck": "Rost Martin's function check (printed pp.18–19), every time after assembly, on the cleared pistol with the muzzle in a safe direction: rack the slide three or four times with your finger off the trigger — it runs back and snaps forward without binding. With the slide in battery the red dot shows in the slide cover plate (striker partly cocked). Press the trigger: the striker shows briefly through the plate, then snaps forward and disappears. Hold the trigger back, rack the slide and let it return, then release the trigger — it clicks forward part of the way and the red dot shows again. Without touching the trigger safety latch, try to pull the trigger by its sides: it must not move. Insert an empty magazine and rack the slide: it locks open; take the magazine out and push the slide catch down: the slide closes. A pistol that fails any of these is not used — contact Rost Martin.",
+ "deepAfterClean": true
 }

@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 62 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 62,
- "to": 69,
+ "to": 70,
  "rows": [
   {
    "id": "extarep9",
@@ -79,6 +79,44 @@
    "cal": "{\"chs\":[\"5.56\"],\"rs\":\".299 Bore; FULL AUTO rated: 5.56/.223/5.45; 6mm ARC / 6mm PRC semi-auto; 6.5 Creedmoor only after an alignment-rod test\"}",
    "calSha256": "b34a58fe658947a6fdfbc3b403f1234ff17e7e4d1450461983df1694e4767353",
    "calV": 38
+  },
+  {
+   "id": "rostmartinrm1c",
+   "maker": "Rost Martin",
+   "model": "RM1C",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ROSTMARTIN-RM1C",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "rostmartinrm1c",
+   "guideSha256": "24191853d783a128f57827ac3856ba0f20d9ec2c2f823380a30c4291d1cdcecf",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "calV": 62
+  },
+  {
+   "id": "rostmartinrm1s",
+   "maker": "Rost Martin",
+   "model": "RM1S",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ROSTMARTIN-RM1S",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "rostmartinrm1s",
+   "guideSha256": "583e78a830f202423a25fa972b0f8ddcb42b14be6268906bc05834abe4ad08e5",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "calV": 62
   },
   {
    "id": "tikkat3xacegame",
