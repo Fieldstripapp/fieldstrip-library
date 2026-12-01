@@ -2,6 +2,26 @@
  "_doc": "One entry per published index version, newest first. `added` is the row ids whose guide first appeared at that version, so a client holding version N can ask for everything since N without a redesign.",
  "versions": [
   {
+   "version": 74,
+   "publishedAt": "2026-12-01",
+   "appCommit": "d9828fab23fe1d3f2eb3b57229573a013e544f92",
+   "counts": {
+    "catalogRows": 1325,
+    "guides": 1292,
+    "plates": 0
+   },
+   "added": [],
+   "changed": [
+    "gewehr88"
+   ],
+   "removed": [],
+   "platesAdded": [],
+   "rowsChanged": [
+    "gewehr88"
+   ],
+   "rowsRemoved": []
+  },
+  {
    "version": 73,
    "publishedAt": "2026-12-01",
    "appCommit": "0e47d2707a7cb997190427c6a0bd1db021e35eab",
