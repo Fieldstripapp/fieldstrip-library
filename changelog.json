@@ -2,6 +2,28 @@
  "_doc": "One entry per published index version, newest first. `added` is the row ids whose guide first appeared at that version, so a client holding version N can ask for everything since N without a redesign.",
  "versions": [
   {
+   "version": 72,
+   "publishedAt": "2026-12-01",
+   "appCommit": "2398532e2e2eac54c41e10489b0b40331f18545a",
+   "counts": {
+    "catalogRows": 1324,
+    "guides": 1291,
+    "plates": 0
+   },
+   "added": [
+    "taurusgx2",
+    "taurusgx2cama"
+   ],
+   "changed": [],
+   "removed": [],
+   "platesAdded": [],
+   "rowsChanged": [
+    "taurusgx2",
+    "taurusgx2cama"
+   ],
+   "rowsRemoved": []
+  },
+  {
    "version": 71,
    "publishedAt": "2026-11-30",
    "appCommit": "bb4be3f84d18ddab62b9791a50be78b9ef81de03",

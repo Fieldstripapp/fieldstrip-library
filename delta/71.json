@@ -1,7 +1,46 @@
 {
  "_doc": "Everything a client holding version 71 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 71,
- "to": 71,
- "rows": [],
+ "to": 72,
+ "rows": [
+  {
+   "id": "taurusgx2",
+   "maker": "Taurus",
+   "model": "GX2",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "TAURUS-GX2",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "taurusgx2",
+   "guideSha256": "56c7957cde69c7ba3281373001987a5a488b2dc037380cc0f111d6a80f5fe5e6",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "calV": 72
+  },
+  {
+   "id": "taurusgx2cama",
+   "maker": "Taurus",
+   "model": "GX2 CA/MA",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "TAURUS-GX2",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "taurusgx2cama",
+   "guideSha256": "9b489f4877a8e807d806aa8a95eb3e20bc60e4e419bd290bfd1738664d2fa5bb",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "calV": 72
+  }
+ ],
  "removed": []
 }
