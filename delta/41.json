@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 41 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 41,
- "to": 70,
+ "to": 71,
  "rows": [
   {
    "id": "griffinarmamentduallok5am",
@@ -714,6 +714,44 @@
    "guideSha256": "8068d7920463d40c4977b75e084692267978f0c7b64ac3f653370558ee9efa84",
    "cal": "{\"chs\":[\"6.5mm\"],\"rs\":\"6.5mm and under; rated for .300 RUM with no barrel-length restrictions\",\"rt\":\".300 RUM\"}",
    "calSha256": "9e1178594c7d7cf7f7ab9b10f2196c2407a25e4e199bdaeac5fe8ff62a8d82b7",
+   "calV": 38
+  },
+  {
+   "id": "precisionarmamenttitrex300ti",
+   "maker": "Precision Armament",
+   "model": "TiTrex 300Ti",
+   "chambering": ".30 cal",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".30 cal"
+   ],
+   "guide": true,
+   "guideId": "precisionarmamenttitrex300ti",
+   "guideSha256": "34be7c07b02adeb7981d54408b6f58efbc8ca6c2f05f4c852aa719349202b375",
+   "cal": "{\"chs\":[\".30 cal\"],\"rs\":\".30 caliber and under cartridges, from 5.56 to 308 Win Mag; rated for .300 RUM with no barrel-length restrictions\",\"rt\":\".300 RUM\"}",
+   "calSha256": "08050909cf311220d7e78d3207f0298855a4e83dbf8b306d100cc6999480acc3",
+   "calV": 38
+  },
+  {
+   "id": "precisionarmamenttitrex360ti",
+   "maker": "Precision Armament",
+   "model": "TiTrex 360Ti",
+   "chambering": ".36 cal",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".36 cal"
+   ],
+   "guide": true,
+   "guideId": "precisionarmamenttitrex360ti",
+   "guideSha256": "073112f64df4476a61d06f67bd450b9a311eaae7d1f1e106cafb67120b405a0b",
+   "cal": "{\"chs\":[\".36 cal\"],\"rs\":\"cartridges from 9mm to .358 and under; rated for .300 RUM with no barrel-length restrictions\"}",
+   "calSha256": "f6ac04d662799bb5e592ac737d69e36365e28f20c1a026722e8f263e8720cf7e",
    "calV": 38
   },
   {

@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 24 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 24,
- "to": 70,
+ "to": 71,
  "rows": [
   {
    "id": "radianmodel1",
@@ -25342,8 +25342,7 @@
    ],
    "guide": true,
    "guideId": "precisionarmamenttitrex300ti",
-   "guideSha256": "2f058668e4f42950fe4c0108ab4bd8e84d353b3f3be8b304801a7e07d3e4e10f",
-   "bestPractices": true,
+   "guideSha256": "34be7c07b02adeb7981d54408b6f58efbc8ca6c2f05f4c852aa719349202b375",
    "cal": "{\"chs\":[\".30 cal\"],\"rs\":\".30 caliber and under cartridges, from 5.56 to 308 Win Mag; rated for .300 RUM with no barrel-length restrictions\",\"rt\":\".300 RUM\"}",
    "calSha256": "08050909cf311220d7e78d3207f0298855a4e83dbf8b306d100cc6999480acc3",
    "calV": 38
@@ -25362,8 +25361,7 @@
    ],
    "guide": true,
    "guideId": "precisionarmamenttitrex360ti",
-   "guideSha256": "ffbea75ad0475f3a7c505b350b895e67827b47cb1334333209262ec89b69e743",
-   "bestPractices": true,
+   "guideSha256": "073112f64df4476a61d06f67bd450b9a311eaae7d1f1e106cafb67120b405a0b",
    "cal": "{\"chs\":[\".36 cal\"],\"rs\":\"cartridges from 9mm to .358 and under; rated for .300 RUM with no barrel-length restrictions\"}",
    "calSha256": "f6ac04d662799bb5e592ac737d69e36365e28f20c1a026722e8f263e8720cf7e",
    "calV": 38

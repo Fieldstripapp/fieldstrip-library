@@ -2,6 +2,28 @@
  "_doc": "One entry per published index version, newest first. `added` is the row ids whose guide first appeared at that version, so a client holding version N can ask for everything since N without a redesign.",
  "versions": [
   {
+   "version": 71,
+   "publishedAt": "2026-11-30",
+   "appCommit": "bb4be3f84d18ddab62b9791a50be78b9ef81de03",
+   "counts": {
+    "catalogRows": 1322,
+    "guides": 1289,
+    "plates": 0
+   },
+   "added": [],
+   "changed": [
+    "precisionarmamenttitrex300ti",
+    "precisionarmamenttitrex360ti"
+   ],
+   "removed": [],
+   "platesAdded": [],
+   "rowsChanged": [
+    "precisionarmamenttitrex300ti",
+    "precisionarmamenttitrex360ti"
+   ],
+   "rowsRemoved": []
+  },
+  {
    "version": 70,
    "publishedAt": "2026-11-30",
    "appCommit": "015ae62d68025bc8c1f82ec6d1794627721cabb4",
