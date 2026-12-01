@@ -1,0 +1,499 @@
+{
+ "row": "gewehr88",
+ "make": "Various (surplus)",
+ "model": "Gewehr 88 (Commission Rifle)",
+ "sourcedFrom": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) (1894 — printed on the title page (PDF p.6))",
+ "sourceSha256": "a2c3c6595f0c7c4bf1ad8b89897a023abee74529a9ea880d6bba4b68f3bfb324",
+ "cleanIntro": "This guide quotes the German army's 1894 manual for the Gewehr 88 — the Leitfaden betreffend das Gewehr 88 und seine Munition, Munich 1894 — in the original German, with Fieldstrip's English translation under each quote.\n\nCheck the receiver for an S stamp before firing modern 8mm ammunition — a rifle without it still has the original .318 bore.\n\nThe Leitfaden gives the soldier a short field strip: the bolt comes out, and the muzzle cover, the rifle's rod and the sling come off. Everything further it gives to the armourer, and so does this guide. The barrel is flushed with water and dried with tow and patches, every metal part gets a breath-thin coat of grease, and nothing is ever polished. DEEP CLEAN takes the bolt apart with the bolt key — the one further job the book gives the soldier, and only when the rifle has been wet or very dusty, or after repeated firing.",
+ "steps": [
+  {
+   "phase": "Clear",
+   "title": "Muzzle safe — and the S stamp before any ammunition",
+   "action": "Point the muzzle in a safe direction and keep your finger off the trigger for everything that follows. Then look at the receiver for an S stamp.",
+   "box": "bilingual",
+   "prose": "The Gewehr 88 was issued with a 7.9 mm bore, the original .318 bore the book describes here. Many rifles were later rebored for the modern 8mm (S) bullet and stamped S; a rifle without the stamp still has the original bore and must not be fed modern 8mm ammunition.",
+   "quote": "Der Durchmesser des Laufs von Feld zu Feld gemessen — das Kaliber — beträgt 7,9 mm.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — I. Abschnitt — Der Lauf, Nr. 4, printed p.2 (PDF p.13)",
+   "quoteLang": "German",
+   "quoteEnglish": "The diameter of the barrel, measured from land to land (Feld) — the calibre — is 7.9 mm.",
+   "warn": "Check the receiver for an S stamp before firing modern 8mm ammunition — a rifle without it still has the original .318 bore."
+  },
+  {
+   "phase": "Clear",
+   "title": "Open the bolt: handle up to the left, then back",
+   "action": "Lift the bolt handle by its knob, turning the bolt to the left, and draw it fully back. The cam in the receiver ring moves it back a little as it turns, which starts any case out of the chamber.",
+   "box": "bilingual",
+   "prose": "Open it all the way. A round in the chamber comes out with the bolt; a clip in the magazine stays where it is until the next step.",
+   "quote": "Vermittelst des Knopfs wird die Kammer in der Hülse nach links gedreht, wobei sie, den schiefen Flächen in der Ausdrehung des Hülsenkopfs folgend, etwas zurückgeht.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — I. Abschnitt — Das Oeffnen des Gewehrs zum Laden, Nr. 40, printed p.9 (PDF p.20)",
+   "quoteLang": "German",
+   "quoteEnglish": "By means of the knob (Knopf), the bolt body (Kammer) is turned to the left in the receiver (Hülse), and as it turns it moves back a little, following the inclined surfaces in the recess of the receiver ring (Hülsenkopf)."
+  },
+  {
+   "phase": "Clear",
+   "title": "Clip out: thumb on the clip latch button",
+   "action": "With the bolt open, press the button of the clip latch with your thumb. A loaded clip is thrown up and out of the open action by the follower; catch it.",
+   "box": "bilingual",
+   "prose": "The Gewehr 88 loads its cartridges in a clip that stays in the magazine until the last round is fired, then falls out at the bottom. If the clip is still in, it has rounds in it — this is how they come out.",
+   "quote": "Soll der gefüllte Patronenrahmen aus dem Kasten entfernt werden, so wird mit dem Daumen auf dem Knopf des Rahmenhalters gedrückt. Der Patronenrahmen wird dadurch frei und infolge des Drucks des Zubringers auf die unterste Patrone bei geöffnetem Gewehr nach oben herausgeworfen.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — I. Abschnitt — Der Kasten mit Mehrladeeinrichtung, Nr. 38, printed p.8 (PDF p.19)",
+   "quoteLang": "German",
+   "quoteEnglish": "If the loaded cartridge clip (Patronenrahmen) is to be removed from the magazine housing (Kasten), the button of the clip latch (Rahmenhalter) is pressed with the thumb. This frees the clip, and, with the rifle open, the pressure of the follower (Zubringer) on the lowest cartridge throws the clip out upwards."
+  },
+  {
+   "phase": "Clear",
+   "title": "Look and feel: chamber and magazine empty",
+   "action": "Look into the chamber and down into the magazine housing, and feel both with a fingertip, until you are certain there is no cartridge and no clip anywhere in the rifle. Put every cartridge you took out in another room.",
+   "box": "none",
+   "prose": "Nothing that follows is safe until this is done. The book takes an empty rifle for granted; this check is ours."
+  },
+  {
+   "phase": "Strip",
+   "title": "Four things come off — and nothing else",
+   "action": "The book lets the soldier take off four things: the bolt, the rifle's rod, the muzzle cover and the sling. Take off the muzzle cover now if your rifle has one, and the sling if it is in the way.",
+   "box": "bilingual",
+   "prose": "Take the rifle apart only as far as the job needs — the book says it in so many words. The bolt is the only part that comes out of the action on the bench.",
+   "quote": "Die Mannschaften dürfen nur Schloß, Stock, Mündungsdeckel und Riemen heraus- bezw. abnehmen und wieder in Verbindung mit dem Gewehr bringen.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Die Reinigung des Gewehrs, Allgemeines, Nr. 75, printed p.24 (PDF p.35)",
+   "quoteLang": "German",
+   "quoteEnglish": "The men (Mannschaften) may only take out or take off the bolt (Schloß), the rod (Stock), the muzzle cover (Mündungsdeckel) and the sling (Riemen), and put them back on the rifle."
+  },
+  {
+   "phase": "Strip",
+   "title": "Bolt out: press the bolt stop out of the way",
+   "action": "With the bolt fully back, press the retaining lug of the bolt stop — on the left side of the receiver — out of the bolt way and draw the bolt out to the rear. Then dab or dust the outside of the rifle.",
+   "box": "bilingual",
+   "prose": "The bolt stop is what holds the bolt in the receiver; pressing its lug out lets the bolt pass. Do not force the bolt past it.",
+   "quote": "Nachdem Mündungsdeckel entfernt, und unter Herausdrücken des Haltestollens vom Schloßhalter aus der Kammerbahn das Schloß der Hülse entnommen ist, wird zunächst das Gewehr äußerlich abgetupft bezw. abgestäubt; alsdann beginnt die Reinigung des Laufinnern.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 91, printed p.31 (PDF p.42)",
+   "quoteLang": "German",
+   "quoteEnglish": "Once the muzzle cover has been removed and the bolt has been taken out of the receiver by pressing the retaining lug (Haltestollen) of the bolt stop (Schloßhalter) out of the bolt way (Kammerbahn), the rifle is first dabbed or dusted off on the outside; then the cleaning of the inside of the barrel begins."
+  },
+  {
+   "phase": "Strip",
+   "title": "Field strip complete",
+   "action": "Rifle, bolt, muzzle cover, rod and sling — that is the whole field strip the Leitfaden gives the soldier. The bolt itself is taken apart only in DEEP CLEAN, and only when the book says so.",
+   "box": "bilingual",
+   "prose": "Everything past this point is the armourer's, and the book forbids the soldier any repair at all. Take a rifle that needs more to a gunsmith.",
+   "quote": "Jedes weitere Zerlegen ist durch den Büchsenmacher, dessen Gehilfen oder unter deren Leitung durch geeignete Leute auszuführen.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Die Reinigung des Gewehrs, Allgemeines, Nr. 75, printed p.25 (PDF p.36)",
+   "quoteLang": "German",
+   "quoteEnglish": "Any further dismantling is to be done by the armourer (Büchsenmacher), his assistants, or suitable men under their direction.",
+   "branch": true
+  },
+  {
+   "phase": "Clean",
+   "title": "The ordinary cleaning: wipe, and a breath of grease",
+   "action": "Most cleanings are just this: wipe out the receiver and the magazine housing with small wooden sticks and rags, wipe the bolt off whole, and give everything a breath-thin coat of grease, the friction points a little more.",
+   "box": "bilingual",
+   "prose": "The book keeps the ordinary cleaning light on purpose. The thorough cleaning below is for a wet or dusty rifle, or after firing.",
+   "quote": "Die Einlassungen, Bohrungen und inneren Wände der Hülse und des Kastens werden mit Holzstäbchen und Lappen ausgewischt, das Schloß — unzerlegt — abgewischt, und alles hauchartig, die Reibestellen etwas stärker, eingefettet",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 89, printed p.31 (PDF p.42)",
+   "quoteLang": "German",
+   "quoteEnglish": "The recesses, bores and inner walls of the receiver and the magazine housing are wiped out with small wooden sticks and rags, the bolt is wiped off without being taken apart, and everything is given a breath-thin coat of grease (hauchartig eingefettet), the friction points (Reibestellen) a little more."
+  },
+  {
+   "phase": "Clean",
+   "title": "Thorough cleaning: only when wet or very dusty",
+   "action": "Give the rifle a thorough cleaning, with the bolt taken apart, when it has got wet or very dusty. The book adds the same after firing for the barrel.",
+   "box": "bilingual",
+   "prose": "The bore steps that follow are the thorough cleaning. Do not take the bolt apart more often than the book asks.",
+   "quote": "Nur wenn das Gewehr naß oder sehr staubig geworden ist, muß eine gründliche Reinigung vorgenommen und das Schloß zerlegt werden.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 90, printed p.31 (PDF p.42)",
+   "quoteLang": "German",
+   "quoteEnglish": "Only when the rifle has become wet or very dusty must a thorough cleaning be carried out and the bolt be taken apart."
+  },
+  {
+   "phase": "Clean",
+   "title": "Flush the barrel with water — two people",
+   "action": "One person holds the rifle upright by the wrist of the stock, muzzle down. The other sets a funnel into the breech, careful not to knock the barrel's breech end, and pours water slowly through the barrel until it runs clear from the muzzle.",
+   "box": "bilingual",
+   "prose": "The book has two men do this together. Alone, lay the rifle on a soft pad while you work the bore.",
+   "quote": "Bei jeder gründlichen Reinigung ist der Lauf mit Wasser auszuspülen.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 91, printed p.31 (PDF p.42)",
+   "quoteLang": "German",
+   "quoteEnglish": "At every thorough cleaning the barrel is to be flushed out with water."
+  },
+  {
+   "phase": "Clean",
+   "title": "Not a drop into the action",
+   "action": "Pour into the funnel only, and slowly, so that no water reaches the magazine housing or the bore of the receiver.",
+   "box": "bilingual",
+   "prose": "Water belongs in the barrel and nowhere else. If any gets into the action, dry it out at once.",
+   "quote": "Hierbei ist auf das Sorgfältigste zu vermeiden, daß Wasser in den Kasten oder in die Hülsenbohrung läuft.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 91, printed p.32 (PDF p.43)",
+   "quoteLang": "German",
+   "quoteEnglish": "In doing so, the greatest care is to be taken that no water runs into the magazine housing or into the receiver bore (Hülsenbohrung)."
+  },
+  {
+   "phase": "Clean",
+   "title": "Slap the last drops out",
+   "action": "With the muzzle still down, slap the stock lightly with the flat of your hand so the drops caught in the corners of the rifling run out.",
+   "box": "bilingual",
+   "prose": "Light slaps, flat hand. The bore is then dried at once.",
+   "quote": "Nach dem Ausgießen sind Tropfen, welche noch in den Zugecken sitzen, durch leichte Schläge mit der flachen Hand an den Schaft zum Abfließen zu bringen.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 91, printed p.32 (PDF p.43)",
+   "quoteLang": "German",
+   "quoteEnglish": "After the pouring, drops still sitting in the corners of the rifling grooves (Zugecken) are to be made to run off by light slaps of the flat hand against the stock (Schaft)."
+  },
+  {
+   "phase": "Clean",
+   "title": "Dry the bore with tow — from the breech",
+   "action": "Hold the rifle level. Put a dry ball of tow into the breech end of the barrel and push it through with the grip end of the wiping rod; repeat with fresh tow until the barrel is dry. Guide the rod in so it never knocks the barrel's breech end.",
+   "box": "bilingual",
+   "prose": "The rod goes in at the breech. A knock on the end of the barrel is damage you do yourself.",
+   "quote": "Beim Einführen des Wischstocks in den Lauf ist besonders darauf zu achten, daß das Laufmundstück nicht bestoßen wird.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 91 a) Mit dem Wischstock, printed p.33 (PDF p.44)",
+   "quoteLang": "German",
+   "quoteEnglish": "When the wiping rod (Wischstock) is put into the barrel, special care is to be taken that the breech end of the barrel (Laufmundstück) is not knocked."
+  },
+  {
+   "phase": "Clean",
+   "title": "Never the wiper end first",
+   "action": "Leave the rod in the barrel, fit a well-wrapped patch on its wiper end, and draw it out of the muzzle, turning it to the left with the rifling. Never push the rod into the barrel wiper end first.",
+   "box": "bilingual",
+   "prose": "Wrap the wiper end carefully, and take the patches gradually thicker so they reach into the corners of the rifling.",
+   "quote": "Das Einführen des Stocks in den Lauf mit dem Wischerende voraus ist verboten.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 91 a) Mit dem Wischstock, printed p.34 (PDF p.45)",
+   "quoteLang": "German",
+   "quoteEnglish": "Putting the rod into the barrel with the wiper end (Wischerende) first is forbidden."
+  },
+  {
+   "phase": "Clean",
+   "title": "Fresh patches until one comes out clean",
+   "action": "Keep going, changing the patch as it fouls, until a patch comes out with no dirt on it.",
+   "box": "bilingual",
+   "prose": "If a patch sticks fast in the barrel, the book sends it to the armourer: take it to a gunsmith rather than hammer the rod.",
+   "quote": "Unter angemessener Erneuerung des Wischpolsters wird dieses Verfahren so lange fortgesetzt, bis keine Schmutzablagerungen mehr auf dem Polster bemerkbar sind.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 91 a) Mit dem Wischstock, printed p.33 (PDF p.44)",
+   "quoteLang": "German",
+   "quoteEnglish": "Renewing the cleaning patch (Wischpolster) as needed, this procedure is continued until no more deposits of dirt can be seen on the patch."
+  },
+  {
+   "phase": "Clean",
+   "title": "Look through the barrel against the light",
+   "action": "Point the barrel at a light and look through it from one end, then from the other.",
+   "box": "bilingual",
+   "prose": "Both ends, every time. Fouling the book could not move with the rod is the armourer's, not the bench's.",
+   "quote": "Bei der Untersuchung des Laufinnern auf Reinheit ist der Lauf gegen das Licht zu richten, und erst von der einen, dann von der anderen Seite hindurchzusehen.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Die Reinigung des Gewehrs, Allgemeines, Nr. 83, printed p.26 (PDF p.37)",
+   "quoteLang": "German",
+   "quoteEnglish": "When the inside of the barrel is examined for cleanliness, the barrel is to be pointed at the light and looked through first from one end, then from the other."
+  },
+  {
+   "phase": "Clean",
+   "title": "Chamber and receiver: a wrapped round stick",
+   "action": "Wrap a round stick in tow or rag and clean the chamber, then the inside of the receiver ring and the bore of the receiver. Clear the recesses with a wrapped wooden splinter.",
+   "box": "bilingual",
+   "prose": "Wood and cloth, not metal: nothing here should scratch.",
+   "quote": "Das Patronenlager, sowie das Innere des Hülsenkopfs und der Hülsenbohrung werden darauf mit dem werg- oder lappenumwickelten Rundholz zunächst gereinigt.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 93, printed p.36 (PDF p.47)",
+   "quoteLang": "German",
+   "quoteEnglish": "The chamber (Patronenlager), and the inside of the receiver ring and of the receiver bore, are then first cleaned with the round stick wrapped in tow (Werg) or rag."
+  },
+  {
+   "phase": "Clean",
+   "title": "Dark metal: dab, never rub",
+   "action": "Clean the dark-finished metal by dabbing it, not rubbing it.",
+   "box": "bilingual",
+   "prose": "Rubbing wears the dark finish off, and the finish is what protects the steel.",
+   "quote": "Die dunkel gehaltenen Metallteile werden nur abgetupft, nicht abgerieben.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Die Reinigung des Gewehrs, Allgemeines, Nr. 79, printed p.26 (PDF p.37)",
+   "quoteLang": "German",
+   "quoteEnglish": "The dark-finished metal parts are only dabbed, not rubbed."
+  },
+  {
+   "phase": "Clean",
+   "title": "Nothing polished, no marks rubbed away",
+   "action": "Do not polish or brighten any part, and leave black rain spots, rust marks and rust pits where they are.",
+   "box": "bilingual",
+   "prose": "Rubbing a mark away takes metal with it. The book treats rust with oil, not abrasion.",
+   "quote": "Ein Polieren und Blankmachen von Gewehrteilen, das Wegputzen der schwarzen, sogenannten Regenflecken, sowie der Rostmarken und Rostnarben ist verboten.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Die Reinigung des Gewehrs, Allgemeines, Nr. 80, printed p.26 (PDF p.37)",
+   "quoteLang": "German",
+   "quoteEnglish": "Polishing and brightening rifle parts, and rubbing away the black so-called rain spots (Regenflecken), as well as rust marks and rust pits, is forbidden."
+  },
+  {
+   "phase": "Clean",
+   "title": "Dry first, then a breath of grease",
+   "action": "Wipe each part completely dry, then give it a fresh, breath-thin film of grease.",
+   "box": "bilingual",
+   "prose": "Grease over dirt or water only seals them in. Dry, then grease.",
+   "quote": "Bei jeder Reinigung muß der betreffende Teil vollkommen trocken gewischt und alsdann von Neuem mit einem Fetthauch versehen werden.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Die Reinigung des Gewehrs, Allgemeines, Nr. 78, printed p.25 (PDF p.36)",
+   "quoteLang": "German",
+   "quoteEnglish": "At every cleaning the part concerned must be wiped completely dry and then given a fresh breath of grease (Fetthauch)."
+  },
+  {
+   "phase": "Clean",
+   "title": "Never so much that it runs",
+   "action": "Keep every film thin enough that nothing can run off, even at the friction points.",
+   "box": "bilingual",
+   "prose": "Grease that runs collects grit and carries it into the action.",
+   "quote": "Das Auftragen von Fett darf — auch an den Reibestellen — niemals in dem Maße geschehen, daß ein Abfließen der Fettung vorkommen kann.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Die Reinigung des Gewehrs, Allgemeines, Nr. 78, printed p.25 (PDF p.36)",
+   "quoteLang": "German",
+   "quoteEnglish": "Grease must never be applied — not even at the friction points — so heavily that the grease could run off."
+  },
+  {
+   "phase": "Clean",
+   "title": "A little oil on the friction points",
+   "action": "Put a little oil on every friction point you can reach — the sear, the bolt way, the recess for the locking lugs — with a wooden splinter or a feather.",
+   "box": "bilingual",
+   "prose": "The book names bone oil or neatsfoot oil, and a splinter or feather to place it. A little is the amount.",
+   "quote": "An sämtlichen zugänglichen Reibestellen, wie Abzugsstollen, Kammerbahn, Ausdrehung für die Kammerwarzen, ist vermittelst eines Spahns oder einer Feder etwas Knochenöl oder Klauenfett anzubringen.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 97, printed p.37 (PDF p.48)",
+   "quoteLang": "German",
+   "quoteEnglish": "At all accessible friction points, such as the sear (Abzugsstollen), the bolt way and the recess for the locking lugs (Kammerwarzen), a little bone oil (Knochenöl) or neatsfoot oil (Klauenfett) is to be applied with a wooden splinter (Spahn) or a feather."
+  },
+  {
+   "phase": "Clean",
+   "title": "The bore: a lightly greased fresh patch",
+   "action": "Grease the bore with fresh patches carrying only a little grease.",
+   "box": "bilingual",
+   "prose": "Fresh, so no fouling goes back in; lightly, so the bore is filmed and not filled.",
+   "quote": "Zum Einfetten des Laufs sind frische, nur wenig gefettete Wischpolster zu verwenden.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 97, printed p.37 (PDF p.48)",
+   "quoteLang": "German",
+   "quoteEnglish": "To grease the barrel, fresh cleaning patches with only a little grease on them are to be used."
+  },
+  {
+   "phase": "Clean",
+   "title": "Wipe the stock with a clean rag",
+   "action": "Wipe the stock off with a clean rag, and clear dust from between the stock and the barrel jacket with a wooden splinter.",
+   "box": "bilingual",
+   "prose": "Wood and a clean rag only.",
+   "quote": "Bei jeder Gewehrreinigung wird der Schaft mit einem reinen Lappen abgewischt.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Die Pflege des Schafts, Nr. 105, printed p.41 (PDF p.52)",
+   "quoteLang": "German",
+   "quoteEnglish": "At every cleaning of the rifle, the stock is wiped off with a clean rag."
+  },
+  {
+   "phase": "Clean",
+   "title": "Faults go to a gunsmith — no repairs at home",
+   "action": "If you find anything wrong — a loose or damaged part, something that will not work — do not repair it. Take the rifle to a gunsmith.",
+   "box": "bilingual",
+   "prose": "The book forbids the soldier any repair; defects go to the armourer. This guide does the same.",
+   "quote": "Der Soldat darf keinerlei Ausbesserungen an seinem Gewehr ausführen.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausbesserungen, Nr. 71, printed p.23 (PDF p.34)",
+   "quoteLang": "German",
+   "quoteEnglish": "The soldier may not carry out any repairs of any kind on his rifle."
+  },
+  {
+   "phase": "Clean",
+   "title": "Look again the next morning",
+   "action": "The morning after cleaning, look the rifle over again, the bore above all, and clean it again if it needs it.",
+   "box": "bilingual",
+   "prose": "Rust shows overnight. The second look is part of the job.",
+   "quote": "Am Morgen nach der Reinigung sind die Gewehre — namentlich das Laufinnere — zu untersuchen und nötigenfalls nochmals zu reinigen.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Die Reinigung des Gewehrs, Allgemeines, Nr. 84, printed p.27 (PDF p.38)",
+   "quoteLang": "German",
+   "quoteEnglish": "On the morning after cleaning, the rifles — in particular the inside of the barrel — are to be examined and, if necessary, cleaned again."
+  }
+ ],
+ "deepSteps": [
+  {
+   "phase": "Deep",
+   "title": "When the bolt comes apart — and the tool it needs",
+   "action": "After firing, wiping and greasing the bolt head, extractor, ejector and firing-pin tip is usually enough. Take the bolt apart only when the rifle has been wet or very dusty, after repeated firing, or when powder gas has got into it.",
+   "box": "bilingual",
+   "prose": "Do the regular cleaning first: the book takes the bolt apart as part of the thorough cleaning, after the barrel. It does it with a bolt key (Schloßschlüssel), a small tool issued with the rifle. Without one, leave the bolt whole: the book's no-key method is its own exception, and this guide does not use it.",
+   "quote": "Die Reinigung des Schlosses nach dem Schießen kann sich gewöhnlich auf Verschlußkopf, Auszieher, Auswerfer und Schlagbolzenspitze beschränken, welche rein zu wischen und einzufetten sind.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 104, printed p.41 (PDF p.52)",
+   "quoteLang": "German",
+   "quoteEnglish": "Cleaning the bolt after firing can usually be limited to the bolt head (Verschlußkopf), extractor (Auszieher), ejector (Auswerfer) and firing-pin tip (Schlagbolzenspitze), which are to be wiped clean and greased."
+  },
+  {
+   "phase": "Deep",
+   "title": "Let the mainspring down; bolt head and extractor off",
+   "action": "Hold the bolt body in your left hand, bolt head forward, bolt knob to the right. With your right hand round the cocking piece and firing-pin nut, pull back a little and turn left to let the mainspring down. Then take out the bolt head and take off the extractor.",
+   "box": "bilingual",
+   "prose": "The spring is under load until it is let down; keep a firm grip and let it go slowly.",
+   "quote": "Schloß mit der linken Hand an der Kammer umfassen, Verschlußkopf nach vorn, Kammerknopf nach rechts zeigend; Schlößchen und Schlagbolzenmutter mit der rechten Hand umfassend, etwas anziehen und, nach links drehend, Schlagbolzenfeder abspannen, Verschlußkopf herausnehmen, Auszieher abnehmen",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 98, printed p.37 (PDF p.48)",
+   "quoteLang": "German",
+   "quoteEnglish": "Grip the bolt with the left hand at the bolt body, bolt head pointing forward and bolt knob (Kammerknopf) to the right; gripping the cocking piece (Schlößchen) and firing-pin nut (Schlagbolzenmutter) with the right hand, pull a little and, turning to the left, let the mainspring (Schlagbolzenfeder) down; take out the bolt head; take off the extractor"
+  },
+  {
+   "phase": "Deep",
+   "title": "Bolt key on the firing-pin tip",
+   "action": "Set the bolt key carefully on the firing-pin tip, press the bolt body with the key against the inside of your right palm, and turn until the key's lug has entered the recess in the bolt body.",
+   "box": "bilingual",
+   "prose": "The key holds the firing pin against its spring while the rear parts come off.",
+   "quote": "Schloßschlüssel vorsichtig auf die Schlagbolzenspitze setzen",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 98, printed p.37 (PDF p.48)",
+   "quoteLang": "German",
+   "quoteEnglish": "Set the bolt key (Schloßschlüssel) carefully on the firing-pin tip"
+  },
+  {
+   "phase": "Deep",
+   "title": "Safety forward; unscrew the firing-pin nut",
+   "action": "Push the safety forward with your left thumb and unscrew the firing-pin nut.",
+   "box": "bilingual",
+   "prose": "The key is still holding the spring. Keep the bolt pressed into your palm.",
+   "quote": "Sicherung mit dem Daumen der linken Hand nach vorn drücken und Schlagbolzenmutter abschrauben;",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 98, printed p.38 (PDF p.49)",
+   "quoteLang": "German",
+   "quoteEnglish": "Push the safety (Sicherung) forward with the thumb of the left hand and unscrew the firing-pin nut;"
+  },
+  {
+   "phase": "Deep",
+   "title": "Safety and cocking piece off",
+   "action": "Take off the safety with its spring, and the cocking piece.",
+   "box": "bilingual",
+   "prose": "Small parts: lay them out in the order they came off.",
+   "quote": "Sicherung mit Sicherungsfeder und Schlößchen abnehmen",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 98, printed p.38 (PDF p.49)",
+   "quoteLang": "German",
+   "quoteEnglish": "Take off the safety with its safety spring (Sicherungsfeder), and the cocking piece"
+  },
+  {
+   "phase": "Deep",
+   "title": "Key off; firing pin and spring out",
+   "action": "Turn the bolt key back the opposite way and take it off carefully, then take out the firing pin and the mainspring.",
+   "box": "bilingual",
+   "prose": "That is as far as the soldier takes the bolt. Nothing else in it comes apart.",
+   "quote": "Schloßschlüssel durch entgegengesetzte Drehung, wie beim Aufsetzen, vorsichtig abnehmen, Schlagbolzen und Schlagbolzenfeder herausnehmen.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 98, printed p.38 (PDF p.49)",
+   "quoteLang": "German",
+   "quoteEnglish": "Take the bolt key off carefully by turning it the opposite way from when it was put on; take out the firing pin (Schlagbolzen) and the mainspring."
+  },
+  {
+   "phase": "Deep",
+   "title": "Oil the bolt parts in a rag",
+   "action": "Drip a few drops of oil onto a clean rag of a good size and rub them in evenly. Wrap each bolt part in it in turn and rub it with both hands.",
+   "box": "bilingual",
+   "prose": "Once the parts are clean — a thorough wipe is usually enough where there is no rust — this is how the book oils them. Wipe out the recesses and bores with a lightly greased rag on a small stick.",
+   "quote": "In einen entsprechend großen, reinen Lappen werden einige Tropfen Knochenöl oder Klauenfett geträufelt, gleichmäßig verrieben, die Schloßteile einzeln darin eingewickelt und mit beiden Händen eingerieben.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 99, printed p.38 (PDF p.49)",
+   "quoteLang": "German",
+   "quoteEnglish": "A few drops of bone oil or neatsfoot oil are dripped onto a suitably large, clean rag and rubbed in evenly; the bolt parts are wrapped in it one at a time and rubbed with both hands."
+  },
+  {
+   "phase": "Deep",
+   "title": "Back together in reverse order",
+   "action": "Put the bolt back together in the reverse order — the reassembly list below follows the book line by line.",
+   "box": "bilingual",
+   "prose": "The bolt key goes back on for the firing-pin nut, and comes off before the bolt head goes on.",
+   "quote": "Ist das Schloß gereinigt, nachgesehen und eingefettet, so wird es in umgekehrter Reihenfolge wie beim Zerlegen zusammengesetzt.",
+   "cite": "Leitfaden betreffend das Gewehr 88 und seine Munition — Munich 1894 — title page (PDF p.6): \"München 1894. Gedruckt im K. Bayerischen Kriegsministerium.\"; its reverse (PDF p.7): \"Ausgegeben mit Kriegs-Ministerial-Reskript vom 31. Juli 1894 № 16148.\" (both read off the page images) — II. Abschnitt — Ausführung der Reinigung, Nr. 100, printed p.39 (PDF p.50)",
+   "quoteLang": "German",
+   "quoteEnglish": "Once the bolt has been cleaned, inspected and greased, it is put together in the reverse order of taking it apart."
+  }
+ ],
+ "cleaning": [
+  {
+   "name": "WHEN",
+   "tasks": [
+    "Ordinarily: receiver and magazine housing wiped out with wooden sticks and rags, the bolt wiped whole, a breath of grease everywhere",
+    "Thoroughly — bore flushed, bolt taken apart — only when the rifle is wet or very dusty, and the bore after firing"
+   ]
+  },
+  {
+   "name": "BORE",
+   "tasks": [
+    "Flushed with water from the breech, rifle muzzle down, until it runs clear — never into the action",
+    "Last drops slapped out against the stock",
+    "Dried with tow balls pushed from the breech with the rod's grip end; never knock the barrel's breech end",
+    "Patched out of the muzzle, turning with the rifling; never wiper end first",
+    "Fresh patches until one comes out clean; a stuck patch goes to a gunsmith"
+   ]
+  },
+  {
+   "name": "CHAMBER & RECEIVER",
+   "tasks": [
+    "Chamber, receiver ring and receiver bore with a round stick wrapped in tow or rag",
+    "Recesses with a wrapped wooden splinter"
+   ]
+  },
+  {
+   "name": "METAL & STOCK",
+   "tasks": [
+    "Dark metal dabbed, never rubbed",
+    "Nothing polished; rain spots, rust marks and rust pits left alone",
+    "Stock wiped with a clean rag; dust between stock and barrel jacket cleared with a splinter"
+   ]
+  },
+  {
+   "name": "LUBRICATION",
+   "tasks": [
+    "Every part wiped dry first, then a breath of grease",
+    "Never so much that it can run, even at the friction points",
+    "A little oil on the sear, bolt way and locking-lug recess, with a splinter or feather",
+    "The bore greased with fresh, lightly greased patches"
+   ]
+  },
+  {
+   "name": "INSPECTION",
+   "tasks": [
+    "The barrel looked through against the light from both ends",
+    "No repairs: anything wrong goes to a gunsmith",
+    "Looked over again the next morning, the bore above all"
+   ]
+  }
+ ],
+ "cleanMap": {
+  "screens": [
+   {
+    "g": 0,
+    "steps": [
+     7,
+     8
+    ]
+   },
+   {
+    "g": 1,
+    "steps": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   },
+   {
+    "g": 2,
+    "steps": [
+     16
+    ]
+   },
+   {
+    "g": 3,
+    "steps": [
+     17,
+     18,
+     23
+    ]
+   },
+   {
+    "g": 4,
+    "steps": [
+     19,
+     20,
+     21,
+     22
+    ]
+   },
+   {
+    "g": 5,
+    "steps": [
+     15,
+     24,
+     25
+    ]
+   }
+  ]
+ },
+ "reassembly": [
+  "The bolt, in the reverse order of taking it apart (the book, printed pp.39–40): slide the mainspring onto the firing pin and push it into the bolt body.",
+  "Bolt key on the firing-pin tip, the bolt pressed against your right palm and turned until the recess in the bolt body has passed over the key's lug.",
+  "Turn the firing pin so its flat faces away from the bolt knob; put the cocking piece on so its lug faces the matching cut in the bolt body; fit the safety with its spring into the cocking piece, safety to the left and pushed forward.",
+  "Screw on the firing-pin nut until the end of the firing pin's thread is flush with the back of the nut, the nut's nose lines up with the cocking piece's nose, and the safety snaps in. Take the bolt key off carefully.",
+  "Fit the bolt head with its extractor so its guide lug is opposite the bolt knob. Grip the cocking piece and firing-pin nut, pull a little and turn right until the cocking piece's lug sits in the notch at the rear of the bolt body: the bolt is cocked.",
+  "Slide the bolt into the receiver while pressing the bolt stop out of the way, pull the trigger, turn the bolt handle down to the right, and check that it all moves freely (printed p.41).",
+  "Clean the rod, the muzzle cover and the sling, give their metal parts a breath of grease, and put them back on (printed p.41)."
+ ],
+ "fncheck": "The book's own check (printed p.41): with the bolt back in, the trigger pulled and the handle turned down, the action is worked to check that it moves freely. The book prints no other function check. A rifle that does not move freely, or has anything wrong with it, is not repaired on the bench: the book sends it to the armourer — take it to a gunsmith.",
+ "deepAfterClean": true
+}
