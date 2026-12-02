@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 39 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 39,
- "to": 74,
+ "to": 75,
  "rows": [
   {
    "id": "griffinarmamentduallok5am",
@@ -542,6 +542,23 @@
    "guideSha256": "33d880747cbaf25e61019269b5f28d1f823ad05219212f11e6330372fe35c226",
    "cal": "{\"chs\":[\".243 Win\",\".270 Win\",\".30-06\",\".300 Win Mag\",\".308 Win\",\"6.5 Creedmoor\",\"6.5 PRC\",\"6.8 Western\",\"7mm Rem Mag\"]}",
    "calSha256": "e6b21606e7ce5caf420a3029e17a35e0c0d43ed670a18a025c9f6e17ff74e4e0",
+   "calV": 38
+  },
+  {
+   "id": "huxwrxflow9k",
+   "maker": "HUXWRX",
+   "model": "FLOW 9k",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "huxwrxflow9k",
+   "guideSha256": "70ce4e36f3fb79fdba24227dfd381d7464105485bf752c0954cf3aaf5d3ef794",
+   "cal": "{\"rl\":[\"9mm\",\".22 LR\",\".17 HMR\",\"5.7x28\",\".300 BLK\",\".350 Legend\"]}",
+   "calSha256": "893b4274f21c5475d7cae96246551aaa825b1bfbcfe86f394f774992bf1e54a8",
    "calV": 38
   },
   {

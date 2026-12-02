@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 21 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 21,
- "to": 74,
+ "to": 75,
  "rows": [
   {
    "id": "radianmodel1",
@@ -24888,8 +24888,7 @@
    "chamberings": [],
    "guide": true,
    "guideId": "huxwrxflow9k",
-   "guideSha256": "1886a34313c58e1e5dcb69e5c0fc148aec5f5df5494140a626d5b35478ebeb98",
-   "bestPractices": true,
+   "guideSha256": "70ce4e36f3fb79fdba24227dfd381d7464105485bf752c0954cf3aaf5d3ef794",
    "cal": "{\"rl\":[\"9mm\",\".22 LR\",\".17 HMR\",\"5.7x28\",\".300 BLK\",\".350 Legend\"]}",
    "calSha256": "893b4274f21c5475d7cae96246551aaa825b1bfbcfe86f394f774992bf1e54a8",
    "calV": 38

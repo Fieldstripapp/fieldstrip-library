@@ -1,152 +1,199 @@
 {
- "bpLabel": "Fieldstrip Best Practices guide. Fieldstrip does not yet have a guide built from a maker's manual for this model, so we built this from general best practices for this type of suppressor. It does not represent manufacturer data. If you obtain the factory manual, follow it over this guide. Never disassemble a suppressor unless its maker documents it.",
- "bpClass": "BP-SUP-SC",
- "bpTemplateVersion": 1,
  "row": "huxwrxflow9k",
  "make": "HUXWRX",
  "model": "FLOW 9k",
- "cleanIntro": "No maker procedure exists for the HUXWRX FLOW 9k, so this guide treats it as a sealed can: nothing on it is opened, unscrewed or taken apart, whatever it looks like. Everything an owner can do safely is on the outside — take it off the host correctly, keep the mount and threads free of carbon, check that it is tight, look for the signs of trouble, store it dry, and know when it has to go back to HUXWRX.\n\nListed in Fieldstrip as multi-caliber. The caliber rating marked on the can itself is the limit — not this guide, and not the listing.",
+ "sourcedFrom": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages (UNKNOWN — read off the manual's own pages)",
+ "sourceSha256": "f83ee1ed39680158d48ef7442e070f816de72f1ef8a5bb86a90413d77aac817d",
+ "cleanIntro": "This guide is HUXWRX's own FLOW 9k Ti instruction manual: a one-piece 3D-printed titanium pistol can with a HUB piston adaptor and a booster assembly on a 1/2x28 piston, torqued at the factory. The body itself never opens; what comes off is the mount. Before each session the booster's piston, spring and O-ring get a light coat of high-temperature grease and the O-ring is checked, and every 1,000 rounds or less the suppressor and its pistol mounting parts are cleaned. HUXWRX's spec sheet rates the FLOW 9k Ti for 9mm, 22 LR, 17 HMR, 5.7, 300 BO subsonic and supersonic, and 350 Legend. ⚠ The FLOW 9k PCC is a different can: heat-treated stainless steel on a HUB direct thread adapter, with its own HUXWRX book and different torque figures. If your can is the PCC, this guide is not its book.",
  "steps": [
   {
    "phase": "Clear",
-   "title": "Host unloaded and the action open before the can moves",
-   "action": "Unload the host firearm, open the action and look: chamber empty, magazine out or empty. Keep the muzzle pointed somewhere safe the whole time the can is coming off — your hand is about to be in front of it.",
+   "title": "Unloaded, and the ammunition off the bench",
+   "action": "HUXWRX prints this warning at the head of both its installation and its cleaning sections: magazine out, every round moved out of the workspace, and the chamber checked by eye and by finger. Do it before a wrench goes near the muzzle, whether the can is coming off or going on. The host's own manual is the authority on how its action is cleared.",
    "box": "none",
-   "prose": "This guide is for the suppressor, not the firearm. Clear the host the way the host's own manual describes."
+   "prose": "Every removal on this can is wrench work directly in front of the muzzle.",
+   "quote": "Ensure the firearm is unloaded. Remove the magazine and all ammunition from the workspace. Visually and physically check that the chamber is clear.",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — CLEANING AND MAINTENANCE, WARNING, p.2",
+   "warn": "Unloaded and checked before a wrench goes near the muzzle.",
+   "warnSrc": "ours"
   },
   {
    "phase": "Clear",
-   "title": "Let it cool before a bare hand goes near it",
-   "action": "A suppressor stays hot long after the barrel feels warm, hot enough to burn through an ordinary glove. Wait until it is cool to the touch, or handle it only in heat-resistant gloves, and set it down on something that cannot burn or melt.",
+   "title": "Let it cool before you handle it",
+   "action": "A suppressor that has just been fired can be hot enough to burn skin and scorch clothing. Let it cool before you touch it, and set it down where it cannot burn anything while it does. HUXWRX's cleaning warning also asks for safety glasses and chemical-resistant gloves for the work that follows.",
+   "box": "limit",
+   "prose": "The book's lead warning applies to the cleaning too: work where the air moves and wash your hands afterwards.",
+   "quote": "The suppressor system can reach extremely hot temperatures. Use caution before handling after use. Avoid contact with skin or clothing when hot.",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — WARNING, p.1",
+   "warn": "Hot cans burn. Wait before you handle it.",
+   "warnSrc": "ours"
+  },
+  {
+   "phase": "Clear",
+   "title": "The booster is for a recoiling barrel",
+   "action": "The FLOW 9k Ti ships with its booster assembly, and HUXWRX says the booster with its spring is what lets the can work on a host whose barrel moves to cycle, such as a tilting-barrel pistol. The fixed barrel spacer and the direct thread adapter are only for a host whose barrel is fixed. Know which mount is in your can before it goes on a gun, and make sure the ammunition is the correct caliber for the suppressor.",
    "box": "none",
-   "prose": "⛔ Never cool a hot can with water, solvent or compressed air."
+   "prose": "A recoiling-barrel pistol needs the booster with its spring.",
+   "quote": "The booster assembly with spring is necessary to function on weapon systems where the barrel reciprocates to cycle.",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — ACCESSORY INSTALLATION, item 1, p.1",
+   "warn": "Booster with spring on a barrel that reciprocates.",
+   "warnSrc": "ours"
   },
   {
    "phase": "Strip",
-   "title": "Off the host — and that is the whole strip",
-   "action": "Take it off the way it went on. On ordinary right-hand threads a can screwed straight onto the barrel turns counter-clockwise, seen from behind the gun, to come off. A quick-detach can releases its latch or collar first, then comes off the muzzle device. If carbon has it stuck, use steady hand pressure or a strap wrench on the tube — never pliers, a pipe wrench or a vice, which can crush the tube.",
+   "title": "Off the host with the included wrench",
+   "action": "If the host is a handgun, lock the slide open first, as the book does to make room for the wrench. Put the included wrench on the can's mount, with an adjustable wrench on the piston wrench flats, and unscrew the suppressor from the barrel. It went on tightened to the barrel with the wrench, so expect it to need the tools rather than a hand on the tube.",
    "box": "none",
-   "prose": "⛔ Nothing else comes off. The mount, the end caps and whatever is inside stay exactly as they are: this guide carries no procedure from HUXWRX for this can, and a suppressor is never opened without its maker's. If it will not come off the host, stop and contact HUXWRX."
+   "prose": "The wrenches go on the flats the book names, not on the titanium body.",
+   "quote": "To detach the suppressor from the host firearm use the included wrench and an adjustable wrench on the piston wrench flats to remove the suppressor from the host firearm.",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — CLEANING AND MAINTENANCE, Booster and Fixed Barrel Assembly, p.2",
+   "warn": "Wrenches on the flats, not on the tube.",
+   "warnSrc": "ours"
   },
   {
-   "phase": "Inspect",
-   "title": "Carbon on the threads and the mount",
-   "action": "With the can off, look at the host's muzzle threads and shoulder, and at the threads or taper and the seating face of the can's mount. Hard carbon there is what stops a can seating square, and what makes one seize on or work loose. It comes off before the can goes back on — the cleaning list covers how.",
+   "phase": "Strip",
+   "title": "Booster assembly out of the housing",
+   "action": "Put the included wrench on the piston base flats and, if it needs an opposing force, an adjustable wrench on the piston flats, then unscrew the booster assembly (or the fixed barrel assembly, if that is what is fitted) from the housing. Lay out the piston, the spring and the piston base where none of them can roll away. The titanium body stays as it is.",
    "box": "none",
-   "prose": "The mount is the part of a suppressor that fails dangerously, so it gets the most attention."
+   "prose": "If a joint will not break free with the wrenches where the book puts them, stop and contact HUXWRX customer service rather than adding force.",
+   "quote": "To detach the booster or fixed barrel assembly from the housing, use the included wrench on the piston base flats along with an adjustable wrench on the piston flats if necessary.",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — CLEANING AND MAINTENANCE, Booster and Fixed Barrel Assembly, p.2",
+   "warn": "Wrenches on the flats the book names. No extra force.",
+   "warnSrc": "ours"
   },
   {
-   "phase": "Inspect",
-   "title": "Look straight through it",
-   "action": "Hold the can up to a light and look through the bore from each end. You should see one clean, round circle of light, centred. Anything in the way — debris, water, a lip of metal, a torn or off-centre hole — means it does not go back on the gun.",
-   "box": "none",
-   "prose": "Firing into an obstruction can wreck the can and injure the shooter."
+   "phase": "Clean",
+   "title": "Check the O-ring in the piston base",
+   "action": "Look at the O-ring on the inside of the piston base for damage before each session. HUXWRX names the replacement exactly: a 018 size Viton O-ring. A damaged O-ring is removed and replaced, never put back.",
+   "box": "limit",
+   "prose": "The size is in the book, so the right O-ring can be bought before it is needed.",
+   "quote": "Inspect the O-ring on the inside of the Piston Base for damage before each session. If damaged, remove and replace it with a 018 size Viton O-ring.",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — CLEANING AND MAINTENANCE, Booster and Fixed Barrel Assembly, p.2"
   },
   {
-   "phase": "Inspect",
-   "title": "The outside of the tube",
-   "action": "Turn it in your hands and look for dents, bulges, cracks, a bent end cap or any burn-through. A dent can push the inside of the can into the bullet's path.",
+   "phase": "Clean",
+   "title": "A light coat of high-temperature grease",
+   "action": "Before each session, put a light coat of high-temperature grease on the bearing surfaces of the piston, the spring and the O-ring. HUXWRX asks for this every session, so it belongs to every range trip, not to the Deep Clean. A light coat, as the book says: the grease is for the surfaces that slide.",
    "box": "none",
-   "prose": "Damage you can see is a reason to stop and contact HUXWRX, not to keep shooting it and see."
+   "prose": "High-temperature grease, as the book specifies.",
+   "quote": "HUXWRX recommends applying a light coat of hightemperature grease on the bearing surfaces of the piston, spring, and O-ring before each session.",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — CLEANING AND MAINTENANCE, Booster and Fixed Barrel Assembly, p.2"
   },
   {
-   "phase": "Inspect",
-   "title": "Know the signs of a baffle strike",
-   "action": "A baffle strike is a bullet touching the inside of the can. The signs: the exit hole is torn, enlarged or off-centre; there are metal shavings or a bright fresh mark at the front; it suddenly sounds different; bullets start keyholing on the target. Any one of them puts the can out of service.",
+   "phase": "Clean",
+   "title": "Every thread clean before it goes back together",
+   "action": "Clean every thread you are about to put back together: the barrel's, the piston's, the piston base's and the housing's. HUXWRX asks for clean threads before every assembly it describes, and a thread with fouling in it will not seat or torque as the book intends. Check the barrel and the mount share a thread pattern before the can goes back on.",
    "box": "none",
-   "prose": "The usual causes are a can that was not seated square, a damaged or misaligned mount, or the wrong caliber through it."
+   "prose": "Clean threads are what let the can bottom out square on the barrel.",
+   "quote": "Ensure all threads are clean before assembly.",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — ACCESSORY INSTALLATION, item 3, p.1"
   },
   {
-   "phase": "Inspect",
-   "title": "Listen for a new rattle",
-   "action": "Shake it gently by your ear. A new rattle, or anything you can feel shifting inside that did not before, means something has come loose. Do not fire it.",
-   "box": "none",
-   "prose": "A faint sound from carbon flakes is common. Anything you can feel moving is a job for HUXWRX."
-  },
-  {
-   "phase": "Inspect",
-   "title": "When it goes back to HUXWRX",
-   "action": "Send it to HUXWRX for inspection if: it shows any sign of a strike; it was fired with an obstruction in it or after a squib load; the tube is dented or cracked; it rattles; it will not come off the host or will not seat square, or the circle of light through it has visibly narrowed. Contact HUXWRX before you ship it — they will tell you how to send a registered suppressor back legally.",
-   "box": "none",
-   "prose": "For a can whose construction is unknown, the maker is the only way inside it."
+   "phase": "Strip",
+   "title": "Field strip complete",
+   "action": "The can is off the host and the booster assembly is out, its O-ring checked and its bearing surfaces greased. The titanium body stays as it is for this clean: HUXWRX's maintenance cycle for the suppressor and the pistol mounting parts is every 1,000 rounds or less, which is the Deep Clean.",
+   "box": "limit",
+   "prose": "Reassembly for this path is the booster back in and the can back on the host.",
+   "quote": "Recommended maintenance cycle for the suppressor or pistol mounting assembly parts is every 1000 rounds or less.",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — CLEANING AND MAINTENANCE, FLOW 9k Ti Suppressor, p.2",
+   "branch": true
   }
  ],
- "deepAbsentReason": "There is no deep clean for the HUXWRX FLOW 9k, and this guide will not invent one. Fieldstrip does not yet have a guide built from a manual by HUXWRX for this model, so nothing about how it is built inside is known to this guide — and a can whose construction is unknown is treated as sealed. Fouling inside it, a rattle, a strike, or a can that will not come off goes to HUXWRX, not onto the bench.",
+ "deepSteps": [
+  {
+   "phase": "Strip",
+   "title": "Down to the parts in the exploded view",
+   "action": "Every 1,000 rounds or less, take the mounting parts down to the individual components the book's exploded assembly view shows. HUXWRX says the hub piston adaptor and the booster assembly can be removed from the suppressor and broken down for further cleaning: the piston base, the piston, the spring and the O-ring. An adjustable wrench on the piston flats is the book's opposing force for loosening the piston base from the hub piston housing.",
+   "box": "none",
+   "prose": "The book names no tool for the hub piston adaptor itself; if it does not come free, ask HUXWRX customer service rather than improvising one.",
+   "quote": "Disassemble to the individual components shown in the exploded assembly view.",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — CLEANING AND MAINTENANCE, FLOW 9k Ti Suppressor, p.2"
+  },
+  {
+   "phase": "Strip",
+   "title": "The body is one piece and does not open",
+   "action": "The FLOW 9k Ti body is a solid, one-piece 3D-printed titanium suppressor with a high-temperature Cerakote finish. There is no end cap and no baffle stack to take out, and HUXWRX's warning says not to disassemble the system beyond the level its manual shows. The body is cleaned as it is.",
+   "box": "limit",
+   "prose": "Anything past the mounting parts is a question for HUXWRX, not for the bench.",
+   "quote": "Do not disassemble the suppressor system beyond required level, as shown in this manual, for standard maintenance.",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — WARNING, p.1",
+   "warn": "Nothing past the hub piston adaptor and the booster.",
+   "warnSrc": "ours"
+  },
+  {
+   "phase": "Clean",
+   "title": "Clean the suppressor on its own",
+   "action": "With the mounting parts out, clean the suppressor separately. HUXWRX recommends its own Suppressor Sauce as the standard cleaning and maintenance solution for this can, designed for its Flow Through internal geometry; use it as its own instructions direct. Wear safety glasses and chemical-resistant gloves, and work where the air moves.",
+   "box": "none",
+   "prose": "The book gives no soak time and no other method for the body, so nothing is added to it here.",
+   "quote": "Once these parts have been removed from the suppressor, the suppressor can be cleaned separately.",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — CLEANING AND MAINTENANCE, FLOW 9k Ti Suppressor, p.2"
+  },
+  {
+   "phase": "Clean",
+   "title": "Threads clean before reassembly",
+   "action": "Before anything goes back together, clean every thread on the pistons, the piston base, the hub piston adaptor and the housing. HUXWRX repeats the clean-threads instruction in its maintenance section as well as before every assembly.",
+   "box": "none",
+   "prose": "Clean threads, then the high-temperature grease on the piston, spring and O-ring.",
+   "quote": "Ensure all threads are clean before reassembly.",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — CLEANING AND MAINTENANCE, FLOW 9k Ti Suppressor, p.2"
+  },
+  {
+   "phase": "Strip",
+   "title": "Piston base back in, torqued",
+   "action": "Grease the bearing surfaces of the piston, spring and O-ring, refit the booster assembly to the housing, and tighten the piston base with the included 9 & 45 Wrench, firmly by hand or with a 1/4-inch drive torque wrench to 100 lbf-in (115 kgf-cm). HUXWRX asks for the hub piston housing and the piston base to be firmly tightened or torqued before firing.",
+   "box": "limit",
+   "prose": "The same figure applies to a direct thread adapter in place of the booster.",
+   "quote": "Tighten the piston base or direct thread adapter using the included 9 & 45 Wrench, firmly by hand or using a ¼ drive torque wrench to 100 lbf-in (115 kgf-cm).",
+   "cite": "FLOW 9k Ti INSTRUCTION MANUAL — UNKNOWN — read off the manual's own pages — ACCESSORY INSTALLATION, item 6, p.1"
+  }
+ ],
  "cleaning": [
   {
-   "name": "MUZZLE THREADS & SHOULDER",
+   "name": "BOOSTER — EVERY SESSION",
    "tasks": [
-    "Nylon or brass brush to break the carbon off the threads and the shoulder",
-    "Wipe with a cloth lightly dampened with gun solvent, then a dry cloth",
-    "Threads left clean and DRY — no oil, grease, anti-seize or thread-locker: whether this can wants any of them is a question for its maker, not something to guess"
+    "Booster assembly out of the housing: the included wrench on the piston base flats, an adjustable wrench on the piston flats if needed",
+    "The O-ring inside the piston base checked for damage; a damaged one replaced with a 018 size Viton O-ring",
+    "A light coat of high-temperature grease on the bearing surfaces of the piston, spring and O-ring"
    ]
   },
   {
-   "name": "THE CAN'S MOUNT — FROM THE OUTSIDE",
+   "name": "THREADS",
    "tasks": [
-    "Brush loose carbon off the mount's threads or taper and its seating face",
-    "A dry cloth over the mount face — nothing pushed into the can",
-    "⛔ The mount stays in the can: it does not come out"
+    "Barrel and mount thread patterns match",
+    "Every thread clean before assembly: barrel, piston, piston base and housing"
    ]
   },
   {
-   "name": "QUICK-DETACH SEAT (if yours is QD)",
+   "name": "SUPPRESSOR — EVERY 1,000 ROUNDS OR LESS",
    "tasks": [
-    "Brush the taper or seat on the muzzle device — carbon on it stops the can locking up square",
-    "The latch or collar moves freely by hand; if it binds, stop and contact the maker"
+    "This group is the Deep Clean: the mounting parts down to the components in the exploded view",
+    "Suppressor Sauce is HUXWRX's recommended cleaning solution; use it as its own instructions direct",
+    "Do not disassemble the suppressor body: it is one piece and is cleaned as it is"
    ]
   },
   {
-   "name": "OUTSIDE OF THE TUBE",
+   "name": "WHILE YOU CLEAN",
    "tasks": [
-    "Wiped down with a dry cloth",
-    "A can that got wet dries completely, standing on end, before it is stored or fired"
-   ]
-  },
-  {
-   "name": "THE BORE — NOTHING THROUGH IT",
-   "tasks": [
-    "⛔ No patch, rod or bore brush through the can — a patch can lodge inside it",
-    "⛔ No soaking, no solvent fill, no ultrasonic bath: what this can is made of and how it is sealed is unknown, and either can damage it"
-   ]
-  },
-  {
-   "name": "STORAGE",
-   "tasks": [
-    "Stored off the host, clean and dry",
-    "Never shut in a case or bag while still damp",
-    "A thread protector back on the host's muzzle",
-    "Round count kept — the maker will ask for it if the can ever goes back"
+    "Safety glasses and chemical-resistant gloves",
+    "Adequate ventilation, and hands washed thoroughly afterwards: cleaning exposes you to lead"
    ]
   }
  ],
  "cleanMap": {
   "screens": [
    {
-    "s": 3
-   },
-   {
-    "s": 4
-   },
-   {
-    "s": 5
-   },
-   {
-    "s": 6
-   },
-   {
-    "s": 7
-   },
-   {
-    "s": 8
-   },
-   {
     "g": 0,
-    "steps": []
+    "steps": [
+     5,
+     6
+    ]
    },
    {
     "g": 1,
-    "steps": []
+    "steps": [
+     7
+    ]
    },
    {
     "g": 2,
@@ -155,24 +202,19 @@
    {
     "g": 3,
     "steps": []
-   },
-   {
-    "g": 4,
-    "steps": []
-   },
-   {
-    "g": 5,
-    "steps": []
    }
   ]
  },
  "reassembly": [
-  "Threads on the host and in the can clean and dry before it goes back on.",
-  "Start it by hand, square to the bore — it should spin on freely. If it binds or goes on crooked, back it off and start again; never force a cross-thread.",
-  "Run it down until it seats firmly against the shoulder or the muzzle device, with no gap you can see or catch a fingernail in. ⛔ A gap means it is not seated — do not fire.",
-  "Snug it firmly by hand, or with the wrench supplied with the can if it came with one. No cheater bar, and no tool on the tube that can crush it.",
-  "Quick-detach: latch or collar fully engaged, then pull and twist the can — it must not move.",
-  "Look through it once more before the first shot."
+  "Clean every thread before assembly: the pistons, the piston base, the hub piston adaptor, the housing and the host barrel.",
+  "Put a light coat of high-temperature grease on the bearing surfaces of the piston, spring and O-ring, and fit a 018 size Viton O-ring if the old one was damaged.",
+  "Refit the booster assembly (or the fixed barrel assembly) to the housing and tighten the piston base with the included 9 & 45 Wrench, firmly by hand or with a 1/4-inch drive torque wrench to 100 lbf-in (115 kgf-cm).",
+  "Handgun host: lock the slide open. Check the barrel and the piston share a thread pattern, thread the suppressor on until it bottoms out on the crown or shoulder of the barrel, and tighten the piston to the barrel with the included wrench, firmly by hand or with a 1/4-inch drive torque wrench to 125 lbf-in (144 kgf-cm)."
  ],
- "fncheck": "Host still unloaded: the can is on, seated with no gap, and does not turn when you try it by hand. Check it again at the start of every session and after the first string of fire — a can that heats and cools can work loose. One that has loosened comes off, gets inspected and goes back on clean; one that keeps loosening goes to HUXWRX."
+ "fncheck": "Before the first shot, confirm the hub piston housing and the piston base are firmly tightened or torqued, which HUXWRX requires before firing, and that the suppressor bottomed out on the barrel's crown or shoulder and was tightened on the piston with the included wrench. On a recoiling-barrel pistol the booster assembly with its spring must be the mount fitted; the fixed barrel spacer and the direct thread adapter are for fixed barrels only.",
+ "reassemblyRoutine": [
+  "Clean the threads, put a light coat of high-temperature grease on the bearing surfaces of the piston, spring and O-ring, refit the booster assembly to the housing, and tighten the piston base with the included 9 & 45 Wrench, firmly by hand or with a 1/4-inch drive torque wrench to 100 lbf-in (115 kgf-cm).",
+  "Handgun host: lock the slide open. Check the barrel and the piston share a thread pattern, thread the suppressor on until it bottoms out on the crown or shoulder of the barrel, and tighten the piston to the barrel with the included wrench, firmly by hand or with a 1/4-inch drive torque wrench to 125 lbf-in (144 kgf-cm)."
+ ],
+ "fncheckRoutine": "Before the first shot, confirm the booster assembly you refitted is firmly tightened or torqued, which HUXWRX requires before firing, and that the suppressor bottomed out on the barrel's crown or shoulder and was tightened on the piston with the included wrench. On a recoiling-barrel pistol the booster assembly with its spring must be the mount fitted."
 }

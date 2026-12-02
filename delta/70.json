@@ -1,8 +1,25 @@
 {
  "_doc": "Everything a client holding version 70 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 70,
- "to": 74,
+ "to": 75,
  "rows": [
+  {
+   "id": "huxwrxflow9k",
+   "maker": "HUXWRX",
+   "model": "FLOW 9k",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "huxwrxflow9k",
+   "guideSha256": "70ce4e36f3fb79fdba24227dfd381d7464105485bf752c0954cf3aaf5d3ef794",
+   "cal": "{\"rl\":[\"9mm\",\".22 LR\",\".17 HMR\",\"5.7x28\",\".300 BLK\",\".350 Legend\"]}",
+   "calSha256": "893b4274f21c5475d7cae96246551aaa825b1bfbcfe86f394f774992bf1e54a8",
+   "calV": 38
+  },
   {
    "id": "precisionarmamenttitrex300ti",
    "maker": "Precision Armament",
