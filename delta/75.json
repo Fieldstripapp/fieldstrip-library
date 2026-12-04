@@ -1,7 +1,28 @@
 {
  "_doc": "Everything a client holding version 75 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 75,
- "to": 75,
- "rows": [],
+ "to": 76,
+ "rows": [
+  {
+   "id": "gewehr88",
+   "maker": "Various (surplus)",
+   "model": "Gewehr 88 (Commission Rifle)",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "GEW88",
+   "tier": 2,
+   "group": "Rifles",
+   "chamberings": [
+    "8x57 J (original .318 bore)",
+    "8x57 JS (rebored, marked S)"
+   ],
+   "guide": true,
+   "guideId": "gewehr88",
+   "guideSha256": "a12f605914b358f60fbd64e528a4a5109c21e1e6af3e5ea86692042e231c8dbd",
+   "cal": "{\"chs\":[\"8x57 J (original .318 bore)\",\"8x57 JS (rebored, marked S)\"]}",
+   "calSha256": "585fb9089e90d0af8a24630278fd9e225f9f08e9837caf10924a345e3cd90d37",
+   "calV": 73
+  }
+ ],
  "removed": []
 }
