@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 74 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 74,
- "to": 76,
+ "to": 77,
  "rows": [
   {
    "id": "huxwrxflow9k",
@@ -39,6 +39,380 @@
    "cal": "{\"chs\":[\"8x57 J (original .318 bore)\",\"8x57 JS (rebored, marked S)\"]}",
    "calSha256": "585fb9089e90d0af8a24630278fd9e225f9f08e9837caf10924a345e3cd90d37",
    "calV": 73
+  },
+  {
+   "id": "advantagearms1722g3mod",
+   "maker": "Advantage Arms",
+   "model": "17-22 G3 MOD",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1722G3MOD",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1722g3mod",
+   "guideSha256": "ea7ca18e1e8125b4e36772a5aab571ebded1cb138761380546c3866ae61238e7",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearms1722g4g5mod",
+   "maker": "Advantage Arms",
+   "model": "17-22 G4-G5 MOD",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1722G4G5MOD",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1722g4g5mod",
+   "guideSha256": "6476cf4251f85a8848bad6ef828b22d6facfb05a4bd7f632c2b352ca60856d1e",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearms1722g6mod",
+   "maker": "Advantage Arms",
+   "model": "17-22 G6 MOD",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1722G6MOD",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1722g6mod",
+   "guideSha256": "e09aac396076a6ad1838a6337373d2c0fa21b47b54e6cc3b176bf4d65c4bc1b9",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearms1923g3mod",
+   "maker": "Advantage Arms",
+   "model": "19-23 G3 MOD",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1923G3MOD",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1923g3mod",
+   "guideSha256": "de908fa7bb8d4ad25d2c8e75c6da986aa6f0446fb1c31ed51f2b0f590fa8695f",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearms1923g4g5mod",
+   "maker": "Advantage Arms",
+   "model": "19-23 G4-G5 MOD",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1923G4G5MOD",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1923g4g5mod",
+   "guideSha256": "bfdc317dfa90b0e76f4952495f42b845776e0e76f15d6c986e381c606c1d945f",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearms1923g6mod",
+   "maker": "Advantage Arms",
+   "model": "19-23 G6 MOD",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1923G6MOD",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1923g6mod",
+   "guideSha256": "9ba0246199ac30efb762e96ca67e56670b7e44fced35c233e650e0c5ddf8019d",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearms2627g15mod",
+   "maker": "Advantage Arms",
+   "model": "26-27 G1-5 MOD",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-2627G15MOD",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms2627g15mod",
+   "guideSha256": "c5d96b76954712b84867dddb0c6b43e5e053caf52c41d1b20d5af31e9030f1fb",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearms19xg45mod",
+   "maker": "Advantage Arms",
+   "model": "19X-G45MOD",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-19XG45MOD",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms19xg45mod",
+   "guideSha256": "c9ea010d22271f6d2b6d60b66aec9fbbf431b1e3a9284b8d884b5b1ee99181ee",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearmspsadagger",
+   "maker": "Advantage Arms",
+   "model": "PSA Dagger",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-PSADAGGER",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearmspsadagger",
+   "guideSha256": "e8abcd901cdd58af34f90d77a340c7d7d8502da52dca67de14523d7e0ef58d63",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearmsrxmmod",
+   "maker": "Advantage Arms",
+   "model": "RXM-MOD",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-RXMMOD",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearmsrxmmod",
+   "guideSha256": "84aa6f635da841e7d70a1ebfa9c124ab0cc49ab8e01e8d8eeda981e721d6b7c1",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearmsle2021",
+   "maker": "Advantage Arms",
+   "model": "LE20-21",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-LE2021",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearmsle2021",
+   "guideSha256": "a1b5c6b25690f71c0c28647722228e0c8927bf030ef1e5b939a481e0e5aa793f",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearms1911standardconversionkit",
+   "maker": "Advantage Arms",
+   "model": "1911 Standard Conversion Kit",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1911STANDARDCO",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1911standardconversionkit",
+   "guideSha256": "8e08acaca608a5ab7a5189589c5bc08df39ce74e7974999cfe48a73f1b132cfe",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearms1911targetconversionkit",
+   "maker": "Advantage Arms",
+   "model": "1911 Target Conversion Kit",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1911TARGETCONV",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1911targetconversionkit",
+   "guideSha256": "633751c5441ead321551f82b56af9ce7f65f85cc6fec83d4d79ce9c5e5256f01",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearms1911commander",
+   "maker": "Advantage Arms",
+   "model": "1911 Commander",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1911COMMANDER",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1911commander",
+   "guideSha256": "8f04c02a86c1cdd5016aa55a9533724287f49fe41baf52260e41cf232b24c142",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearmsxd9404conversionkit",
+   "maker": "Advantage Arms",
+   "model": "XD 940-4 Conversion Kit",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-XD9404CONVERSI",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearmsxd9404conversionkit",
+   "guideSha256": "aa19c0d2eea52b2c1e6aab43307998a7be7076b0b9a327f72990e5fe260d3e70",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearmsxdm9404mconversionkit",
+   "maker": "Advantage Arms",
+   "model": "XDM 940-4M Conversion Kit",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-XDM9404MCONVER",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearmsxdm9404mconversionkit",
+   "guideSha256": "4072ec3149c68728459ab5176b4ab8dccbb057525b6412a1087288039383a265",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearmsxd4522conversionkit",
+   "maker": "Advantage Arms",
+   "model": "XD 45/22 Conversion Kit",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-XD4522CONVERSI",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearmsxd4522conversionkit",
+   "guideSha256": "64ccc413d8864c4cad824dbbab643891797e6f8c8ad44416c2922b46a0453a64",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearmsxdm4522mconversionkit",
+   "maker": "Advantage Arms",
+   "model": "XDM 45/22M Conversion Kit",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-XDM4522MCONVER",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearmsxdm4522mconversionkit",
+   "guideSha256": "9189236a95d674ecba6f1209b4eac27efabc2f1a0149ee8aec85c1066a30fd97",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "winchester120",
+   "maker": "Winchester",
+   "model": "Model 120",
+   "chambering": "—",
+   "category": "Pump shotgun",
+   "family": "NEW-WINCHESTER-MODEL120",
+   "tier": 3,
+   "group": "Shotguns",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "winchester120",
+   "guideSha256": "577bdd59c2ba122f778e0d121a2d2ca4206a0783a49fed3be6c018e43f11fb1e"
   }
  ],
  "removed": []

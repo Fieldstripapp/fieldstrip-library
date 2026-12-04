@@ -1,0 +1,218 @@
+{
+ "row": "winchester120",
+ "make": "Winchester",
+ "model": "Model 120",
+ "sourcedFrom": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document (UNKNOWN — not printed in the document)",
+ "sourceSha256": "542d837a7cdc0376a7f5f1e07cda812c28063555e2594bd119e5ed7db9595596",
+ "cleanIntro": "[Model 120 = the Ranger-line Model 1200; Winchester's manual names the Model 1200] The Model 120 is Winchester's Ranger-line economy Model 1200, the same slide-action shotgun, and Winchester's own book for it is the Model 1200 owner's manual — every step below is that book's, as it prints it for the Model 1200. Check your shotgun against that book as you go.\n\nThe field strip is short: action closed, safety on, magazine cap off, barrel forward off the magazine tube, cap back on. The book's one deeper procedure is the trigger group, which comes out of the bottom of the receiver on a single pin — that is the Deep Clean lane. The book publishes nothing past it, and sends repairs to a Winchester Warranty Gunsmith or the factory. One fact governs the safety: it will only go on with the gun cocked.",
+ "steps": [
+  {
+   "phase": "Clear",
+   "title": "Safety on: push the button left to right until the red band is gone",
+   "action": "Point the muzzle somewhere safe, finger outside the trigger guard, and push the safety button through from the left side to the right until the red band on it disappears. No red showing means the safety is on. The button will only go across with the gun cocked, so if it will not move, the hammer is down — do not force it. The mistake is reading the button by feel instead of looking for the red band.",
+   "box": "none",
+   "prose": "Winchester's safety is a cross-bolt button in the trigger guard. Every procedure in the book, unloading and takedown included, starts from it being on.",
+   "quote": "Push safety button from left to right until red band disappears. The safety is now in the “ON” position. Gun must be cocked before safety can be placed in the “ON” position.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Put the Safety On"
+  },
+  {
+   "phase": "Clear",
+   "title": "Disconnector in, forearm all the way back: the chambered shell comes out",
+   "action": "With the safety on, press the disconnector and pull the forearm all the way to the rear in one stroke. The bolt draws the shell out of the chamber and throws it clear through the ejection port. Pull fully back — a short stroke can leave the shell on the bolt face. Keep the muzzle pointed safely while the action is moving.",
+   "box": "none",
+   "prose": "The disconnector is what lets a closed, cocked action open; the book has you press it every time you open the action by hand.",
+   "quote": "Push the disconnector and slide the forearm all the way back. This will remove the shell from the chamber.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Unload the Chamber and Magazine, step 2"
+  },
+  {
+   "phase": "Clear",
+   "title": "Forearm forward and back again until nothing comes out",
+   "action": "Slide the forearm all the way forward, which feeds the next shell out of the magazine into the chamber, then press the disconnector and pull it back again to eject that one. Repeat until a stroke throws nothing out. Count the shells as they land, so you know the magazine is giving up nothing more. Do not touch the trigger while you do this.",
+   "box": "none",
+   "prose": "Cycling a pump empty runs every shell in the magazine through the chamber. That is why the safety goes on first and stays on.",
+   "quote": "Slide the forearm all the way forward. This will load another shell into the chamber.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Unload the Chamber and Magazine, steps 3 and 4"
+  },
+  {
+   "phase": "Clear",
+   "title": "Look for the follower, then look into the chamber",
+   "action": "With the bolt all the way back, look into the action. You should see the magazine follower at the mouth of the magazine tube — a shell would sit in front of it — and an empty chamber. Look, do not assume: the last shell you counted out is not proof the tube is empty. Keep ammunition off the bench from here on.",
+   "box": "limit",
+   "prose": "The book closes its unloading procedure with this check, and it is what makes the gun clear for takedown.",
+   "quote": "CAUTION: Be certain magazine follower is visible to make sure no shells remain in the magazine. With the bolt all the way back, check the chamber to be sure it is empty.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Unload the Chamber and Magazine, CAUTION",
+   "warn": "Follower in view AND an empty chamber, or the gun is not clear.",
+   "warnSrc": "ours"
+  },
+  {
+   "phase": "Strip",
+   "title": "Action closed, safety on",
+   "action": "Slide the forearm forward to close the action. The pump cocked the gun on the rearward stroke, so the safety will now go on: push the button left to right until the red band disappears. Do not pull the trigger to drop the hammer first — with the hammer down the safety will not go on.",
+   "box": "none",
+   "prose": "The book's takedown starts from a closed action with the safety on, after checking both chamber and magazine.",
+   "quote": "With action closed, push safety to “ON” position.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Take Down, step 1"
+  },
+  {
+   "phase": "Strip",
+   "title": "Magazine cap off",
+   "action": "Unscrew the magazine cap from the front of the magazine tube and set it aside. Keep the tube pointed away from your face while the cap comes off: the magazine spring is under tension, and Winchester warns it might fly out. Hold the cap as the last threads let go.",
+   "box": "none",
+   "prose": "The cap is all that holds the barrel on: its bracket rides on the magazine tube under it.",
+   "quote": "Unscrew and remove the magazine cap.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Take Down, step 2",
+   "warn": "Magazine tube pointed away from your face — the spring is under tension.",
+   "warnSrc": "ours"
+  },
+  {
+   "phase": "Strip",
+   "title": "Barrel forward off the magazine tube and out of the receiver",
+   "action": "Hold the receiver and slide the barrel straight forward. The magazine tube bracket under the barrel slides off the front of the magazine tube, and the barrel comes out of the front of the receiver; then lift it away. It should slide with little effort. If it sticks, check the cap is fully off rather than pulling harder.",
+   "box": "none",
+   "prose": "This is the whole field strip on the 1200 pattern: a barrel and a receiver.",
+   "quote": "Slide the barrel forward until the magazine tube bracket slides free of the magazine tube and the barrel comes out of the receiver. Lift barrel out.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Take Down, step 3"
+  },
+  {
+   "phase": "Strip",
+   "title": "Magazine cap back on, hand tight",
+   "action": "Screw the magazine cap back onto the magazine tube by hand until it is tight. With the barrel off, the cap is what keeps the magazine spring and follower in the tube. Hand tight is the book's word — no tools.",
+   "box": "none",
+   "prose": "The cap stays on the tube the whole time the barrel is off.",
+   "quote": "Screw on magazine cap by hand until tight.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Take Down, step 4"
+  },
+  {
+   "phase": "Strip",
+   "title": "Field strip complete",
+   "action": "You now have the barrel and the receiver with its forearm and stock. That is the book's takedown, and it is enough for the routine clean in the checklist. DEEP CLEAN takes the trigger group out of the receiver, which the book publishes as its own procedure; it goes no further than that.",
+   "box": "none",
+   "prose": "Winchester asks for the barrel and action to be cleaned after the gun has been out in rain, snow or salt spray.",
+   "quote": "The barrel and action should be cleaned after exposure to rain, snow, or salt spray.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — Care of Your Model 1200",
+   "branch": true
+  }
+ ],
+ "deepSteps": [
+  {
+   "phase": "Strip",
+   "title": "Unloaded, and no ammunition at the bench",
+   "action": "Before the trigger group comes out, confirm again that the gun is unloaded — chamber and magazine — and move every shell away from where you are working. Winchester says it plainly: most cleaning accidents happen because someone was sure the gun was empty. Never test the mechanism with live ammunition.",
+   "box": "limit",
+   "prose": "The book's trigger-group procedure begins \"Be sure the gun is unloaded\" for the same reason.",
+   "quote": "Keep ammunition away from the cleaning location. Never test the mechanical function of any firearm with live ammunition.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — You Are Responsible For Firearms Safety, rule 21"
+  },
+  {
+   "phase": "Strip",
+   "title": "Action closed, safety on, trigger guard up — pin out from the LEFT",
+   "action": "Close the action and put the safety on (button left to right, red band gone). Turn the gun over so the trigger guard faces up. Push the trigger guard pin out from the left side of the receiver with a punch, toward the right. Pushing from the wrong side fights the pin; it comes out from the left.",
+   "box": "none",
+   "prose": "One pin holds the whole trigger group in the receiver.",
+   "quote": "Be sure the gun is unloaded. Close action, push the safety to the “ON” position, turn the gun until the trigger guard is up, and push out the trigger guard pin from the left.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Disassemble the Trigger Group from the Receiver, step 1"
+  },
+  {
+   "phase": "Strip",
+   "title": "Lift the trigger group out by the trigger guard",
+   "action": "Take hold of the trigger guard and lift the trigger group up out of the bottom of the receiver. It comes out as one assembly. Do not take it apart — the book publishes no further disassembly of it.",
+   "box": "none",
+   "prose": "With the group out, the inside of the receiver is open for cleaning.",
+   "quote": "Lift the trigger group out of the receiver by pulling on the trigger guard.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Disassemble the Trigger Group from the Receiver, step 2"
+  },
+  {
+   "phase": "Strip",
+   "title": "Hands off the trigger while the group is out",
+   "action": "Set the trigger group down and do not pull its trigger. The hammer is cocked in it, and the group goes back in with the hammer cocked; dropping it loose out of the receiver lets it slam with nothing to stop it. This is where the book's procedure stops: the bolt and slide arms stay in the receiver, and the book publishes no step to take them out.",
+   "box": "limit",
+   "prose": "Should the gun ever need repairs, Winchester sends it to a Winchester Warranty Gunsmith or to the factory.",
+   "quote": "Do not pull the trigger after disassembly.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Disassemble the Trigger Group from the Receiver, step 3",
+   "warn": "Do not pull the trigger on the loose trigger group.",
+   "warnSrc": "ours"
+  },
+  {
+   "phase": "Clean",
+   "title": "Bore: an oily patch, and look through it",
+   "action": "Run an oily patch through the bore of the barrel. Then look through the barrel from the chamber end to be sure it is clear — any obstruction, however small, gets cleaned out with a rod and patch before the gun is fired. Leave no patch in the barrel.",
+   "box": "none",
+   "prose": "Winchester's care section asks for the bore wiped with an oily patch and every exposed surface given a thin film of gun oil.",
+   "quote": "The bore of your Model 1200 should be wiped with an oily patch and all exposed surfaces covered with a thin film of gun oil.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — Care of Your Model 1200"
+  },
+  {
+   "phase": "Clean",
+   "title": "Oil sparingly — a little goes a long way",
+   "action": "Wipe the receiver interior and the trigger group clean, then give the metal a thin film of gun oil and wipe off the excess. More oil is not better: Winchester warns excess collects dust and burnt powder that can cause malfunctions. A film you can barely see is enough.",
+   "box": "none",
+   "prose": "The book names this as the most common way owners cause their own malfunctions.",
+   "quote": "Be sparing in your use of oil, for a little goes a long way and excess oiling will cause an accumulation of dust and burnt powder that may cause malfunctions.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — Care of Your Model 1200"
+  },
+  {
+   "phase": "Strip",
+   "title": "Hammer cocked, slide arms in their cut outs",
+   "action": "Before the group goes back in, check the hammer is still cocked in the trigger group, and look into the receiver to see the slide arms sitting in the cut outs on the bottom of the bolt assembly. If the slide arms are out of their cut outs the group will not seat.",
+   "box": "none",
+   "prose": "Reinstalling the group is the book's own procedure, To Assemble Trigger Group to Receiver.",
+   "quote": "Be sure that the slide arms are in the cut outs on the bottom of the bolt assembly.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Assemble Trigger Group to Receiver, step 2"
+  },
+  {
+   "phase": "Strip",
+   "title": "Front of the group into its slots first, then the rear down — do not force",
+   "action": "With the gun upside down, work the front end of the trigger group into the slots at the front of the receiver opening, then press the rear end gently down into place. If the front is seated correctly it takes very little effort. If it resists, lift it out and start the front again — never force it.",
+   "box": "limit",
+   "prose": "The front end locating in its slots is what lines the pin hole up.",
+   "quote": "Assemble trigger group to the receiver by carefully working the front end of the group into the slots at the front end of receiver. Gently push rear end of trigger group down into position. If the front end of the trigger group is correctly positioned, this will require little effort. DO NOT FORCE.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Assemble Trigger Group to Receiver, step 3"
+  },
+  {
+   "phase": "Strip",
+   "title": "Pin in from the RIGHT, flush",
+   "action": "Push the trigger guard pin in from the right side of the receiver, toward the left, until it sits flush with the side of the receiver. It went out from the left and comes back in from the right. A pin left proud can walk out.",
+   "box": "none",
+   "prose": "The group is back in; the barrel goes on next as the reassembly below describes.",
+   "quote": "Insert trigger guard pin from right to left and push in flush with side of receiver.",
+   "cite": "Model 1200 Shotgun Owner's Manual — UNKNOWN — not printed in the document — To Assemble Trigger Group to Receiver, step 4"
+  }
+ ],
+ "cleaning": [
+  {
+   "name": "BARREL & BORE",
+   "tasks": [
+    "Wipe the bore with an oily patch",
+    "Look through the barrel for any obstruction, however small, and clean it out with a rod and patch",
+    "Clean the barrel after rain, snow or salt spray",
+    "⚠ Before firing, wipe all grease and oil out of the barrel and chamber"
+   ]
+  },
+  {
+   "name": "RECEIVER & ACTION",
+   "tasks": [
+    "Clean the action after rain, snow or salt spray",
+    "A thin film of gun oil on the metal, excess wiped off",
+    "Never alter the trigger, safety or any part of the firing mechanism"
+   ]
+  },
+  {
+   "name": "EXTERIOR & STORAGE",
+   "tasks": [
+    "A thin film of gun oil on all exposed metal surfaces",
+    "Be sparing with oil — excess collects dust and burnt powder",
+    "For long storage, gun grease on the metal parts and a dry place",
+    "Do not plug the muzzle",
+    "Store gun and ammunition separately, beyond the reach of children"
+   ]
+  }
+ ],
+ "reassembly": [
+  "With the safety on and the gun unloaded, unscrew and remove the magazine cap, keeping the tube pointed away from you: the magazine spring is under tension and might fly out.",
+  "With the bolt forward and the action closed, lay the barrel against the forearm and slide it into the receiver, guiding the magazine tube through the hole in the magazine tube bracket.",
+  "Push the barrel as far back as it will go: there should be no space between the front of the receiver and the back of the barrel.",
+  "Screw the magazine cap on by hand until tight.",
+  "Before firing, wipe all grease and oil from the inside of the barrel and chamber."
+ ],
+ "fncheck": "With the shotgun unloaded and no ammunition on the bench, look through the bore from the chamber end and confirm no patch or obstruction is left in it. Press the disconnector and work the forearm fully back and forward several times: it should run smoothly and close fully. With the gun cocked, push the safety from left to right and confirm the red band is hidden. Before loading, wipe any grease or oil out of the barrel and chamber. Never test the mechanism with live ammunition."
+}
