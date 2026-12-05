@@ -1,7 +1,124 @@
 {
  "_doc": "Everything a client holding version 77 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 77,
- "to": 77,
- "rows": [],
+ "to": 78,
+ "rows": [
+  {
+   "id": "advantagearms1911standardconversionkit",
+   "maker": "Advantage Arms",
+   "model": "1911 Standard Conversion Kit",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1911STANDARDCO",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1911standardconversionkit",
+   "guideSha256": "e9d8450014c94073040dccf3a8adebfa0f3ed7f0cf60330b7f1bf5d9ebb6abf6",
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearms1911targetconversionkit",
+   "maker": "Advantage Arms",
+   "model": "1911 Target Conversion Kit",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1911TARGETCONV",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1911targetconversionkit",
+   "guideSha256": "8fd54b4b8929c79aab194c186d98cc777f97fcbf7ce4d7e2083ebf7a7b70ae19",
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearms1911commander",
+   "maker": "Advantage Arms",
+   "model": "1911 Commander",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1911COMMANDER",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1911commander",
+   "guideSha256": "91a29ca2a4a1f5b150974cf71de1ac780414f299753ab656569aa56c23333d68",
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 77
+  },
+  {
+   "id": "advantagearms1911miniconversionkitwthreadedbarrel",
+   "maker": "Advantage Arms",
+   "model": "1911 Mini Conversion Kit w/ Threaded Barrel",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1911MINICONVER",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1911miniconversionkitwthreadedbarrel",
+   "guideSha256": "665a2196ae1ab4ab8e45fb7bf65b7f2711b17a706887c4c531991e2cac5104d7",
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 78
+  },
+  {
+   "id": "advantagearms2011targetmodelconversionkit",
+   "maker": "Advantage Arms",
+   "model": "2011 Target Model Conversion Kit",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-2011TARGETMODE",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms2011targetmodelconversionkit",
+   "guideSha256": "dab2383fd2b36f304f298f78fb076d50d4b325ba68532b60fbcec8c01f12116a",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 78
+  },
+  {
+   "id": "advantagearms2011standardmodelconversionkit",
+   "maker": "Advantage Arms",
+   "model": "2011 Standard Model Conversion Kit",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-2011STANDARDMO",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms2011standardmodelconversionkit",
+   "guideSha256": "53a71272f20e5c7ce4159ba80305bd1eeeebbec6f8eefd92979f2b6634188da3",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 78
+  }
+ ],
  "removed": []
 }

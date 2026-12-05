@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 74 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 74,
- "to": 77,
+ "to": 78,
  "rows": [
   {
    "id": "huxwrxflow9k",
@@ -274,8 +274,7 @@
    ],
    "guide": true,
    "guideId": "advantagearms1911standardconversionkit",
-   "guideSha256": "8e08acaca608a5ab7a5189589c5bc08df39ce74e7974999cfe48a73f1b132cfe",
-   "bestPractices": true,
+   "guideSha256": "e9d8450014c94073040dccf3a8adebfa0f3ed7f0cf60330b7f1bf5d9ebb6abf6",
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
    "calV": 77
@@ -294,8 +293,7 @@
    ],
    "guide": true,
    "guideId": "advantagearms1911targetconversionkit",
-   "guideSha256": "633751c5441ead321551f82b56af9ce7f65f85cc6fec83d4d79ce9c5e5256f01",
-   "bestPractices": true,
+   "guideSha256": "8fd54b4b8929c79aab194c186d98cc777f97fcbf7ce4d7e2083ebf7a7b70ae19",
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
    "calV": 77
@@ -314,8 +312,7 @@
    ],
    "guide": true,
    "guideId": "advantagearms1911commander",
-   "guideSha256": "8f04c02a86c1cdd5016aa55a9533724287f49fe41baf52260e41cf232b24c142",
-   "bestPractices": true,
+   "guideSha256": "91a29ca2a4a1f5b150974cf71de1ac780414f299753ab656569aa56c23333d68",
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
    "calV": 77
@@ -413,6 +410,65 @@
    "guide": true,
    "guideId": "winchester120",
    "guideSha256": "577bdd59c2ba122f778e0d121a2d2ca4206a0783a49fed3be6c018e43f11fb1e"
+  },
+  {
+   "id": "advantagearms1911miniconversionkitwthreadedbarrel",
+   "maker": "Advantage Arms",
+   "model": "1911 Mini Conversion Kit w/ Threaded Barrel",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-1911MINICONVER",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms1911miniconversionkitwthreadedbarrel",
+   "guideSha256": "665a2196ae1ab4ab8e45fb7bf65b7f2711b17a706887c4c531991e2cac5104d7",
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 78
+  },
+  {
+   "id": "advantagearms2011targetmodelconversionkit",
+   "maker": "Advantage Arms",
+   "model": "2011 Target Model Conversion Kit",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-2011TARGETMODE",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms2011targetmodelconversionkit",
+   "guideSha256": "dab2383fd2b36f304f298f78fb076d50d4b325ba68532b60fbcec8c01f12116a",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 78
+  },
+  {
+   "id": "advantagearms2011standardmodelconversionkit",
+   "maker": "Advantage Arms",
+   "model": "2011 Standard Model Conversion Kit",
+   "chambering": ".22 LR",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ADVANTAGEA-2011STANDARDMO",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "advantagearms2011standardmodelconversionkit",
+   "guideSha256": "53a71272f20e5c7ce4159ba80305bd1eeeebbec6f8eefd92979f2b6634188da3",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "calV": 78
   }
  ],
  "removed": []

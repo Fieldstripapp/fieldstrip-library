@@ -2,6 +2,37 @@
  "_doc": "One entry per published index version, newest first. `added` is the row ids whose guide first appeared at that version, so a client holding version N can ask for everything since N without a redesign.",
  "versions": [
   {
+   "version": 78,
+   "publishedAt": "2026-12-04",
+   "appCommit": "c71a2f6658ddf7e2f003533289433fcf752bd566",
+   "counts": {
+    "catalogRows": 1347,
+    "guides": 1314,
+    "plates": 0
+   },
+   "added": [
+    "advantagearms1911miniconversionkitwthreadedbarrel",
+    "advantagearms2011standardmodelconversionkit",
+    "advantagearms2011targetmodelconversionkit"
+   ],
+   "changed": [
+    "advantagearms1911commander",
+    "advantagearms1911standardconversionkit",
+    "advantagearms1911targetconversionkit"
+   ],
+   "removed": [],
+   "platesAdded": [],
+   "rowsChanged": [
+    "advantagearms1911standardconversionkit",
+    "advantagearms1911targetconversionkit",
+    "advantagearms1911commander",
+    "advantagearms1911miniconversionkitwthreadedbarrel",
+    "advantagearms2011targetmodelconversionkit",
+    "advantagearms2011standardmodelconversionkit"
+   ],
+   "rowsRemoved": []
+  },
+  {
    "version": 77,
    "publishedAt": "2026-12-04",
    "appCommit": "3668d9411670018e665d3b13fe7d7d23ed3c8d16",

@@ -1,142 +1,166 @@
 {
- "bpLabel": "Fieldstrip Best Practices guide. Fieldstrip does not yet have a guide built from a maker's manual for this model, so we built this from general best practices for this type of firearm. It does not represent manufacturer data. If you obtain the factory manual, follow it over this guide. Never take a firearm further apart than this guide goes unless its maker documents it.",
- "bpClass": "FA-SAP",
- "bpTemplateVersion": 1,
  "row": "advantagearms1911targetconversionkit",
  "make": "Advantage Arms",
  "model": "1911 Target Conversion Kit",
- "cleanIntro": "Fieldstrip does not yet have a guide built from a maker's manual for this model, so this guide works from what is true of every pistol of its kind and asks you to look before it asks you to do anything. It clears the pistol, then strips it only if yours shows one of three takedown controls that come apart the same way on every pistol that has them. If yours shows none of them, the slide stays on and the pistol is cleaned locked open — that is a complete clean, not a lesser one.\n\nListed in Fieldstrip as .22 LR. The chambering marked on the gun itself is the one that counts — not this guide, and not the listing.",
+ "sourcedFrom": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. (not printed (the PDF metadata says 2008, a file date, not a printed one))",
+ "sourceSha256": "4b5f68a50da03df0f25248c461adc2d045c262296513f779e22a68a02f039a0a",
+ "cleanIntro": "This guide follows Advantage Arms' own instruction sheet for this kit, \".22 Caliber Conversion Kit for the 1911A1 Pistol\" — check your kit against it as you go. The sheet is written for every Advantage Arms 1911 kit and names the Target by name, for its sight rib screws.\n\nThe Target kit is a complete .22 Long Rifle top end — an aluminum slide with a steel breech, a barrel, a recoil spring, a guide rod and its own slide stop — that goes on your own 1911 frame. Taking it off is short: magazine out, chamber checked, the guide rod loosened about a turn with the kit's Take-Down Tool, slide stop out, slide off. For cleaning, the rod then unscrews from the barrel lug, the rod and spring come out, and the barrel leaves the slide. That is as far as it goes: the steel breech never comes out of the slide, and the sheet publishes nothing deeper, so there is no Deep Clean for this kit.",
  "steps": [
   {
    "phase": "Clear",
-   "title": "Ammunition out of the room, muzzle somewhere safe",
-   "action": "Before you start, put every loose cartridge, loaded magazine and box of ammunition in another room — a cleaning bench with live rounds on it is where unintended discharges happen. Keep the muzzle pointed where a shot would hurt no one, and keep your finger outside the trigger guard the whole time. Wear eye protection whenever you use solvent or work near a spring, and work where the air moves.",
+   "title": "Muzzle safe, magazine out first",
+   "action": "Point the pistol in a safe direction, finger outside the trigger guard, and press the magazine release to take the Advantage Arms magazine out. The magazine comes out before anything on the kit is touched. Taking it out does not make the pistol empty — a round can still be in the chamber, and that is the next step.",
    "box": "none",
-   "prose": "A safety, if yours has one, is never a substitute for an empty chamber, and nothing in this guide relies on one."
+   "prose": "Advantage Arms opens both of its procedures, putting the kit on and taking it off, with the same clearing step.",
+   "quote": "The magazine must be removed before attempting to remove the Advantage Arms slide from the firearm.",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — REMOVING THE CONVERSION SLIDE, step 2 (the one-page sheet, PDF p.1)",
+   "warn": "REMOVING THE MAGAZINE ALONE DOES NOT UNLOAD THE FIREARM."
   },
   {
    "phase": "Clear",
-   "title": "Magazine out first, then the slide",
-   "action": "Press the magazine release and take the magazine out of the grip before you touch the slide. Then pull the slide fully back and lock it open on the slide stop if your pistol has one; if it will not lock, hold it back. The order is the whole point: working the slide with a magazine still in puts a fresh round in the chamber, and that is the classic way an empty pistol stops being empty.",
+   "title": "Look into the chamber: it must be empty",
+   "action": "Draw the slide back and look into the chamber; if a round is there, get it out, then look again. Only an empty chamber you have seen counts — a slide that moved freely proves nothing about what is in front of the breech. Keep the muzzle pointed safely the whole time.",
    "box": "none",
-   "prose": "If the magazine will not come out, stop and contact Advantage Arms, with the pistol pointed somewhere safe."
-  },
-  {
-   "phase": "Clear",
-   "title": "Look, then feel — and do it twice",
-   "action": "With the action open, look into the chamber and down into the empty magazine well, then put a fingertip into the chamber: a cartridge that hides in a dark chamber cannot hide from a finger. Close the action under control, open it again, and check the same way a second time.",
-   "box": "none",
-   "prose": "⛔ If anything will not come out, stop: never pry it out with a tool, and contact Advantage Arms with the gun pointed somewhere safe."
+   "prose": "The sheet says it in every procedure, in capitals in two of them: look, do not assume.",
+   "quote": "Remove the magazine and unload the weapon. Visually inspect the chamber to make sure it is empty.",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — DISASSEMBLY FOR CLEANING, step 2 (the one-page sheet, PDF p.1)"
   },
   {
    "phase": "Strip",
-   "title": "Which takedown does yours have? Look before you touch",
-   "action": "With the pistol empty and the slide locked open, look at the frame just above the trigger. One of three things decides your next step: two small serrated tabs, one on each side of the frame just above the front of the trigger guard; a single lever on the left side of the frame, made to rotate; or a trigger guard whose front end is made to pull down away from the frame. Follow only the step written for what you see, and skip the other two.",
+   "title": "Slide back about half an inch: the guide rod's front shows",
+   "action": "Move the kit's slide to the rear about half an inch and hold it there. That uncovers the front end of the recoil guide rod, which is where the Take-Down Tool goes. If you cannot see the front of the rod, the slide has not come back far enough.",
    "box": "none",
-   "prose": "⛔ If you see none of these, more than one, or you are not sure, this is where your strip ends: leave the slide on and go straight to the cleaning steps, which work with the pistol locked open. Never press a trigger, push on a pin or press a button to find out how a pistol comes apart."
+   "prose": "This is a short, held draw — not a full stroke and not locking the slide open.",
+   "quote": "Move the slide to the rear about 1/2\" to expose the front of the recoil guide rod.",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — REMOVING THE CONVERSION SLIDE, step 3 (the one-page sheet, PDF p.1)"
   },
   {
    "phase": "Strip",
-   "title": "Two tabs: release the striker, then slide forward off the frame",
-   "action": "Only if your pistol has the two takedown tabs. Let the slide run forward, point the muzzle at a safe backstop, and press the trigger once — on pistols built this way the striker has to be released before the slide will come off, and you will hear it click. Then grip the pistol so your fingers draw the slide back a few millimetres, pull both tabs down with your other hand and hold them there, and let the slide run forward off the front of the frame.",
+   "title": "Take-Down Tool on the rod: loosen it about one full turn",
+   "action": "Fit the Take-Down Tool that came with the kit onto the front of the recoil guide rod and turn it to loosen the rod — one full turn should be enough. The rod is screwed in firmly against the slide stop, and that is what holds the barrel down on the frame; loosening it is what frees the slide stop. Do not unscrew it all the way yet.",
    "box": "none",
-   "prose": "⛔ Only after the chamber has been proven empty twice. If yours is a rimfire (.22) pistol, do not press the trigger: stop here and clean it with the slide on. If the slide will not move forward with both tabs held down, let go and stop — never force it."
+   "prose": "Advantage Arms supplies the tool with every kit for exactly this.",
+   "quote": "Using the Take-Down Tool provided, loosen the recoil guide rod",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — REMOVING THE CONVERSION SLIDE, step 4 (the one-page sheet, PDF p.1)"
   },
   {
    "phase": "Strip",
-   "title": "A takedown lever: turn it down, then ease the slide off",
-   "action": "Only if your pistol has a takedown lever. Rotate the lever down until it stops, usually about a quarter turn. Some pistols let it turn with the slide locked open and others only with the slide forward, and some also have a small button on the right side of the frame that has to be held in while the lever turns. Once it has turned, hold the slide, let it run forward under control, and ease it off the front of the frame.",
+   "title": "Tool off, slide forward",
+   "action": "Take the Take-Down Tool off the front of the guide rod, then let the slide return forward. The tool comes off first — the sheet has it in that order. With the rod loosened, the slide stop is now free to come out.",
    "box": "none",
-   "prose": "⛔ If the lever will not turn by hand either way, stop here and clean the pistol with the slide on. Never use a tool on the lever, and never press the trigger to make it move."
+   "prose": "Nothing is removed yet: the kit is still on the frame.",
+   "quote": "Remove the tool from the recoil guide rod and let the slide return forward.",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — REMOVING THE CONVERSION SLIDE, step 5 (the one-page sheet, PDF p.1)"
   },
   {
    "phase": "Strip",
-   "title": "A pull-down trigger guard: slide back, up and off",
-   "action": "Only if the front of your trigger guard pulls down. Pull the front of the trigger guard down; on most pistols built this way it then tips a little to one side and rests against the frame, holding itself open. Draw the slide all the way back, lift its rear end up off the frame, and ease it forward off the barrel. The barrel stays fixed to the frame and the recoil spring stays on the barrel — on this pattern neither is taken out.",
+   "title": "Slide stop out, then the .22 slide off the frame",
+   "action": "Take the slide stop out of the frame — it is the kit's own slide stop, not your pistol's, so keep it with the kit. Then run the Advantage Arms slide forward off the frame. It should come off without force; if the slide stop will not come out, check the guide rod really was loosened.",
    "box": "none",
-   "prose": "Push the trigger guard back into place once the slide is off, so it cannot catch on anything while you clean."
+   "prose": "The frame is your own 1911's. It gets cleaned too, but by its own maker's book — this sheet covers the kit.",
+   "quote": "You can now remove the slide stop and remove the Advantage Arms .22 slide from the firearm.",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — REMOVING THE CONVERSION SLIDE, step 6 (the one-page sheet, PDF p.1)"
   },
   {
    "phase": "Strip",
-   "title": "Tabs or lever: spring and barrel out of the slide",
-   "action": "Turn the slide upside down. The recoil spring and its guide rod sit under the barrel and are still under some pressure: push the guide rod gently forward, lift its rear end clear of the barrel, and let it out slowly under your thumb. Note which way round it sat — which end faced the barrel — because it goes back the same way. Then lift the barrel out by its chamber end.",
+   "title": "Guide rod unscrewed all the way out of the barrel lug",
+   "action": "With the kit off the frame, keep turning the recoil guide rod with the Take-Down Tool until it comes completely out of the barrel lug. Turn it rather than pull it: it is threaded into the lug, which is how it held the barrel down.",
    "box": "none",
-   "prose": "A pull-down trigger guard pistol skips this step: its barrel stays where it is."
+   "prose": "This is the start of the sheet's own Disassembly for Cleaning.",
+   "quote": "Unscrew the Recoil Rod completely out of the barrel lug.",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — DISASSEMBLY FOR CLEANING, step 4 (the one-page sheet, PDF p.1)"
   },
   {
    "phase": "Strip",
-   "title": "That is the whole strip",
-   "action": "Nothing else comes apart. The firing pin or striker, the extractor, the sights and everything inside the frame stay exactly as they are — on a pistol with no published procedure, those are work for Advantage Arms. Lay the parts out in the order they came off, on a clean cloth, away from the edge of the bench.",
+   "title": "Recoil rod and spring out",
+   "action": "Take the recoil rod and the recoil spring out of the slide assembly and keep the two together. Set them down where they cannot roll off the bench.",
    "box": "none",
-   "prose": "If any part came loose that this guide did not ask for, stop and contact Advantage Arms before you put the pistol back together."
+   "prose": "They go back in after the barrel, in the reverse of the order they came out.",
+   "quote": "Remove the recoil rod and spring from the assembly.",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — DISASSEMBLY FOR CLEANING, step 5 (the one-page sheet, PDF p.1)"
+  },
+  {
+   "phase": "Strip",
+   "title": "Barrel out of the slide — the steel breech stays in",
+   "action": "Take the barrel out of the aluminum slide. That is as far as the kit comes apart: the steel breech insert in the slide stays exactly where it is. Advantage Arms prints, in capitals, that it is not to be removed.",
+   "box": "none",
+   "prose": "The sheet publishes nothing deeper than this, so there is no Deep Clean for the Target kit.",
+   "quote": "Remove the barrel from the slide.",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — DISASSEMBLY FOR CLEANING, step 6 (the one-page sheet, PDF p.1)",
+   "warn": "DO NOT REMOVE THE STEEL BREECH FROM THE ALUMINUM SLIDE."
   },
   {
    "phase": "Clean",
-   "title": "The bore, from the chamber end whenever you can",
-   "action": "With the barrel out, push a brush wet with bore solvent through from the chamber end, a few passes, then dry patches until they come out clean. If your barrel stayed in, lock the slide open and feed a pull-through cord in at the chamber through the ejection port, or work from the muzzle with a rod guide so the rod never rubs the crown. Finish with a lightly oiled patch for storage, and run a dry patch through before you shoot.",
+   "title": "Every part, every time it is shot",
+   "action": "With the barrel out of the slide, clean it through and clean its chamber thoroughly. Advantage Arms asks for this after each use — every time the kit is shot, not every few range trips. Your 1911's own frame is cleaned at the same time, by its own maker's book.",
    "box": "none",
-   "prose": "The crown — the edge of the muzzle — is what decides where the shot goes; a rod dragged across it does lasting harm."
+   "prose": "The sheet keeps the chamber on its maintenance list as well.",
+   "quote": "All components of your conversion kit and firearm should be cleaned thoroughly after each use.",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — DISASSEMBLY FOR CLEANING, step 1 (the one-page sheet, PDF p.1)"
   },
   {
    "phase": "Clean",
-   "title": "Breech face, rails and the feed ramp",
-   "action": "Wipe the breech face — the flat at the back of the slide where the cartridge sits — and the slide's rails and the frame's rails with a cloth and a little solvent, using a small nylon brush on the carbon. Wipe the feed ramp at the bottom of the chamber mouth until it is smooth and bright. Use solvent sparingly and keep it out of the frame's internals and the firing-pin hole: what runs in there cannot be wiped back out.",
-   "box": "none"
+   "title": "Breech area clean — around the steel breech, never out",
+   "action": "Clean the breech area and the inside of the aluminum slide, working around the steel breech insert. The insert stays in the slide while you clean it: wipe and brush it in place. Wipe the slide rails clean before they are oiled.",
+   "box": "limit",
+   "prose": "Keeping the breech area clean is on the sheet's maintenance list.",
+   "quote": "DO NOT REMOVE THE STEEL BREECH FROM THE ALUMINUM SLIDE.",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — MAINTENANCE, item 4 (the one-page sheet, PDF p.1)"
   },
   {
    "phase": "Clean",
-   "title": "Oil lightly where metal slides on metal",
-   "action": "A thin film of gun oil goes on the slide rails, the frame rails, the outside of the barrel where it rubs the slide, and the barrel's locking surfaces. A drop is enough on each; wipe off anything that runs. No oil goes into the firing-pin hole or into the frame from the outside.",
+   "title": "A small amount of oil on the slide rails",
+   "action": "Put a small amount of oil on the slide rails and wipe off any that runs. That is the one place the sheet names for oil; it names no other point and no particular oil.",
    "box": "none",
-   "prose": "Too much oil collects grit and, in the cold, slows the parts it was meant to help."
+   "prose": "A small amount, as the sheet says it.",
+   "quote": "Use a small amount of oil on the slide rails.",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — MAINTENANCE, item 3 (the one-page sheet, PDF p.1)"
   },
   {
-   "phase": "Inspect",
-   "title": "Look for the things that mean stop",
-   "action": "Hold the barrel up to the light and look through it: you want a clean, unbroken bore with no obstruction, no bulge and no dark ring. Look over the slide, the frame and the barrel for cracks, the recoil spring for kinks or a broken coil, and for anything loose or missing. A screw or pin that has worked loose is reported, not tightened — how tight it should be is a question for Advantage Arms.",
+   "phase": "Clean",
+   "title": "Rod working loose? Blue thread-locker only, never red or green",
+   "action": "If the recoil guide rod has been working loose, a slight amount of blue (242) Loctite or a similar product on its threads is the maker's answer. Never red or green: they are permanent, and the kit may then not come apart again. The same goes for the sight rib screws on this Target kit.",
    "box": "none",
-   "prose": "Any one of these means the gun is not fired until Advantage Arms has seen it."
+   "prose": "The sheet asks you to check the guide rod's tightness periodically.",
+   "quote": "A slight amount of blue (242) Loctite, or similar product, needs to be used if the recoil rod or rib screws become loose.",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — MAINTENANCE, item 1 (the one-page sheet, PDF p.1)",
+   "warn": "DO NOT use red or green Loctite."
+  },
+  {
+   "phase": "Clean",
+   "title": "Sight rib screws: tighten alternately, each twice",
+   "action": "Check the sight rib screws are tight. When they need it, tighten them alternately — each screw twice, going back and forth — so the rib draws down evenly instead of tilting on one screw.",
+   "box": "none",
+   "prose": "The rib screws are the Target kit's alone; the sheet says so.",
+   "quote": "When tightening the rib screws, alternately tighten each screw twice to draw the rib down evenly.",
+   "cite": ".22 Caliber Conversion Kit for the 1911A1 Pistol — none printed — the sheet carries no edition, form number or date. The PDF's own metadata names its source file \"AdvantageManual3/03.ai\" (Illustrator) and records it made 2008-06-18; the file name on the maker's site carries \"2008\". Those are file facts, not a printed edition. — MAINTENANCE, item 1 (the one-page sheet, PDF p.1)"
   }
  ],
- "deepAbsentReason": "There is no deep clean for the Advantage Arms 1911 Target Conversion Kit, and this guide will not invent one. Fieldstrip does not yet have a guide built from a maker's manual for this model, so nothing about the inside of it can be known from a document. Anything that needs more than this guide goes to Advantage Arms, not onto the bench.",
+ "deepAbsentReason": "Advantage Arms takes the kit apart no further than the conversion unit off the frame, the recoil rod and spring out and the barrel out of the slide, and prints in capitals: \"DO NOT REMOVE THE STEEL BREECH FROM THE ALUMINUM SLIDE.\" The sheet publishes nothing deeper, so there is no Deep Clean for this kit, and nothing deeper is authored from anywhere else.",
  "cleaning": [
   {
-   "name": "BORE",
+   "name": "BARREL & CHAMBER",
    "tasks": [
-    "Brush wet with bore solvent, from the chamber end whenever the barrel is out",
-    "Dry patches until clean, then a lightly oiled patch for storage",
-    "A dry patch through before the next shot"
+    "Barrel and chamber cleaned thoroughly after each use",
+    "Barrel cleaned with it out of the slide"
    ]
   },
   {
-   "name": "BREECH, RAILS & FEED RAMP",
+   "name": "SLIDE & BREECH",
    "tasks": [
-    "Breech face wiped, carbon off with a nylon brush",
-    "Slide rails and frame rails wiped",
-    "Feed ramp wiped smooth and bright",
-    "⛔ No solvent or oil into the firing-pin hole or the frame's internals"
+    "Slide and breech area cleaned after each use",
+    "⛔ The steel breech insert stays in the aluminum slide — never removed",
+    "A small amount of oil on the slide rails"
    ]
   },
   {
-   "name": "LUBRICATION",
+   "name": "GUIDE ROD & SCREWS",
    "tasks": [
-    "A thin film on the slide rails and the frame rails",
-    "A drop on the barrel where it rubs the slide, and on its locking surfaces",
-    "Excess wiped off"
-   ]
-  },
-  {
-   "name": "EXTERIOR",
-   "tasks": [
-    "Wiped with a lightly oiled cloth",
-    "No solvent on wood, finishes or optics"
-   ]
-  },
-  {
-   "name": "STORAGE",
-   "tasks": [
-    "Stored dry — never shut in a closed case while damp",
-    "Looked over for rust at every clean"
+    "Recoil rod and spring wiped clean",
+    "Guide rod checked for tightness, periodically",
+    "Sight rib screws checked; tightened alternately, each twice",
+    "If the rod or a rib screw works loose: a slight amount of blue (242) Loctite, or similar",
+    "⛔ Never red or green Loctite — they are permanent"
    ]
   }
  ],
@@ -151,34 +175,27 @@
    {
     "g": 1,
     "steps": [
-     10
+     10,
+     11
     ]
    },
    {
     "g": 2,
     "steps": [
-     11
+     12,
+     13
     ]
-   },
-   {
-    "s": 12
-   },
-   {
-    "g": 3,
-    "steps": []
-   },
-   {
-    "g": 4,
-    "steps": []
    }
   ]
  },
  "reassembly": [
-  "Tabs or lever: the barrel back into the slide, then the recoil spring and guide rod back under it, the same way round as they came out.",
-  "Tabs or lever: the slide back onto the frame rails from the front and drawn fully back — it should glide without catching. On a lever pistol, turn the lever back up until it stops.",
-  "Pull-down trigger guard: trigger guard down, the slide fitted over the barrel from the front, drawn fully back, its rear lowered onto the frame and let run forward; then the trigger guard pushed back into place.",
-  "Work the slide several times by hand with an empty magazine in: it should run smoothly, and lock open on the empty magazine if your pistol has a slide stop.",
-  "Take the magazine out again before the function check."
+  "The sheet prints no step for putting the kit's own parts back together, so they go back the way they came out: the barrel into the slide, then the recoil spring and rod, the rod started back into the barrel lug. The sheet screws the rod in firmly only once the kit is on the frame and the slide stop is in — below.",
+  "With your 1911's own slide off the frame, slide the Advantage Arms conversion unit onto the frame.",
+  "Put the kit's slide stop into the frame, making sure it captures the barrel.",
+  "Pull the slide to the rear about half an inch to show the front of the recoil guide rod. Do not lock the slide back while you do it.",
+  "With the Take-Down Tool, screw the recoil guide rod in firmly against the slide stop. That locks the barrel down onto the frame.",
+  "Work the slide back and forth: it must move freely and close easily.",
+  "Check the slide stop is fully inserted and moves freely. One that is not fully installed may not lock the slide back on the last round."
  ],
- "fncheck": "Magazine out and the chamber empty. Work the slide: it runs fully back and returns fully forward, and it locks open on an empty magazine if your pistol has a slide stop. Any safety or decocker you can see moves through each of its positions on the empty pistol. This check never asks you to press the trigger — whether a pistol of unknown design tolerates dry firing is a question for Advantage Arms."
+ "fncheck": "With the kit on the frame and no ammunition anywhere near the bench: look into the chamber and confirm it is empty. Work the slide back and forth several times — it moves freely and closes easily. Check the slide stop is fully inserted and moves freely, and that the recoil guide rod is screwed in firmly against it. Check the sight rib sits down evenly on its screws. Advantage Arms says dry firing can be done but is not recommended, so this check does not ask you to press the trigger."
 }
