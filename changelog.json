@@ -2,6 +2,32 @@
  "_doc": "One entry per published index version, newest first. `added` is the row ids whose guide first appeared at that version, so a client holding version N can ask for everything since N without a redesign.",
  "versions": [
   {
+   "version": 79,
+   "publishedAt": "2026-12-07",
+   "appCommit": "2ef147b5530533e02090b63f8fa8c4badb477d44",
+   "counts": {
+    "catalogRows": 1351,
+    "guides": 1318,
+    "plates": 0
+   },
+   "added": [
+    "springfieldarmorymodel2020krg",
+    "wilsoncombatcqbelitefullsize",
+    "wilsoncombatsupergradecommanderspecial",
+    "wilsoncombattacticalsupergradefullsize"
+   ],
+   "changed": [],
+   "removed": [],
+   "platesAdded": [],
+   "rowsChanged": [
+    "springfieldarmorymodel2020krg",
+    "wilsoncombatcqbelitefullsize",
+    "wilsoncombatsupergradecommanderspecial",
+    "wilsoncombattacticalsupergradefullsize"
+   ],
+   "rowsRemoved": []
+  },
+  {
    "version": 78,
    "publishedAt": "2026-12-04",
    "appCommit": "c71a2f6658ddf7e2f003533289433fcf752bd566",

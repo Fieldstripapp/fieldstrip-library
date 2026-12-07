@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 40 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 40,
- "to": 78,
+ "to": 79,
  "rows": [
   {
    "id": "griffinarmamentduallok5am",
@@ -1934,6 +1934,88 @@
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
    "calV": 78
+  },
+  {
+   "id": "springfieldarmorymodel2020krg",
+   "maker": "Springfield Armory",
+   "model": "Model 2020 KRG",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "NEW-SPRINGFIEL-MODEL2020KRG",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".308 Win",
+    "6.5 Creedmoor"
+   ],
+   "guide": true,
+   "guideId": "springfieldarmorymodel2020krg",
+   "guideSha256": "7cd337919ca5f15e809aea0528f964f29fafba8ff5819e1d2bc79db3ad5b07ee",
+   "cal": "{\"chs\":[\".308 Win\",\"6.5 Creedmoor\"]}",
+   "calSha256": "af4ed1a75633dfcd2a37adcaf5d2a1c6e6e9c95c6856e03791599c4ad8768925",
+   "calV": 79
+  },
+  {
+   "id": "wilsoncombatcqbelitefullsize",
+   "maker": "Wilson Combat",
+   "model": "CQB Elite Full Size",
+   "chambering": "multi",
+   "category": "Semi-auto pistol",
+   "family": "NEW-WILSONCOMB-CQBELITEFULLSI",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".45 ACP",
+    "10mm",
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "wilsoncombatcqbelitefullsize",
+   "guideSha256": "649d309d0b9ea99e3dc634441e5565d4761f59dc8df228f4d2b89cad3808f8a4",
+   "cal": "{\"chs\":[\".45 ACP\",\"10mm\",\"9mm\"]}",
+   "calSha256": "72dcad00b0ea8f08d08f0d5486ca56269e9331bb6bdd3f1a85627b1fae9ed311",
+   "calV": 79
+  },
+  {
+   "id": "wilsoncombatsupergradecommanderspecial",
+   "maker": "Wilson Combat",
+   "model": "Supergrade Commander Special",
+   "chambering": "multi",
+   "category": "Semi-auto pistol",
+   "family": "NEW-WILSONCOMB-SUPERGRADECOMM",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".45 ACP",
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "wilsoncombatsupergradecommanderspecial",
+   "guideSha256": "79294cd93e01b22fe19c93d2a2b35de021911674af72fb26c52bb6d15c197c7f",
+   "cal": "{\"chs\":[\".45 ACP\",\"9mm\"]}",
+   "calSha256": "c4695fb564f026baed457802b65bb9e2e45281e458544081cbb6d1c710c0365a",
+   "calV": 79
+  },
+  {
+   "id": "wilsoncombattacticalsupergradefullsize",
+   "maker": "Wilson Combat",
+   "model": "Tactical Supergrade Full Size",
+   "chambering": "multi",
+   "category": "Semi-auto pistol",
+   "family": "NEW-WILSONCOMB-TACTICALSUPERG",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".45 ACP",
+    "10mm",
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "wilsoncombattacticalsupergradefullsize",
+   "guideSha256": "090639e6210b6f3d23d13ee005e4833315c146d7d9a904d0e55aee2bcacca99e",
+   "cal": "{\"chs\":[\".45 ACP\",\"10mm\",\"9mm\"]}",
+   "calSha256": "72dcad00b0ea8f08d08f0d5486ca56269e9331bb6bdd3f1a85627b1fae9ed311",
+   "calV": 79
   }
  ],
  "removed": []
