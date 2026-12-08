@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 53 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 53,
- "to": 80,
+ "to": 81,
  "rows": [
   {
    "id": "centurionarmsc4",
@@ -5071,6 +5071,28 @@
     "Tactical Supergrade Mirror Polish Blue Slide Stainless Frame"
    ],
    "calV": 79
+  },
+  {
+   "id": "glock43xmos",
+   "maker": "Glock",
+   "model": "43X MOS",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-GLOCK-43XMOS",
+   "tier": 1,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "glock43xmos",
+   "guideSha256": "2ae96b42150d06f94b5013bed1c703b8b5bb796892fe48abf88e26f4b487e94a",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G43X MOS"
+   ],
+   "calV": 81
   }
  ],
  "removed": []
