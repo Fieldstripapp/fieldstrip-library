@@ -1,8 +1,2720 @@
 {
  "_doc": "Everything a client holding version 73 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 73,
- "to": 79,
+ "to": 80,
  "rows": [
+  {
+   "id": "centurionarmsc4",
+   "maker": "Centurion Arms",
+   "model": "C4",
+   "chambering": "5.56/.300 BLK",
+   "category": "AR-pattern rifle",
+   "family": "AR15",
+   "tier": 4,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223",
+    ".300 BLK"
+   ],
+   "guide": true,
+   "guideId": "txar15",
+   "guideSha256": "c7b18894c4b0d3ab728e0f0bc9fd673a50a167300aa962e5b234841d04947cf8",
+   "cal": "{\"chs\":[\"5.56 / .223\",\".300 BLK\"]}",
+   "calSha256": "40d5a3a84166c748ab1bc99e4bc76a5cbcea71592c40b041c026cb6b400925bc",
+   "names": [
+    "MK12 Mod 0",
+    "MK12 Mod 1",
+    "Mini MK12 Mod 0",
+    "5.5in PDW",
+    "Gordon Carbine SBR"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "g19",
+   "maker": "Glock",
+   "model": "19 (Gen 3-6)",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 1,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "g19",
+   "guideSha256": "4cc7532c409b1662c30758b1a53581366401359471a85d7e415dbed037bcebcf",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G19 (Gen 3-6)"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock17",
+   "maker": "Glock",
+   "model": "17",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 1,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "glock17",
+   "guideSha256": "e0b3dc266bf833a95c4f8619622abc2c9f298b2fa5c8d567b57b1753c9c97dd8",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G17"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock43x",
+   "maker": "Glock",
+   "model": "43X",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK-SLIM",
+   "tier": 1,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "glock43x",
+   "guideSha256": "639b73636595538563d56c78bf80809b7715655bd50726119ac3669dfa64293a",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G43X",
+    "43X MOS",
+    "G43X MOS",
+    "Glock 43X MOS"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock43",
+   "maker": "Glock",
+   "model": "43",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK-SLIM",
+   "tier": 1,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "glock43",
+   "guideSha256": "2140e8ecca8f08c7c70cd04f561612004331627a9b7dcc98f9da65cad7f48396",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G43"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock26",
+   "maker": "Glock",
+   "model": "26",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 1,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "glock26",
+   "guideSha256": "29c480d6b66ffe2bcb31e1c09c497d82b6331b2045a703e4cd63292968e95c38",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G26"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock48",
+   "maker": "Glock",
+   "model": "48",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK-SLIM",
+   "tier": 1,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "glock48",
+   "guideSha256": "910c674d4ea6985aed380660833dfcf50f053e6807839ed23ba0b9de357419db",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G48"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "henryclassicleverh001",
+   "maker": "Henry",
+   "model": "Classic Lever H001",
+   "chambering": ".22 LR/.22 WMR/.17 HMR",
+   "category": "Rimfire rifle",
+   "family": "LEVER-HENRY",
+   "tier": 1,
+   "group": "Rifles",
+   "chamberings": [
+    ".22 LR",
+    ".22 WMR",
+    ".17 HMR"
+   ],
+   "guide": true,
+   "guideId": "henryclassicleverh001",
+   "guideSha256": "994455a62633966fe430913516fb6b22491439a4d9d35b7fc279fbcafcae7dcd",
+   "cal": "{\"chs\":[\".22 LR\",\".22 WMR\",\".17 HMR\"]}",
+   "calSha256": "7097647b8de6c8272ef3848378082b1bc45546091d5ee3ab758cb4e0bc044213",
+   "names": [
+    "H1 Classic",
+    "H1 Western",
+    "H1 Western Frontier",
+    "H1 Sporter",
+    "H1 Bandit",
+    "H1 X Model"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "energeticarmamentnyxmod2",
+   "maker": "Energetic Armament",
+   "model": "NYX Mod2",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "energeticarmamentnyxmod2",
+   "guideSha256": "27913583bcc9018b8bf232d0d439968bce95822831076dc39629ba67b9974d26",
+   "bestPractices": true,
+   "cal": "{\"rl\":[\".22 LR\",\".22 WMR\",\".17 HMR\",\"5.7x28\"]}",
+   "calSha256": "fe4e4e3202ced9f5301e2c1350b62cb84d802745b46c73f57241b40b1d3562ea",
+   "names": [
+    "Nyx Titanium"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "huxwrxflow45m",
+   "maker": "HUXWRX",
+   "model": "FLOW 45 M",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".45 ACP"
+   ],
+   "guide": true,
+   "guideId": "huxwrxflow45m",
+   "guideSha256": "1e11ea89d2a088e36da8c9aa790ee56274cdd79f48cb67a70cab66f36e8e6714",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".45 ACP\"]}",
+   "calSha256": "effdc7f0f05c128ab4808095f2d27f957f4d35d6e79c90e415c96d45f958fae6",
+   "names": [
+    "Huxworks"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "huxwrxflow556ti",
+   "maker": "HUXWRX",
+   "model": "FLOW 556 Ti",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    "5.56"
+   ],
+   "guide": true,
+   "guideId": "huxwrxflow556ti",
+   "guideSha256": "42c937844e852eb1c7f9dd0fb5824df7cdf4b7ded0961b38cab16db933ead78b",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"5.56\"]}",
+   "calSha256": "c692a4d8a26905e48beafdb746cfef27349347401977b47ddcf28bcc54d24a1d",
+   "names": [
+    "Huxworks"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "huxwrxflowrange36ti",
+   "maker": "HUXWRX",
+   "model": "FLOW RANGE 36 Ti",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".36 cal"
+   ],
+   "guide": true,
+   "guideId": "huxwrxflowrange36ti",
+   "guideSha256": "17b3446ada52ec6205c65a2916ed3a828811a24348a649ae2d71209580acd515",
+   "cal": "{\"chs\":[\".36 cal\"],\"rs\":\"Pistol calibers up to 9mm; Rifle calibers 17 HMR–.338 Lapua, .338 arc, 8.6 blkout\",\"rt\":\".338 Lapua\"}",
+   "calSha256": "3098afd02cc732aa35fddcea935d400c885120ffbc90e6605492a705e3149045",
+   "names": [
+    "Huxworks"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "huxwrxventum556",
+   "maker": "HUXWRX",
+   "model": "VENTUM 556",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    "5.56"
+   ],
+   "guide": true,
+   "guideId": "huxwrxventum556",
+   "guideSha256": "35afa08ab3b88e328cd73146a39d2d38155a5117059cc6b27bf6cec957bb46fe",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"5.56\"]}",
+   "calSha256": "c692a4d8a26905e48beafdb746cfef27349347401977b47ddcf28bcc54d24a1d",
+   "names": [
+    "Huxworks"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock45",
+   "maker": "Glock",
+   "model": "45",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "glock45",
+   "guideSha256": "f9554a5444638e4cd230b437cf2cc9690b7d2211f110fff042a44a7e6a4fb9f6",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G45"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock22",
+   "maker": "Glock",
+   "model": "22",
+   "chambering": ".40 S&W",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    ".40 S&W"
+   ],
+   "guide": true,
+   "guideId": "glock22",
+   "guideSha256": "a683619d814cf223aaa8e5a10e2471ded3c9329401aeb9bd7b1a4f31d321ec2a",
+   "cal": "{\"chs\":[\".40 S&W\"]}",
+   "calSha256": "1439cd90218273ca1237ebdbd90c73f5e9b7cee0244cc3e7e0013e456b840226",
+   "names": [
+    "G22"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock23",
+   "maker": "Glock",
+   "model": "23",
+   "chambering": ".40 S&W",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    ".40 S&W"
+   ],
+   "guide": true,
+   "guideId": "glock23",
+   "guideSha256": "5fb8ee9ad624fc783ce33310ffcc828fa19c8a069b87d101cda4947e0d857af8",
+   "cal": "{\"chs\":[\".40 S&W\"]}",
+   "calSha256": "1439cd90218273ca1237ebdbd90c73f5e9b7cee0244cc3e7e0013e456b840226",
+   "names": [
+    "G23"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock21",
+   "maker": "Glock",
+   "model": "21",
+   "chambering": ".45 ACP",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    ".45 ACP"
+   ],
+   "guide": true,
+   "guideId": "glock21",
+   "guideSha256": "4bdcb111572fdaf6ae1b833f18f0698164e74a44f1447a413e25c75ce3e82e20",
+   "cal": "{\"chs\":[\".45 ACP\"]}",
+   "calSha256": "effdc7f0f05c128ab4808095f2d27f957f4d35d6e79c90e415c96d45f958fae6",
+   "names": [
+    "G21"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock20",
+   "maker": "Glock",
+   "model": "20",
+   "chambering": "10mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    "10mm"
+   ],
+   "guide": true,
+   "guideId": "glock20",
+   "guideSha256": "78f955ca96d939fc8489fc4d1aa924bca83023f1cf2644bebc7cb416b71a2474",
+   "cal": "{\"chs\":[\"10mm\"]}",
+   "calSha256": "e80102103ad539659fb35e520e64f361951e51e5b67de41328dd18907b1897ef",
+   "names": [
+    "G20"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock34",
+   "maker": "Glock",
+   "model": "34",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "glock34",
+   "guideSha256": "84b6f9a434009da4b041258a6d4c6313293f7d63e0d43d26c811fd5b9419fa9b",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G34"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock42",
+   "maker": "Glock",
+   "model": "42",
+   "chambering": ".380 ACP",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK-SLIM",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    ".380 ACP"
+   ],
+   "guide": true,
+   "guideId": "glock42",
+   "guideSha256": "dfe525b135b524bf3add9cc84325129efe6eb10077f552fede750eed242c6c9c",
+   "cal": "{\"chs\":[\".380 ACP\"]}",
+   "calSha256": "a2d78c863cc630671b75e41817f7430e451757745d79ed67a3d0ac88c7a7ed10",
+   "names": [
+    "G42"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock44",
+   "maker": "Glock",
+   "model": "44",
+   "chambering": ".22 LR",
+   "category": "Rimfire pistol",
+   "family": "GLOCK",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "glock44",
+   "guideSha256": "625af1e1cc29553fb7fbe30316bd71afa92789262c27e67b4d1c3eccd262f28d",
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "G44"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "czscorpionevo3s1",
+   "maker": "CZ",
+   "model": "Scorpion EVO 3 S1",
+   "chambering": "9mm/.22 LR",
+   "category": "Semi-auto rifle",
+   "family": "SCORPION",
+   "tier": 2,
+   "group": "Rifles",
+   "chamberings": [
+    "9mm",
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "czscorpionevo3s1",
+   "guideSha256": "88a8880a0772f4d28007719dca933d925c7b90f3273480daa5c65c99d8da1eea",
+   "cal": "{\"chs\":[\"9mm\",\".22 LR\"]}",
+   "calSha256": "37dc2c6d43e41c672d106dfb3f50c49d6b584f7eecf1d002be75828c218ec235",
+   "names": [
+    "Scorpion EVO 3 S1 Pistol",
+    "Scorpion EVO 3 S1 Carbine",
+    "Scorpion EVO 3 S2 Micro",
+    "Scorpion EVO 3 S2 Pistol Micro",
+    "Scorpion Evo",
+    "Scorpion EVO 3 S1 .22 LR"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "tikkat3xlite",
+   "maker": "Tikka",
+   "model": "T3x Lite",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "BOLT-TIKKA",
+   "tier": 2,
+   "group": "Rifles",
+   "chamberings": [
+    ".222 Rem",
+    "5.56 / .223",
+    ".22-250",
+    ".243 Win",
+    "6.5x55 SE",
+    ".270 Win",
+    "7mm-08",
+    "7mm Rem Mag",
+    ".308 Win",
+    ".30-06",
+    ".300 Win Mag",
+    "8mm Mauser",
+    "9.3x62",
+    "6.5 Creedmoor",
+    ".270 WSM",
+    ".300 WSM",
+    "6.5 PRC",
+    ".350 Legend",
+    "7mm PRC",
+    "6mm Creedmoor"
+   ],
+   "guide": true,
+   "guideId": "tikkat3xlite",
+   "guideSha256": "927d46480d01711a6a19975f2083e9127acc4b3b529ce9fd727c03d7acbc102e",
+   "cal": "{\"chs\":[\".222 Rem\",\"5.56 / .223\",\".22-250\",\".243 Win\",\"6.5x55 SE\",\".270 Win\",\"7mm-08\",\"7mm Rem Mag\",\".308 Win\",\".30-06\",\".300 Win Mag\",\"8mm Mauser\",\"9.3x62\",\"6.5 Creedmoor\",\".270 WSM\",\".300 WSM\",\"6.5 PRC\",\".350 Legend\",\"7mm PRC\",\"6mm Creedmoor\"]}",
+   "calSha256": "a300cb6f85a69cf1b651e836c857288899004a265617d1100fe27c970def774f",
+   "names": [
+    "T3x Lite Roughtech",
+    "T3x Lite Veil"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "winchestersx4",
+   "maker": "Winchester",
+   "model": "SX4",
+   "chambering": "12 GA",
+   "category": "Semi-auto shotgun",
+   "family": "SEMI-GAS-SX",
+   "tier": 2,
+   "group": "Shotguns",
+   "chamberings": [
+    "12 GA"
+   ],
+   "guide": true,
+   "guideId": "winchestersx4",
+   "guideSha256": "eb1a108a497c320aaafac52604c5ebd64c86f8bc3d315c28dbac519e3d34816f",
+   "cal": "{\"chs\":[\"12 GA\"]}",
+   "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
+   "names": [
+    "Super X4"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "banishsilencercentralbanis3",
+   "maker": "Silencer Central",
+   "model": "BANISH 22",
+   "chambering": "multi",
+   "category": "Suppressor — user-serviceable",
+   "family": "SUP-SERVICEABLE",
+   "tier": 2,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "banishsilencercentralbanis3",
+   "guideSha256": "fd9f84ae57691d9d8cb40dfaa21403a379e9559ee2cf9a82a208fc30754145cc",
+   "cal": "{\"rl\":[\".22 LR\",\".22 Hornet\",\".17 HMR\",\"5.7x28\"]}",
+   "calSha256": "3fbbaa00297bff79f2a393206c6d70dd0686a3142f79865860c635a21c255e6b",
+   "names": [
+    "Banish 22",
+    "Banish (Silencer Central)"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock30",
+   "maker": "Glock",
+   "model": "30",
+   "chambering": ".45 ACP",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".45 ACP"
+   ],
+   "guide": true,
+   "guideId": "glock30",
+   "guideSha256": "d723a9fdd547a70d37d3ad4af7a942a3e55f5e9865b99d9519338362b0b21cc1",
+   "cal": "{\"chs\":[\".45 ACP\"]}",
+   "calSha256": "effdc7f0f05c128ab4808095f2d27f957f4d35d6e79c90e415c96d45f958fae6",
+   "names": [
+    "G30"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock27",
+   "maker": "Glock",
+   "model": "27",
+   "chambering": ".40 S&W",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".40 S&W"
+   ],
+   "guide": true,
+   "guideId": "glock27",
+   "guideSha256": "3e0c1c920d7ef0a6bdb934bb5a0a27f8a0ff4b60fa301376905719d11d17bd8d",
+   "cal": "{\"chs\":[\".40 S&W\"]}",
+   "calSha256": "1439cd90218273ca1237ebdbd90c73f5e9b7cee0244cc3e7e0013e456b840226",
+   "names": [
+    "G27"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock35",
+   "maker": "Glock",
+   "model": "35",
+   "chambering": ".40 S&W",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".40 S&W"
+   ],
+   "guide": true,
+   "guideId": "glock35",
+   "guideSha256": "f724b5c60a3e1e2aecaff15ada4e164c340ffa51bbdaa570f6440cd3156366c9",
+   "cal": "{\"chs\":[\".40 S&W\"]}",
+   "calSha256": "1439cd90218273ca1237ebdbd90c73f5e9b7cee0244cc3e7e0013e456b840226",
+   "names": [
+    "G35"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock29",
+   "maker": "Glock",
+   "model": "29",
+   "chambering": "10mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "10mm"
+   ],
+   "guide": true,
+   "guideId": "glock29",
+   "guideSha256": "9d1dcd2c175f1a68714ff03fafa1abf4bf2103b1c04abe00ea1fc6b63c153ea5",
+   "cal": "{\"chs\":[\"10mm\"]}",
+   "calSha256": "e80102103ad539659fb35e520e64f361951e51e5b67de41328dd18907b1897ef",
+   "names": [
+    "G29"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "springfieldarmorysa35",
+   "maker": "Springfield Armory",
+   "model": "SA-35",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "HIPOWER",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "springfieldarmorysa35",
+   "guideSha256": "a4b72ada18fe388ff10a1a1a75a65ddbd13455129db0926d0e1df5d5f41d9513",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "SA-35 4\" Polished Blued",
+    "SA-35 4\""
+   ],
+   "calV": 34
+  },
+  {
+   "id": "northamericanarmsminirevol",
+   "maker": "North American Arms",
+   "model": "Mini-Revolver",
+   "chambering": ".22 LR",
+   "category": "Revolver",
+   "family": "REV-SA",
+   "tier": 3,
+   "group": "Revolvers",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "northamericanarmsminirevol",
+   "guideSha256": "250027a04531da7b0b282909096a97ba8d9e157909e7c40a0b92fc3ce60e6839",
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "NAA-22LR-NBC-HP Second Mate",
+    "NAA-22LR-OC-HG Orchid",
+    "NAA-22LR-ORCHID",
+    "NAA-22LR-BBO250",
+    "NAA-22LR-BC-BBO",
+    "Nebula",
+    "NAA-22MS-NP Nebula"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "radicalfirearmsrf15",
+   "maker": "Radical Firearms",
+   "model": "RF-15",
+   "chambering": "5.56",
+   "category": "AR-pattern rifle",
+   "family": "AR15",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223"
+   ],
+   "guide": true,
+   "guideId": "radicalfirearmsrf15",
+   "guideSha256": "83e107100816536e652da509c23c267a90690ad8fabe5aa3b15224e1484fe203",
+   "cal": "{\"chs\":[\"5.56 / .223\"]}",
+   "calSha256": "0a14a58185a59bf7b8cbb05dfcb3652cbd2be162d67efade3ed87034c295930d",
+   "names": [
+    "10.5 5.56 AR Pistol with RPR Rail BTR (FP10.5-5.56M4-10RPR-BTR)",
+    "16 5.56 AR Rifle with SHR Rail (FR16-5.56SOC-15SHR)"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "bergarab14ridge",
+   "maker": "Bergara",
+   "model": "B-14 Ridge",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "BOLT-B14",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".308 Win",
+    "6.5 Creedmoor",
+    ".243 Win",
+    ".22-250",
+    ".450 Bushmaster",
+    "7mm-08",
+    "6.5 PRC",
+    ".30-06",
+    ".270 Win",
+    ".300 Win Mag",
+    "7mm Rem Mag",
+    ".300 PRC",
+    "7mm PRC",
+    "5.56 / .223"
+   ],
+   "guide": true,
+   "guideId": "bergarab14ridge",
+   "guideSha256": "79410535e89716871b0bc91e070833a2e92f3006d5f057acd62109cc675a2d7c",
+   "cal": "{\"chs\":[\".308 Win\",\"6.5 Creedmoor\",\".243 Win\",\".22-250\",\".450 Bushmaster\",\"7mm-08\",\"6.5 PRC\",\".30-06\",\".270 Win\",\".300 Win Mag\",\"7mm Rem Mag\",\".300 PRC\",\"7mm PRC\",\"5.56 / .223\"]}",
+   "calSha256": "9b347edbbb4d9411db93c7034696e39cf4063f87899f3e3510ae584de86fce85",
+   "names": [
+    "B-14R"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "weatherbymodel307",
+   "maker": "Weatherby",
+   "model": "Model 307",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "BOLT-HOWA",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".22 Creedmoor",
+    ".243 Win",
+    ".240 Wby Mag",
+    ".25 Creedmoor",
+    ".25 Wby RPM",
+    ".257 Wby Mag",
+    "6.5 Creedmoor",
+    "6.5 PRC",
+    "6.5 Wby RPM",
+    "6.5-300 Wby Mag",
+    ".270 Win",
+    ".270 Wby Mag",
+    "7mm Backcountry",
+    "7mm PRC",
+    "7mm Rem Mag",
+    ".308 Win",
+    ".30-06",
+    ".300 Wby Mag",
+    ".338 Wby RPM",
+    ".375 H&H",
+    ".280 Ackley Improved",
+    ".300 PRC",
+    ".300 Win Mag",
+    "8.6 BLK",
+    "5.56 / .223"
+   ],
+   "guide": true,
+   "guideId": "weatherbymodel307",
+   "guideSha256": "43f3cd9c3b4eec661c2e7230e35a7c9e97c426314211929b1976eb68dcd5c3f9",
+   "cal": "{\"chs\":[\".22 Creedmoor\",\".243 Win\",\".240 Wby Mag\",\".25 Creedmoor\",\".25 Wby RPM\",\".257 Wby Mag\",\"6.5 Creedmoor\",\"6.5 PRC\",\"6.5 Wby RPM\",\"6.5-300 Wby Mag\",\".270 Win\",\".270 Wby Mag\",\"7mm Backcountry\",\"7mm PRC\",\"7mm Rem Mag\",\".308 Win\",\".30-06\",\".300 Wby Mag\",\".338 Wby RPM\",\".375 H&H\",\".280 Ackley Improved\",\".300 PRC\",\".300 Win Mag\",\"8.6 BLK\",\"5.56 / .223\"]}",
+   "calSha256": "daf849d321753b8830910016fe552ccbeeaa90fa24c3c77eb4fd07d78ac9e252",
+   "names": [
+    "Model 307 Alpine MDT",
+    "Model 307 Range XP"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "mossberg940pro",
+   "maker": "Mossberg",
+   "model": "940 Pro",
+   "chambering": "12 GA",
+   "category": "Semi-auto shotgun",
+   "family": "SEMI-GAS-940",
+   "tier": 3,
+   "group": "Shotguns",
+   "chamberings": [
+    "12 GA"
+   ],
+   "guide": true,
+   "guideId": "mossberg940pro",
+   "guideSha256": "3da379206519cbb5616938549f1e14300c1a61f973de2c4f2b30356d4c1466e5",
+   "cal": "{\"chs\":[\"12 GA\"]}",
+   "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
+   "names": [
+    "940 JM Pro",
+    "JM Pro"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "silencercoscytheti",
+   "maker": "SilencerCo",
+   "model": "Scythe-Ti",
+   "chambering": ".30 cal",
+   "category": "Suppressor — sealed",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".30 cal"
+   ],
+   "guide": true,
+   "guideId": "silencercoscytheti",
+   "guideSha256": "61ca2d736e114ae0176085bc25c97ca7a27123fdf604f01ea7fa9129fe2ace4b",
+   "cal": "{\"chs\":[\".30 cal\"],\"rs\":\"Rated from .223 Rem/5.56 NATO up to .300 RUM\",\"rt\":\".300 RUM\"}",
+   "calSha256": "ee97db283cded80fe283dd46396701685874b64bff45a383b7096e8fdc465efb",
+   "names": [
+    "Scythe"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "banishsilencercentralbanis7",
+   "maker": "Silencer Central",
+   "model": "BANISH Speed K",
+   "chambering": "5.56",
+   "category": "Suppressor — sealed",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    "5.56"
+   ],
+   "guide": true,
+   "guideId": "banishsilencercentralbanis7",
+   "guideSha256": "0445ebbbf268625eb9490ffe4658aeb0dd086018eca908a48e8e0f8d57b09e40",
+   "cal": "{\"chs\":[\"5.56\"]}",
+   "calSha256": "c692a4d8a26905e48beafdb746cfef27349347401977b47ddcf28bcc54d24a1d",
+   "names": [
+    "Banish Speed K",
+    "Banish (Silencer Central)"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "huxwrxflow556k",
+   "maker": "HUXWRX",
+   "model": "Flow 556K",
+   "chambering": "multi",
+   "category": "Suppressor — sealed",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "huxwrxflow556k",
+   "guideSha256": "8b736fdd4f304563f01b2ea23efb3dc4f8ff89b2af6d8ad694c0e98568421b1d",
+   "bestPractices": true,
+   "cal": "{\"rl\":[\"5.56 / .223\",\".17 HMR\",\"5.7x28\"]}",
+   "calSha256": "bce1751debafb4beb3571f773d526fb88e83a0e63c7fe237b91414bcc7913ec2",
+   "names": [
+    "Huxworks"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "huxwrxventum762",
+   "maker": "HUXWRX",
+   "model": "Ventum 762",
+   "chambering": "multi",
+   "category": "Suppressor — sealed",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "huxwrxventum762",
+   "guideSha256": "84f9405fa77906a29763490e59ebb8f2bcc11fa67dd8ce3de58d00b17b58473f",
+   "bestPractices": true,
+   "cal": "{\"rl\":[\".308 Win\",\".300 PRC\",\".300 Win Mag\",\".30-06\",\"5.56 / .223\",\".300 BLK\",\"6.5 Creedmoor\"]}",
+   "calSha256": "c2afec298a91701e79ff97992984a929deb3a2f06c672446730084feabb01bb1",
+   "names": [
+    "Huxworks"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock31",
+   "maker": "Glock",
+   "model": "31",
+   "chambering": ".357 SIG",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 4,
+   "group": "Pistols",
+   "chamberings": [
+    ".357 SIG"
+   ],
+   "guide": true,
+   "guideId": "glock31",
+   "guideSha256": "30e683d050c02808040d00ddfa43775a056602e1d51570ea96d6e8d3c13df1d6",
+   "cal": "{\"chs\":[\".357 SIG\"]}",
+   "calSha256": "70b91ae635e9b6e776e9a08b0648339081f51c4ed94d2d75d48cf75e0a94882c",
+   "names": [
+    "G31"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "atiomnihybrid",
+   "maker": "ATI",
+   "model": "Omni Hybrid",
+   "chambering": "5.56",
+   "category": "AR-pattern rifle",
+   "family": "AR15",
+   "tier": 4,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223"
+   ],
+   "guide": true,
+   "guideId": "txar15",
+   "guideSha256": "c7b18894c4b0d3ab728e0f0bc9fd673a50a167300aa962e5b234841d04947cf8",
+   "cal": "{\"chs\":[\"5.56 / .223\"]}",
+   "calSha256": "0a14a58185a59bf7b8cbb05dfcb3652cbd2be162d67efade3ed87034c295930d",
+   "names": [
+    "American Tactical"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "henrylongranger",
+   "maker": "Henry",
+   "model": "Long Ranger",
+   "chambering": "6.5 CM/.308",
+   "category": "Lever-action rifle",
+   "family": "LEVER-LR",
+   "tier": 4,
+   "group": "Rifles",
+   "chamberings": [
+    "6.5 Creedmoor",
+    ".308 Win"
+   ],
+   "guide": true,
+   "guideId": "henrylongranger",
+   "guideSha256": "990a2ef8c3d4918194e7ecbec3825964e3298f8ce830642a215243edd1bbf4c5",
+   "cal": "{\"chs\":[\"6.5 Creedmoor\",\".308 Win\"]}",
+   "calSha256": "f92d34dd2a5ae404f0de666c3aa2c1edf5988a9d16e30deb838c2b745dd4bb7c",
+   "names": [
+    "Long Ranger Big Woods Carbine"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock19x",
+   "maker": "Glock",
+   "model": "19X",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "glock19x",
+   "guideSha256": "d15553368dd4516ec75944e1bcfc0cccd41e2a852cc03eeef97e26fe6b51c341",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G19X"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock47",
+   "maker": "Glock",
+   "model": "47",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "glock47",
+   "guideSha256": "a80b315107b15f34295a609da4b4b3cb7da2b6f4d16db19c5be0d323e6d88bdf",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G47"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock41",
+   "maker": "Glock",
+   "model": "41",
+   "chambering": ".45 ACP",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".45 ACP"
+   ],
+   "guide": true,
+   "guideId": "glock41",
+   "guideSha256": "790fe17a7ab52dd72a01eb96d09d4ff4906b092c29f86fbe5bdfca9e97624114",
+   "cal": "{\"chs\":[\".45 ACP\"]}",
+   "calSha256": "effdc7f0f05c128ab4808095f2d27f957f4d35d6e79c90e415c96d45f958fae6",
+   "names": [
+    "G41"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock40",
+   "maker": "Glock",
+   "model": "40",
+   "chambering": "10mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "10mm"
+   ],
+   "guide": true,
+   "guideId": "glock40",
+   "guideSha256": "4a896869008ecab7d05a769ce943b082b7adc0f25d0d04f29cae8410653d7251",
+   "cal": "{\"chs\":[\"10mm\"]}",
+   "calSha256": "e80102103ad539659fb35e520e64f361951e51e5b67de41328dd18907b1897ef",
+   "names": [
+    "G40"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock32",
+   "maker": "Glock",
+   "model": "32",
+   "chambering": ".357 SIG",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".357 SIG"
+   ],
+   "guide": true,
+   "guideId": "glock32",
+   "guideSha256": "cad7dcc5b5d8d088f52a8077c385fe1fc622ae2aaaab166bbd57d54a00135983",
+   "cal": "{\"chs\":[\".357 SIG\"]}",
+   "calSha256": "70b91ae635e9b6e776e9a08b0648339081f51c4ed94d2d75d48cf75e0a94882c",
+   "names": [
+    "G32"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock33",
+   "maker": "Glock",
+   "model": "33",
+   "chambering": ".357 SIG",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".357 SIG"
+   ],
+   "guide": true,
+   "guideId": "glock33",
+   "guideSha256": "b57a71240692dbe024dd2b30dd4e7c31828bcb385050ef198d9432653f4d862d",
+   "cal": "{\"chs\":[\".357 SIG\"]}",
+   "calSha256": "70b91ae635e9b6e776e9a08b0648339081f51c4ed94d2d75d48cf75e0a94882c",
+   "names": [
+    "G33"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock17l",
+   "maker": "Glock",
+   "model": "17L",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 4,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "glock17l",
+   "guideSha256": "8eabe3a864063c4973cc797a13d5cbf7c99a5fe8c96404aea6a9163f1460c6b5",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G17L"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock24",
+   "maker": "Glock",
+   "model": "24",
+   "chambering": ".40 S&W",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 4,
+   "group": "Pistols",
+   "chamberings": [
+    ".40 S&W"
+   ],
+   "guide": true,
+   "guideId": "glock24",
+   "guideSha256": "9dbd44017d0fb946ec735cc54509199084154efafed4832ee533865145916996",
+   "cal": "{\"chs\":[\".40 S&W\"]}",
+   "calSha256": "1439cd90218273ca1237ebdbd90c73f5e9b7cee0244cc3e7e0013e456b840226",
+   "names": [
+    "G24"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock49",
+   "maker": "Glock",
+   "model": "49",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 4,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "glock49",
+   "guideSha256": "7d5949e342c59987e96283fe6e0e8ea3e609555eef882567f920ab6d84dfc3bd",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G49"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock36",
+   "maker": "Glock",
+   "model": "36",
+   "chambering": ".45 ACP",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK-SLIM",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".45 ACP"
+   ],
+   "guide": true,
+   "guideId": "glock36",
+   "guideSha256": "bc64b85736783de33f6b8b44923d951cbfe55c073984e663bc4731ffb1a12596",
+   "cal": "{\"chs\":[\".45 ACP\"]}",
+   "calSha256": "effdc7f0f05c128ab4808095f2d27f957f4d35d6e79c90e415c96d45f958fae6",
+   "names": [
+    "G36"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "coltcompetition1911",
+   "maker": "Colt",
+   "model": "Competition 1911",
+   "chambering": ".45 ACP",
+   "category": "Semi-auto pistol",
+   "family": "1911",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".45 ACP"
+   ],
+   "guide": true,
+   "guideId": "coltcompetition1911",
+   "guideSha256": "e420bfa438a7d7b928c509192835050f5b2d60e27e2c6ba4b3d4d283844d3cbb",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".45 ACP\"]}",
+   "calSha256": "effdc7f0f05c128ab4808095f2d27f957f4d35d6e79c90e415c96d45f958fae6",
+   "names": [
+    "Optics-Ready 1911 Competition"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "americantacticalfx45",
+   "maker": "American Tactical",
+   "model": "FX45",
+   "chambering": ".45 ACP",
+   "category": "Semi-auto pistol",
+   "family": "1911",
+   "tier": 4,
+   "group": "Pistols",
+   "chamberings": [
+    ".45 ACP"
+   ],
+   "guide": true,
+   "guideId": "americantacticalfx45",
+   "guideSha256": "257727955a4e4080d5dcbe4516680ee8400635631e88519f88b4c80f9ab6ff6b",
+   "cal": "{\"chs\":[\".45 ACP\"]}",
+   "calSha256": "effdc7f0f05c128ab4808095f2d27f957f4d35d6e79c90e415c96d45f958fae6",
+   "names": [
+    "ATI"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "wilsoncombatprotector",
+   "maker": "Wilson Combat",
+   "model": "Protector",
+   "chambering": "5.56",
+   "category": "AR-pattern rifle",
+   "family": "AR15",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223"
+   ],
+   "guide": true,
+   "guideId": "txar15",
+   "guideSha256": "c7b18894c4b0d3ab728e0f0bc9fd673a50a167300aa962e5b234841d04947cf8",
+   "cal": "{\"chs\":[\"5.56 / .223\"]}",
+   "calSha256": "0a14a58185a59bf7b8cbb05dfcb3652cbd2be162d67efade3ed87034c295930d",
+   "names": [
+    "WC-15"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "huxwrxflow762ti",
+   "maker": "HUXWRX",
+   "model": "Flow 762 Ti",
+   "chambering": ".30 cal",
+   "category": "Suppressor — sealed",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".30 cal"
+   ],
+   "guide": true,
+   "guideId": "huxwrxflow762ti",
+   "guideSha256": "277391c0e7242b1a6ab769503f93a932bc8150b3d3fcefcc5cd1ab85679d8f05",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".30 cal\"],\"rs\":\"compatible on 5.56, 6.5, and 7.62 platforms with no barrel restrictions\",\"rt\":\".300 PRC\"}",
+   "calSha256": "efb8dd75f9e432312d255fb799d350ea7bb8f089065bc9e1ac7feb6046dafd50",
+   "names": [
+    "Huxworks"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "beretta690series",
+   "maker": "Beretta",
+   "model": "690 Series",
+   "chambering": "12 Gauge",
+   "category": "Over-under shotgun",
+   "family": "BREAK-OU",
+   "tier": 3,
+   "group": "Shotguns",
+   "chamberings": [
+    "12 GA"
+   ],
+   "guide": true,
+   "guideId": "beretta690series",
+   "guideSha256": "cf4caa466c0f25893636cc40a32cc7c401e8da3f6568a3a0ca2c21c1058cc9b4",
+   "cal": "{\"chs\":[\"12 GA\"]}",
+   "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
+   "names": [
+    "690 Field III"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "springfieldarmorykuna",
+   "maker": "Springfield Armory",
+   "model": "Kuna",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "KUNA",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "springfieldarmorykuna",
+   "guideSha256": "a9f38169365746f763005d33add9a32233317116340ed02353827a9c5b5eaff3",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "Tri-Lug"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "glock17gen6",
+   "maker": "Glock",
+   "model": "17 Gen6",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "glock17gen6",
+   "guideSha256": "25f0db55317769fff1f22ed938bdb06ae304192c7b948cc7a29bffbe8491f2c0",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "G17 Gen6"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "staccatohd",
+   "maker": "Staccato",
+   "model": "HD P4",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "2011",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "staccatohd",
+   "guideSha256": "403ba9c19e5e5ec4f4b2131e67f1ab702b51b277d14932603f8a433cd4bdbeaf",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "HD"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "rugerhawkeyealaskan",
+   "maker": "Ruger",
+   "model": "Hawkeye Alaskan",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "BOLT-RUGER-M77",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".300 Win Mag",
+    ".338 Win Mag",
+    "9.3x62",
+    ".35 Whelen",
+    ".375 Ruger"
+   ],
+   "guide": true,
+   "guideId": "rugerhawkeyealaskan",
+   "guideSha256": "960b7aa1e41455a632360f0b2f54dad3ab2f02386801526282e22c56e2766f0e",
+   "cal": "{\"chs\":[\".300 Win Mag\",\".338 Win Mag\",\"9.3x62\",\".35 Whelen\",\".375 Ruger\"]}",
+   "calSha256": "a90ef9fbfd6ef714163ed7057c3b6e93765a1dfcc48d458e4dc2911749dd6547",
+   "names": [
+    "M77 Hawkeye",
+    "Hawkeye Hunter"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "bularmoryaxecleaver",
+   "maker": "Bul Armory",
+   "model": "Axe Cleaver",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "2011",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "bularmoryaxecleaver",
+   "guideSha256": "5d1a35ba28e25af78d6921a20b3d33c6272650e649f4303d8d658d69e773bdca",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "AXE-C Hatchet",
+    "AXE-C Tomahawk",
+    "AXE FS"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "czscorpion3plus",
+   "maker": "CZ",
+   "model": "Scorpion 3+",
+   "chambering": "9mm",
+   "category": "Semi-auto carbine",
+   "family": "SCORPION-3PLUS",
+   "tier": 2,
+   "group": "Rifles",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "czscorpion3plus",
+   "guideSha256": "2673e471902e06ddcbda8efb876ba222ec5338b59f30022eda192d7584c9580f",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "Scorpion 3 Plus",
+    "Scorpion 3+ Pistol",
+    "Scorpion 3+ Micro",
+    "Scorpion 3+ Carbine",
+    "Scorpion 3+ Carbine Magpul Edition"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "czbren2ms",
+   "maker": "CZ",
+   "model": "BREN 2Ms",
+   "chambering": "5.56/7.62x39",
+   "category": "Semi-auto rifle",
+   "family": "BREN2",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223",
+    "7.62x39"
+   ],
+   "guide": true,
+   "guideId": "czbren2ms",
+   "guideSha256": "ac62f43c839c94816948132c84772c6f1454053e7a15b5b07d8194a7170d4842",
+   "cal": "{\"chs\":[\"5.56 / .223\",\"7.62x39\"]}",
+   "calSha256": "dc1f58e1038851807b1ba81e16c8f48ba56bb675a7139987ff664fbd0c5b6c59",
+   "names": [
+    "BREN 2 Ms",
+    "BREN 2 MS"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "sigsauermcxvirtus",
+   "maker": "SIG Sauer",
+   "model": "MCX VIRTUS",
+   "chambering": "5.56/.300BLK/7.62x39",
+   "category": "Semi-auto rifle",
+   "family": "MCX",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223",
+    ".300 BLK",
+    "7.62x39"
+   ],
+   "guide": true,
+   "guideId": "sigsauermcxvirtus",
+   "guideSha256": "a9ec16aeb310b0b78d6335f1b275cd4ecad22e7bd48e0a620ee4cab0b2873883",
+   "cal": "{\"chs\":[\"5.56 / .223\",\".300 BLK\",\"7.62x39\"]}",
+   "calSha256": "9a0b2776dab4568d09f0b0c001e8144ef938a994fad88dae0dfd48a4ff40b5ab",
+   "names": [
+    "MCX-VIRTUS",
+    "MCX Virtus"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "sigsauermcxrattler",
+   "maker": "SIG Sauer",
+   "model": "MCX Rattler",
+   "chambering": "5.56/.300BLK",
+   "category": "Semi-auto rifle",
+   "family": "MCX",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223",
+    ".300 BLK"
+   ],
+   "guide": true,
+   "guideId": "sigsauermcxrattler",
+   "guideSha256": "7f9f5122264692057953e697fe2e56cde9211ec31db0d4aef845a03ba1a09fa6",
+   "cal": "{\"chs\":[\"5.56 / .223\",\".300 BLK\"]}",
+   "calSha256": "40d5a3a84166c748ab1bc99e4bc76a5cbcea71592c40b041c026cb6b400925bc",
+   "names": [
+    "MCX RATTLER",
+    "MCX-RATTLER"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "czbren2mspistol",
+   "maker": "CZ",
+   "model": "BREN 2Ms Pistol",
+   "chambering": "5.56/7.62x39",
+   "category": "Semi-auto pistol",
+   "family": "BREN2",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "5.56 / .223",
+    "7.62x39"
+   ],
+   "guide": true,
+   "guideId": "czbren2mspistol",
+   "guideSha256": "921de3c28872dfe1f72e1236f08af31d925725342d9a9d9e1614baf25c136a6e",
+   "cal": "{\"chs\":[\"5.56 / .223\",\"7.62x39\"]}",
+   "calSha256": "dc1f58e1038851807b1ba81e16c8f48ba56bb675a7139987ff664fbd0c5b6c59",
+   "names": [
+    "BREN 2 Ms Pistol",
+    "BREN 2 MS Pistol"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "macfirearmscerberus",
+   "maker": "MAC Firearms",
+   "model": "Cerberus",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-MAC-CERBERUS",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "macfirearmscerberus",
+   "guideSha256": "98a6c5848e5ccae27b509a5c33c9eebc2a07a6223143e7ee3c5f5e1377757abc",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "SDS Arms MAC Cerberus",
+    "Cerberus 9MM",
+    "Cerberus Ported"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "hipointhp15",
+   "maker": "Hi-Point",
+   "model": "HP-15",
+   "chambering": "5.56/.300 BLK",
+   "category": "AR-pattern rifle",
+   "family": "NEW-HIPOINT-HP15",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223",
+    ".300 BLK"
+   ],
+   "guide": true,
+   "guideId": "hipointhp15",
+   "guideSha256": "7d133962fa7fd7e9b68f311382028ae5f30fae81c92d686c111ecc732301082f",
+   "cal": "{\"chs\":[\"5.56 / .223\",\".300 BLK\"]}",
+   "calSha256": "40d5a3a84166c748ab1bc99e4bc76a5cbcea71592c40b041c026cb6b400925bc",
+   "names": [
+    "HP-15 Rifle",
+    "HP-15 Pistol"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "savagerevel",
+   "maker": "Savage",
+   "model": "REVEL",
+   "chambering": ".22 LR/.22 WMR/.17 HMR",
+   "category": "Rimfire rifle",
+   "family": "NEW-SAVAGE-REVEL",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".22 LR",
+    ".22 WMR",
+    ".17 HMR"
+   ],
+   "guide": true,
+   "guideId": "savagerevel",
+   "guideSha256": "dbde3967c4db74bce889ea557a82cec6d1aa087a6a240bf5962b66642d76c7e1",
+   "cal": "{\"chs\":[\".22 LR\",\".22 WMR\",\".17 HMR\"]}",
+   "calSha256": "7097647b8de6c8272ef3848378082b1bc45546091d5ee3ab758cb4e0bc044213",
+   "names": [
+    "REVEL Classic",
+    "REVEL DLX"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "shadowsystemsu526",
+   "maker": "Shadow Systems",
+   "model": "U526",
+   "chambering": "5.56",
+   "category": "AR-pattern rifle",
+   "family": "NEW-SHADOW-U526",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223"
+   ],
+   "guide": true,
+   "guideId": "shadowsystemsu526",
+   "guideSha256": "35cc1904de723f3278ed67de89f640644ab067c4e8a41a03da14e60ad4f90dc9",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"5.56 / .223\"]}",
+   "calSha256": "0a14a58185a59bf7b8cbb05dfcb3652cbd2be162d67efade3ed87034c295930d",
+   "names": [
+    "E526 11.5in",
+    "U526 16in Rifle"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "macfirearmsra9",
+   "maker": "MAC Firearms",
+   "model": "RA9",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-MAC-RA9",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "macfirearmsra9",
+   "guideSha256": "5ea9a8040c018e3c9b0c7928c419f9dddf063046d64a4cd3b041050003f17dfc",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "RA-9",
+    "RA-9S",
+    "RA-9 Sport"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "taylorscotc73",
+   "maker": "Taylors & Co",
+   "model": "TC73",
+   "chambering": "9mm",
+   "category": "Lever-action rifle",
+   "family": "NEW-TAYLORS-TC73",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "taylorscotc73",
+   "guideSha256": "50a21ce66f3fd441de6dfc3149903cbcadb7231ea3179bd3c1a907ca04e77f4a",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "TC73 Rifle 18in 9MM"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "centurionarmsmaximusl",
+   "maker": "Centurion Arms",
+   "model": "MAXIMUS-L",
+   "chambering": "5.56",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    "5.56"
+   ],
+   "guide": true,
+   "guideId": "centurionarmsmaximusl",
+   "guideSha256": "f9da9d819f67c85e6ea029a2fc7962bd60ab7e2a92216feeb8913001c17e5e75",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"5.56\"],\"rs\":\"Caliber Range: .17 to .223\"}",
+   "calSha256": "5d2b61fcbc355400d642000261414adefbc6af4ac2c6241b3c0bf1275cdd2d16",
+   "names": [
+    "MAXIMUS-L Titanium",
+    "MAXIMUS-L Inconel"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "centurionarmsmaximush",
+   "maker": "Centurion Arms",
+   "model": "MAXIMUS-H",
+   "chambering": "7.62",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    "7.62"
+   ],
+   "guide": true,
+   "guideId": "centurionarmsmaximush",
+   "guideSha256": "85c3b9ca6bf2884d7130dddc3f5aa2eab9b0f90df69d8e46d64503db6fe045d5",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"7.62\"],\"rs\":\"Caliber Range: up to 7.62\"}",
+   "calSha256": "d20f49f39258e30c5b5dc9b609039a9c4a57145d64da1bda7f717e7e9c8bdedd",
+   "names": [
+    "MAXIMUS-H Titanium"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "centurionarmsminimaximus",
+   "maker": "Centurion Arms",
+   "model": "Mini MAXIMUS",
+   "chambering": ".22 LR",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "centurionarmsminimaximus",
+   "guideSha256": "45de84cff5d2100fcc0febd3f44e36b813c5f1888a106f610b81b7c9c0d390e3",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "Mini Maximus Titanium Suppressor"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "pardinitr20",
+   "maker": "Pardini",
+   "model": "TR20",
+   "chambering": ".22 LR",
+   "category": "Semi-auto rimfire rifle",
+   "family": "NEW-PARDINI-TR20",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "pardinitr20",
+   "guideSha256": "055cb1e8d3e4643831c7cd263034ea777e5911e62eff7f4f6a14a28ab97c68c5",
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "TR20 C1"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "centurionarmsharrismars",
+   "maker": "Centurion Arms",
+   "model": "Harris Mini Assault Rifle System",
+   "chambering": "—",
+   "category": "AR-pattern rifle",
+   "family": "NEW-CENTURION-HARRISMARS",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56x30"
+   ],
+   "guide": true,
+   "guideId": "centurionarmsharrismars",
+   "guideSha256": "02f203aa30a05a9bf2b2ecf38c3dfcae721b9edc17df36a2471af19006571e7a",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"5.56x30\"]}",
+   "calSha256": "2248aaca32a80a8dfc7d09d936219e8938eefc9370906986f4c939425f2017a0",
+   "names": [
+    "5.56 Harris - Mini Assault Rifle System",
+    "MARS Retro Rebuild (5.56x30)"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "rugermarkii",
+   "maker": "Ruger",
+   "model": "Mark II",
+   "chambering": ".22 LR",
+   "category": "Rimfire pistol",
+   "family": "NEW-RUGER-MARKII",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "rugermarkii",
+   "guideSha256": "0fdd21da7dede498841c3bb3285edfe407478ec01a5d340729052d5bb7ccb3a0",
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "Mark II Standard",
+    "Mark II Target",
+    "Mark II Government Target",
+    "Mark II Competition",
+    "22/45 Mark II"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "rugerp89",
+   "maker": "Ruger",
+   "model": "P89",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-RUGER-P89",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "rugerp89",
+   "guideSha256": "8a69cc484d8f6997a83372f202f0deff461c85f2df44cb221875c43918b1e8a2",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "KP89",
+    "KP89X"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "ruger7722",
+   "maker": "Ruger",
+   "model": "77/22",
+   "chambering": ".22 LR/.22 WMR/.22 Hornet",
+   "category": "Bolt-action rimfire rifle",
+   "family": "NEW-RUGER-7722",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".22 LR",
+    ".22 WMR"
+   ],
+   "guide": true,
+   "guideId": "ruger7722",
+   "guideSha256": "2db008e8e8fbe67deab434ea58664be0b338c4338f6cdc42901deb12a9e29159",
+   "cal": "{\"chs\":[\".22 LR\",\".22 WMR\"]}",
+   "calSha256": "09c39eb70ef19138af3a9fe7a01958825895d5cd07154e8bcbba61732db1d725",
+   "names": [
+    "77/22 Magnum",
+    "77/22 Hornet"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "winchestermodel1300",
+   "maker": "Winchester",
+   "model": "Model 1300",
+   "chambering": "12 GA/20 GA",
+   "category": "Pump shotgun",
+   "family": "NEW-WINCHESTER-MODEL1300",
+   "tier": 3,
+   "group": "Shotguns",
+   "chamberings": [
+    "12 GA",
+    "20 GA"
+   ],
+   "guide": true,
+   "guideId": "winchestermodel1300",
+   "guideSha256": "927c27db9b677e5dd097ce69ffebf9d43a4942184998fe99ec6e421bbf5d8844",
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
+   "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "names": [
+    "Model 1300 Ranger Compact"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "browningabolt",
+   "maker": "Browning",
+   "model": "A-Bolt",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "NEW-BROWNING-ABOLT",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".375 H&H",
+    "5.56 / .223",
+    "7mm-08",
+    ".308 Win",
+    ".25-06 Rem",
+    ".270 Win",
+    "7mm Rem Mag",
+    ".300 Win Mag",
+    ".338 Win Mag",
+    ".338 RUM",
+    ".300 WSM",
+    ".270 WSM",
+    "7mm WSM",
+    ".223 WSSM",
+    ".243 WSSM",
+    ".25 WSSM",
+    ".204 Ruger",
+    ".325 WSM",
+    "6.8 SPC",
+    ".222 Rem",
+    ".30-06",
+    ".22-250",
+    ".243 Win",
+    ".280 Rem",
+    "6.5 Creedmoor",
+    ".300 RUM",
+    ".22 Hornet",
+    ".264 Win Mag",
+    ".260 Rem"
+   ],
+   "guide": true,
+   "guideId": "browningabolt",
+   "guideSha256": "9cf61c2999dbe3a17cd557a548ad013897c43fab1d6c7f3cd42369cb0af170ed",
+   "cal": "{\"chs\":[\".375 H&H\",\"5.56 / .223\",\"7mm-08\",\".308 Win\",\".25-06 Rem\",\".270 Win\",\"7mm Rem Mag\",\".300 Win Mag\",\".338 Win Mag\",\".338 RUM\",\".300 WSM\",\".270 WSM\",\"7mm WSM\",\".223 WSSM\",\".243 WSSM\",\".25 WSSM\",\".204 Ruger\",\".325 WSM\",\"6.8 SPC\",\".222 Rem\",\".30-06\",\".22-250\",\".243 Win\",\".280 Rem\",\"6.5 Creedmoor\",\".300 RUM\",\".22 Hornet\",\".264 Win Mag\",\".260 Rem\"]}",
+   "calSha256": "53be259bcb3d4e4e7e9e6443c322a0b06bd94e9c8ffed77ac8008dc297e1d064",
+   "names": [
+    "A-Bolt Micro Medallion",
+    "A-Bolt Target"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "browningauto5magnum",
+   "maker": "Browning",
+   "model": "Auto-5 Magnum",
+   "chambering": "12 GA/20 GA",
+   "category": "Semi-auto shotgun",
+   "family": "NEW-BROWNING-AUTO5MAGNUM",
+   "tier": 3,
+   "group": "Shotguns",
+   "chamberings": [
+    "12 GA",
+    "20 GA"
+   ],
+   "guide": true,
+   "guideId": "browningauto5magnum",
+   "guideSha256": "1433ad4b6995dcc36b48d09cd7c3169676b00ecc3c65fb9d6591a8fcfe53c1a4",
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
+   "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "names": [
+    "Automatic-5 Magnum",
+    "Auto-5 Buck Special"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "browningauto5light",
+   "maker": "Browning",
+   "model": "Auto-5 Light",
+   "chambering": "12 GA/20 GA",
+   "category": "Semi-auto shotgun",
+   "family": "NEW-BROWNING-AUTO5LIGHT",
+   "tier": 3,
+   "group": "Shotguns",
+   "chamberings": [
+    "12 GA",
+    "20 GA"
+   ],
+   "guide": true,
+   "guideId": "browningauto5light",
+   "guideSha256": "8d54765c762e4afce377f2d0f02e7d8884fa14bd9a6f9eaf2d7b6573b6efd854",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
+   "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "names": [
+    "Automatic-5 Light"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "browningblr",
+   "maker": "Browning",
+   "model": "BLR",
+   "chambering": "multi",
+   "category": "Lever-action rifle",
+   "family": "NEW-BROWNING-BLR",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".243 Win",
+    "6.5 Creedmoor",
+    ".308 Win",
+    ".270 Win",
+    ".30-06",
+    ".300 Win Mag",
+    ".22-250",
+    ".300 WSM",
+    "7mm-08",
+    "7mm Rem Mag",
+    "5.56 / .223",
+    ".270 WSM",
+    ".358 Win",
+    ".450 Marlin",
+    "7mm WSM"
+   ],
+   "guide": true,
+   "guideId": "browningblr",
+   "guideSha256": "3439ac13915e3bffae237383b2db56a94255b95cdc39150a75d7ac8adbb0c904",
+   "cal": "{\"chs\":[\".243 Win\",\"6.5 Creedmoor\",\".308 Win\",\".270 Win\",\".30-06\",\".300 Win Mag\",\".22-250\",\".300 WSM\",\"7mm-08\",\"7mm Rem Mag\",\"5.56 / .223\",\".270 WSM\",\".358 Win\",\".450 Marlin\",\"7mm WSM\"]}",
+   "calSha256": "260c5c9dac26646c7129b80e55f2f769532a7698e81c90296b3aef0235964c09",
+   "names": [
+    "BLR Takedown"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "browningsuperposed",
+   "maker": "Browning",
+   "model": "Superposed",
+   "chambering": "12 GA/20 GA",
+   "category": "Over-under shotgun",
+   "family": "NEW-BROWNING-SUPERPOSED",
+   "tier": 3,
+   "group": "Shotguns",
+   "chamberings": [
+    "12 GA",
+    "20 GA"
+   ],
+   "guide": true,
+   "guideId": "browningsuperposed",
+   "guideSha256": "967edbc09a306d6a93ae0588b8606317d2f17376b8be43c49211c0b9bb75489f",
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
+   "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "names": [
+    "Superposed B-25",
+    "Superposed B-125",
+    "Continental Superposed"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "stoegercoachgun",
+   "maker": "Stoeger",
+   "model": "Coach Gun",
+   "chambering": "12 GA/20 GA/.410",
+   "category": "Side-by-side shotgun",
+   "family": "NEW-STOEGER-COACHGUN",
+   "tier": 3,
+   "group": "Shotguns",
+   "chamberings": [
+    "12 GA",
+    "20 GA",
+    ".410"
+   ],
+   "guide": true,
+   "guideId": "stoegercoachgun",
+   "guideSha256": "a3c5cfdbc498963da388ead2759bfd9987d710ed5911c483c3d22b101295d434",
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\",\".410\"]}",
+   "calSha256": "8ffa741dc81da438217bb9e1bfff77d7cb02adca555b430f3ce20021d4aa23b7",
+   "names": [
+    "Coach Gun Supreme",
+    "Double Defense"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "savagemodel24",
+   "maker": "Savage",
+   "model": "Model 24",
+   "chambering": "—",
+   "category": "Break-action rifle",
+   "family": "NEW-SAVAGE-MODEL24",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".22 LR",
+    ".22 WMR",
+    ".22 Hornet",
+    ".222 Rem",
+    "5.56 / .223",
+    ".30-30",
+    ".357 Mag",
+    ".357 Maximum",
+    ".410",
+    "20 GA",
+    "12 GA"
+   ],
+   "guide": true,
+   "guideId": "savagemodel24",
+   "guideSha256": "97c6f638f296794458f48ff8c8f51011aef14ffce74c376e748329514412591c",
+   "cal": "{\"chs\":[\".22 LR\",\".22 WMR\",\".22 Hornet\",\".222 Rem\",\"5.56 / .223\",\".30-30\",\".357 Mag\",\".357 Maximum\",\".410\",\"20 GA\",\"12 GA\"]}",
+   "calSha256": "9361141d69281125c0dd79696c9b6cd539432a674132423ef2f2d90fdac12c89",
+   "names": [
+    "Model 24 Rifle/Shotgun"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "harringtonrichardsontopper",
+   "maker": "Harrington & Richardson",
+   "model": "Topper",
+   "chambering": "—",
+   "category": "Break-action single shot",
+   "family": "NEW-HARRINGTON-TOPPER",
+   "tier": 3,
+   "group": "Shotguns",
+   "chamberings": [
+    "12 GA",
+    "16 GA",
+    "20 GA",
+    ".410"
+   ],
+   "guide": true,
+   "guideId": "harringtonrichardsontopper",
+   "guideSha256": "b74de374f80de3cd5769f04c851156ae44952742ab1fb55500855328b8f99e2a",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"12 GA\",\"16 GA\",\"20 GA\",\".410\"]}",
+   "calSha256": "e4cc30add1787ac51eeb3a3c89a1f52b6e55bb8e03d3ad1fbc5da5694fde7643",
+   "names": [
+    "Pardner (single-shot)"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "thompsoncenterencore",
+   "maker": "Thompson/Center",
+   "model": "Encore Rifle & Shotgun",
+   "chambering": "multi",
+   "category": "Break-action rifle",
+   "family": "NEW-THOMPSONCE-ENCORERIFLESHO",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".204 Ruger",
+    ".22 ARC",
+    "5.56 / .223",
+    ".22-250",
+    ".243 Win",
+    "6mm Creedmoor",
+    ".25 Creedmoor",
+    ".25-06 Rem",
+    "6.5 Creedmoor",
+    ".270 Win",
+    "7mm Rem Mag",
+    ".300 BLK",
+    ".308 Win",
+    ".30-06",
+    ".300 Win Mag",
+    ".338 ARC",
+    ".350 Legend",
+    ".35 Whelen",
+    ".360 Buckhammer",
+    ".375 H&H",
+    ".400 Legend",
+    ".450 Bushmaster",
+    ".45-70",
+    ".460 S&W",
+    ".500 S&W",
+    "12 GA",
+    "20 GA",
+    ".410",
+    ".410 / .45 LC",
+    ".45 cal",
+    ".50 cal",
+    "7mm-08",
+    ".44 Mag",
+    "7mm BR",
+    ".260 Rem",
+    ".280 Rem",
+    ".405 Win",
+    ".444 Marlin",
+    ".450 Marlin",
+    ".22 Hornet",
+    ".416 Rigby",
+    ".22 LR",
+    ".17 HMR",
+    "28 GA"
+   ],
+   "guide": true,
+   "guideId": "thompsoncenterencore",
+   "guideSha256": "9c30c7bf2d26bc7ce545ff940d864d5d8e0072a699127dc157e1453c0eb27c4a",
+   "cal": "{\"chs\":[\".204 Ruger\",\".22 ARC\",\"5.56 / .223\",\".22-250\",\".243 Win\",\"6mm Creedmoor\",\".25 Creedmoor\",\".25-06 Rem\",\"6.5 Creedmoor\",\".270 Win\",\"7mm Rem Mag\",\".300 BLK\",\".308 Win\",\".30-06\",\".300 Win Mag\",\".338 ARC\",\".350 Legend\",\".35 Whelen\",\".360 Buckhammer\",\".375 H&H\",\".400 Legend\",\".450 Bushmaster\",\".45-70\",\".460 S&W\",\".500 S&W\",\"12 GA\",\"20 GA\",\".410\",\".410 / .45 LC\",\".45 cal\",\".50 cal\",\"7mm-08\",\".44 Mag\",\"7mm BR\",\".260 Rem\",\".280 Rem\",\".405 Win\",\".444 Marlin\",\".450 Marlin\",\".22 Hornet\",\".416 Rigby\",\".22 LR\",\".17 HMR\",\"28 GA\"]}",
+   "calSha256": "7325db4c03d016686734d1ff8087e04691e658e91b2f99055636ee262dcf9a37",
+   "names": [
+    "Encore ProHunter (rifle and shotgun)"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "thompsoncenterg2contender",
+   "maker": "Thompson/Center",
+   "model": "G2 Contender",
+   "chambering": "multi",
+   "category": "Break-action single shot",
+   "family": "NEW-THOMPSONCE-G2CONTENDER",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".22 LR",
+    ".22 Hornet",
+    "5.56 / .223",
+    ".30-30",
+    ".357 Mag",
+    ".44 Mag",
+    ".410 / .45 LC",
+    ".17 HMR",
+    "7-30 Waters",
+    ".45-70",
+    ".204 Ruger",
+    ".375 JDJ",
+    ".410",
+    "6.8 SPC",
+    ".22 WMR",
+    "7mm TCU",
+    ".32-20",
+    ".357 Maximum",
+    ".45 LC",
+    ".17 Rem",
+    ".222 Rem",
+    ".35 Rem",
+    ".375 Win",
+    ".300 Whisper",
+    ".38 Spl",
+    ".22 Rem Jet",
+    ".30 Herrett",
+    ".357 Herrett"
+   ],
+   "guide": true,
+   "guideId": "thompsoncenterg2contender",
+   "guideSha256": "8ebdec244da5fd4cd59018c86cef36eb3c3552f0b690e5b5bfb5da9d8e8f0fbd",
+   "cal": "{\"chs\":[\".22 LR\",\".22 Hornet\",\"5.56 / .223\",\".30-30\",\".357 Mag\",\".44 Mag\",\".410 / .45 LC\",\".17 HMR\",\"7-30 Waters\",\".45-70\",\".204 Ruger\",\".375 JDJ\",\".410\",\"6.8 SPC\",\".22 WMR\",\"7mm TCU\",\".32-20\",\".357 Maximum\",\".45 LC\",\".17 Rem\",\".222 Rem\",\".35 Rem\",\".375 Win\",\".300 Whisper\",\".38 Spl\",\".22 Rem Jet\",\".30 Herrett\",\".357 Herrett\"]}",
+   "calSha256": "3487b909e572bd6d1ac95c6d188ab9c7604ed4a6eb407cd4df66f4c869fb22ac",
+   "names": [
+    "G2 Contender Pistol",
+    "G2 Contender Rifle"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "taurus85",
+   "maker": "Taurus",
+   "model": "85",
+   "chambering": ".38 Spl",
+   "category": "Revolver",
+   "family": "NEW-TAURUS-85",
+   "tier": 3,
+   "group": "Revolvers",
+   "chamberings": [
+    ".38 Spl"
+   ],
+   "guide": true,
+   "guideId": "taurus85",
+   "guideSha256": "1889ef3ac221b7454043084cb6f52301b33fd7286dcabf433b1d4b05561c981c",
+   "cal": "{\"chs\":[\".38 Spl\"]}",
+   "calSha256": "7131f5f9a4174935754e4d7b41025fd5873320440a51751fa5c6f93b129dd8f0",
+   "names": [
+    "85 Ti",
+    "85 UL",
+    "85 UL/Ti"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "rossituffy",
+   "maker": "Rossi",
+   "model": "Tuffy",
+   "chambering": ".410",
+   "category": "Break-action single shot",
+   "family": "NEW-ROSSI-TUFFY",
+   "tier": 3,
+   "group": "Shotguns",
+   "chamberings": [
+    ".410"
+   ],
+   "guide": true,
+   "guideId": "rossituffy",
+   "guideSha256": "7651e3b4e497df34092f5e91da85e5a8cc089bffdb44610a944d1ac99870f860",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".410\"]}",
+   "calSha256": "8b1df1b2d55607174add84be63a0a71fda2315f666b99a634b63f92ba882921d",
+   "names": [
+    "SS Poly Tuffy"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "smithwessonequalizer",
+   "maker": "Smith & Wesson",
+   "model": "Equalizer",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-SMITHANDWE-EQUALIZER",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "smithwessonequalizer",
+   "guideSha256": "133e26f4bf71e3796476cedf6ba6f8f051ae583f201d8bc60533b634f3cc7efa",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "Equalizer TS",
+    "Equalizer NTS"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "henryussurvival",
+   "maker": "Henry",
+   "model": "U.S. Survival Rifle",
+   "chambering": ".22 LR",
+   "category": "Semi-auto rimfire rifle",
+   "family": "NEW-HENRY-USSURVIVALRIFL",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "henryussurvival",
+   "guideSha256": "0fd3cacdaee73602e61b57e9e71b8f21a99de3baa544809b02106eb179250b5c",
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "H002",
+    "AR-7"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "henryleveractionsupreme",
+   "maker": "Henry",
+   "model": "Lever Action Supreme",
+   "chambering": ".223/5.56/.300 BLK/.450 Bushmaster",
+   "category": "Lever-action rifle",
+   "family": "NEW-HENRY-LEVERACTIONSUP",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223",
+    ".300 BLK"
+   ],
+   "guide": true,
+   "guideId": "henryleveractionsupreme",
+   "guideSha256": "b9a0f3d944bed3f4a8678a0634dd88a9ef13f1cfa5d222850d8705bb4688db8b",
+   "cal": "{\"chs\":[\"5.56 / .223\",\".300 BLK\"]}",
+   "calSha256": "40d5a3a84166c748ab1bc99e4bc76a5cbcea71592c40b041c026cb6b400925bc",
+   "names": [
+    "H023",
+    "LASR",
+    "SPD Predator",
+    "H023-223XCF"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "fnfns9",
+   "maker": "FN",
+   "model": "FNS-9",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-FN-FNS9",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "fnfns9",
+   "guideSha256": "3afa67788c4546d814ffc932b51e23ccee382c85a43bbada42e74271c331bf85",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "FNS-9 Compact",
+    "FNS-9 Longslide"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "sigsauerp220",
+   "maker": "SIG Sauer",
+   "model": "P220",
+   "chambering": ".45 ACP/10mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-SIGSAUER-P220",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".45 ACP",
+    "10mm"
+   ],
+   "guide": true,
+   "guideId": "sigsauerp220",
+   "guideSha256": "61372d514132914544a9da1ab37063244a2404c45c31c104d36f4d9d7854635b",
+   "cal": "{\"chs\":[\".45 ACP\",\"10mm\"]}",
+   "calSha256": "4a4c30a7f8c6ad11746388850a6840fb09ff46c97646630caaae194e17bf93d1",
+   "names": [
+    "P220 SAO",
+    "P220 Elite",
+    "P220 Carry"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "huxwrxrad9",
+   "maker": "HUXWRX",
+   "model": "RAD 9 / RAD 45",
+   "chambering": "—",
+   "category": "Suppressor — user-serviceable",
+   "family": "SUP-SERVICEABLE",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "huxwrxrad9",
+   "guideSha256": "117f863f9e1bf65312659d00bf15fccfd473a7d61a7c253a2ce253238fb43f78",
+   "cal": "{\"rv\":[{\"v\":\"RAD 9\",\"rl\":[\"9mm\",\".22 LR\",\".17 HMR\",\"5.7x28\",\".300 BLK\",\".350 Legend\"]},{\"v\":\"RAD 45\",\"rl\":[\"9mm\",\"10mm\",\".45-70\",\".22 LR\",\".17 HMR\",\"5.7x28\",\".357 Mag\",\".44 Mag\",\".300 BLK\",\".350 Legend\"]}]}",
+   "calSha256": "fff5f192acaa9f94ac14ce2e4cf7d1c1b178870221808592aeff89d8d720a9aa",
+   "names": [
+    "Huxworks"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "centuryarmscenturion11",
+   "maker": "Century Arms",
+   "model": "Centurion 11",
+   "chambering": ".45 ACP",
+   "category": "Semi-auto pistol",
+   "family": "NEW-CENTURYARM-CENTURION11",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    ".45 ACP"
+   ],
+   "guide": true,
+   "guideId": "centuryarmscenturion11",
+   "guideSha256": "086c87547b20074819810ed54a23c29b0bef7d266666436bf160f3634ea6428d",
+   "cal": "{\"chs\":[\".45 ACP\"]}",
+   "calSha256": "effdc7f0f05c128ab4808095f2d27f957f4d35d6e79c90e415c96d45f958fae6",
+   "names": [
+    "Centurion 11 TAC",
+    "TAC 11"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "deryaarmstm22",
+   "maker": "Derya Arms",
+   "model": "TM22",
+   "chambering": ".22 LR",
+   "category": "Semi-auto rimfire rifle",
+   "family": "NEW-DERYAARMS-TM22",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".22 LR"
+   ],
+   "guide": true,
+   "guideId": "deryaarmstm22",
+   "guideSha256": "ce9ca018e487eab7a9dd1a5510872a92aa93cf0beb54804cf76d6f68fb57ed43",
+   "cal": "{\"chs\":[\".22 LR\"]}",
+   "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "TM22 Timekeeper"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "taurustx9",
+   "maker": "Taurus",
+   "model": "TX9",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-TAURUS-TX9",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "taurustx9",
+   "guideSha256": "c59802a3a9d0e2cd3c90384da16df22cd5cb87f30c7d7ca5c7420579aa47836d",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "TX9 Full",
+    "TX9 Compact",
+    "TX9 Sub Compact"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "taurusrpc",
+   "maker": "Taurus",
+   "model": "RPC",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-TAURUS-RPC",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "taurusrpc",
+   "guideSha256": "9daac578e2e2d5305bae2cd96e1bc71bb5d69b5b3ab82c9af1650aac93861502",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "RPC Brace",
+    "RPC 10 Round"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "shadowsystemsaxio",
+   "maker": "Shadow Systems",
+   "model": "AXIO",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-SHADOWSYST-AXIO",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "shadowsystemsaxio",
+   "guideSha256": "b4859fc093bb7f9e794d3344728181000b8e7030f910666f91c414575fa0dbc9",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "AXIO Pro",
+    "AXIO 4.4"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "laruetacticalbarnone",
+   "maker": "LaRue Tactical",
+   "model": "BAR*NONE",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "NEW-LARUETACTI-BARNONE",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223",
+    ".300 BLK",
+    ".308 Win",
+    "6.5 Creedmoor"
+   ],
+   "guide": true,
+   "guideId": "laruetacticalbarnone",
+   "guideSha256": "fea62c96d04972ad7d24241c72b2e7c9952695d7083deb0c9528342e1c84b3c1",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"5.56 / .223\",\".300 BLK\",\".308 Win\",\"6.5 Creedmoor\"]}",
+   "calSha256": "e0d33061a913eefc43e5952cb470fd3b92c57bc11058182706441fbbaa40a8f9",
+   "names": [
+    "BAR NONE",
+    "Small Block",
+    "Big Block"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "uspalmstormcat4",
+   "maker": "US Palm",
+   "model": "Storm CAT4",
+   "chambering": "5.56 / .223",
+   "category": "AR-pattern rifle",
+   "family": "NEW-USPALM-STORMCAT4",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223"
+   ],
+   "guide": true,
+   "guideId": "uspalmstormcat4",
+   "guideSha256": "4a5dd41d52c09750e7f72f6555b53fc2e441b98b453fe9133e57d3a7c9d6fce9",
+   "cal": "{\"chs\":[\"5.56 / .223\"]}",
+   "calSha256": "0a14a58185a59bf7b8cbb05dfcb3652cbd2be162d67efade3ed87034c295930d",
+   "names": [
+    "Storm CAT4 Rifle",
+    "Storm CAT4 Pistol"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "spandauarmsrl",
+   "maker": "Spandau Arms",
+   "model": "RL",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "NEW-SPANDAUARM-RL",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".308 Win",
+    "6.5 Creedmoor"
+   ],
+   "guide": true,
+   "guideId": "spandauarmsrl",
+   "guideSha256": "41b829254261c9e0d8a68bcdf5e965a3f64d375469e07123adbacc67d2f4c9eb",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".308 Win\",\"6.5 Creedmoor\"]}",
+   "calSha256": "af4ed1a75633dfcd2a37adcaf5d2a1c6e6e9c95c6856e03791599c4ad8768925",
+   "names": [
+    "Spandau RL",
+    "RL .308"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "browningxbolt2",
+   "maker": "Browning",
+   "model": "X-Bolt 2",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "NEW-BROWNING-XBOLT2",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".243 Win",
+    ".270 Win",
+    ".30-06",
+    ".300 Win Mag",
+    ".308 Win",
+    "6.5 Creedmoor",
+    "6.5 PRC",
+    "6.8 Western",
+    "7mm Rem Mag"
+   ],
+   "guide": true,
+   "guideId": "browningxbolt2",
+   "guideSha256": "33d880747cbaf25e61019269b5f28d1f823ad05219212f11e6330372fe35c226",
+   "cal": "{\"chs\":[\".243 Win\",\".270 Win\",\".30-06\",\".300 Win Mag\",\".308 Win\",\"6.5 Creedmoor\",\"6.5 PRC\",\"6.8 Western\",\"7mm Rem Mag\"]}",
+   "calSha256": "e6b21606e7ce5caf420a3029e17a35e0c0d43ed670a18a025c9f6e17ff74e4e0",
+   "names": [
+    "X-Bolt 2 Hunter",
+    "X-Bolt 2 Mountain Pro",
+    "X-Bolt 2 Target"
+   ],
+   "calV": 38
+  },
   {
    "id": "huxwrxflow9k",
    "maker": "HUXWRX",
@@ -18,7 +2730,730 @@
    "guideSha256": "70ce4e36f3fb79fdba24227dfd381d7464105485bf752c0954cf3aaf5d3ef794",
    "cal": "{\"rl\":[\"9mm\",\".22 LR\",\".17 HMR\",\"5.7x28\",\".300 BLK\",\".350 Legend\"]}",
    "calSha256": "893b4274f21c5475d7cae96246551aaa825b1bfbcfe86f394f774992bf1e54a8",
+   "names": [
+    "FLOW 9k Ti",
+    "FLOW 9k PCC",
+    "Huxworks"
+   ],
    "calV": 38
+  },
+  {
+   "id": "huxwrxflow9m",
+   "maker": "HUXWRX",
+   "model": "FLOW 9 M",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "huxwrxflow9m",
+   "guideSha256": "1557447bad88fa5c4e093ca06cdc1e31035d2b4d13d80f6022a28a734ad26040",
+   "cal": "{\"rl\":[\"9mm\",\".22 LR\",\".17 HMR\",\"5.7x28\",\".300 BLK\",\".350 Legend\"]}",
+   "calSha256": "893b4274f21c5475d7cae96246551aaa825b1bfbcfe86f394f774992bf1e54a8",
+   "names": [
+    "Huxworks"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "banishcomp65",
+   "maker": "Banish (Silencer Central)",
+   "model": "Banish COMP 6.5",
+   "chambering": "6.5mm",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    "6.5mm"
+   ],
+   "guide": true,
+   "guideId": "banishcomp65",
+   "guideSha256": "da7f3edbe3a68ae1cf443a39ba6462f9e37711a76d9721d4e0ed64c6c83f09b4",
+   "cal": "{\"chs\":[\"6.5mm\"],\"rs\":\"rated for cartridges from .22 Creedmoor through 6.5 PRC\",\"rt\":\"6.5 PRC\"}",
+   "calSha256": "ff2d466541b254790a167c21669276265c80e119aa13aff7a2c90521edad140d",
+   "names": [
+    "COMP 6.5 SS",
+    "COMP 6.5 TI"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "banish410",
+   "maker": "Banish (Silencer Central)",
+   "model": "Banish 410",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "banish410",
+   "guideSha256": "a1f9793f16c10e645d49f1f07f0e55f20ed2957b5de808e463975d011ee9a067",
+   "cal": "{\"rl\":[\".410\"]}",
+   "calSha256": "249edbc80a77e5aaa1b62a93e667eb0a1c763ecaae70c1e3fcbb322d12247869",
+   "names": [
+    "SGN 410 Ti"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "maximdefenseprs30",
+   "maker": "Maxim Defense",
+   "model": "PRS:30",
+   "chambering": ".30 cal",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".30 cal"
+   ],
+   "guide": true,
+   "guideId": "maximdefenseprs30",
+   "guideSha256": "4e50d066a9389a13eb1d6e54022a23aaf17a9ee25ccb7c8350b99fa671fa0793",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".30 cal\"],\"rs\":\".30 cal; for use on barrels 16\\\" or longer\"}",
+   "calSha256": "13808639d480dd8c3d264954b9bd0e21a5b74d7634ee8b1212af29d4ac105c9e",
+   "names": [
+    "PRS 30",
+    "PRS:30-HQD"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "strategicsciencesmfmd556",
+   "maker": "Strategic Sciences",
+   "model": "MFMD 5.56",
+   "chambering": "5.56",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    "5.56"
+   ],
+   "guide": true,
+   "guideId": "strategicsciencesmfmd556",
+   "guideSha256": "fab9aea1313f8cc33726257abf1d7cdc394f729d1c5b382173171c7d4dc549e3",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"5.56\"]}",
+   "calSha256": "c692a4d8a26905e48beafdb746cfef27349347401977b47ddcf28bcc54d24a1d",
+   "names": [
+    "Multi-Function Muzzle Device"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "ambientarmsexo556",
+   "maker": "Ambient Arms",
+   "model": "EXO 5.56",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "ambientarmsexo556",
+   "guideSha256": "491cf94e9860b02b604be341e5335d2cf998f8cbe4cb6802292cf25dff2780f5",
+   "bestPractices": true,
+   "cal": "{\"rl\":[\"5.56 / .223\",\"6mm ARC\"]}",
+   "calSha256": "0311299b409ec87ce9dad898dcf045abbf12b0ef72c445e6ace22fbde022f5fd",
+   "names": [
+    "EXO 556 Ti"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "deadlinedefensereaper",
+   "maker": "Deadline Defense",
+   "model": "Reaper",
+   "chambering": "5.56",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    "5.56"
+   ],
+   "guide": true,
+   "guideId": "deadlinedefensereaper",
+   "guideSha256": "3f34ec2bf93ff6fa70433e5a4725aa9531c6201c7ee23b8fab93728d975f5bf7",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"5.56\"],\"rs\":\"5.56 NATO / .223; rated full auto; minimum barrel length 10.3 inches\"}",
+   "calSha256": "2f08fb5e175471a1642e338765303e68d6a342639abf407ea7600ee1fca45ea2",
+   "names": [
+    "The Reaper"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "deadlinedefensecoa3",
+   "maker": "Deadline Defense",
+   "model": "C.O.A 3",
+   "chambering": ".30 cal",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".30 cal"
+   ],
+   "guide": true,
+   "guideId": "deadlinedefensecoa3",
+   "guideSha256": "0e5255c57080b524faea071f3457087566f187def7f20ff47fcf625b840450c9",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".30 cal\"],\"rs\":\".30 Cal; rated full auto; minimum barrel length 14.5 inches\"}",
+   "calSha256": "06a183ba6b2d84ac4e876f6c0186039435fbf45378805589fdc99ae7fdd6c8eb",
+   "names": [
+    "COA-3",
+    "COA 3"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "boesuppressionincolite9",
+   "maker": "BOE Suppression",
+   "model": "IncoLite 9",
+   "chambering": "9mm",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "boesuppressionincolite9",
+   "guideSha256": "83be27adf9f6f93ab224550c5c5bec509f50e3fe11a0b032149545cdce6b7596",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"9mm\"],\"rs\":\"9x19 any type; .38 SPL / .357 Mag any type; 338 ARC, 300 Blackout, 350 Legend subsonic only\"}",
+   "calSha256": "5ecaea77510fd8fc9de64ff74f0b1b2b27aea546def20e00bf813d81b87226c9",
+   "names": [
+    "IncoLite 9S",
+    "IncoLite 9M"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "precisionarmamenttitrex300ti",
+   "maker": "Precision Armament",
+   "model": "TiTrex 300Ti",
+   "chambering": ".30 cal",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".30 cal"
+   ],
+   "guide": true,
+   "guideId": "precisionarmamenttitrex300ti",
+   "guideSha256": "34be7c07b02adeb7981d54408b6f58efbc8ca6c2f05f4c852aa719349202b375",
+   "cal": "{\"chs\":[\".30 cal\"],\"rs\":\".30 caliber and under cartridges, from 5.56 to 308 Win Mag; rated for .300 RUM with no barrel-length restrictions\",\"rt\":\".300 RUM\"}",
+   "calSha256": "08050909cf311220d7e78d3207f0298855a4e83dbf8b306d100cc6999480acc3",
+   "names": [
+    "TiTrex 300SD"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "airlockzerogravity30",
+   "maker": "Airlock",
+   "model": "Zero Gravity 30",
+   "chambering": ".30 cal",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".30 cal"
+   ],
+   "guide": true,
+   "guideId": "airlockzerogravity30",
+   "guideSha256": "b52dbd651bb7d488b8c744eb2bd762891d9949702e1582f81bd1e057f761757d",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".30 cal\"],\"rs\":\"maximum caliber 30, by barrel length (6\\\" .300 Blackout ... 20\\\" .300 Win Mag)\"}",
+   "calSha256": "1d36d29e043d50efb28cc50d1b05e2951ee6887e66fe4d6697d9bd33388dbf9c",
+   "names": [
+    "ZG30"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "airlockzerogravity65",
+   "maker": "Airlock",
+   "model": "Zero Gravity 6.5",
+   "chambering": "6.5mm",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    "6.5mm"
+   ],
+   "guide": true,
+   "guideId": "airlockzerogravity65",
+   "guideSha256": "abc125a12ffb4289e15ef53d1e00728d91014638c431969cd14bf1db5574315b",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"6.5mm\"],\"rs\":\"maximum caliber 6.5mm, by barrel length\"}",
+   "calSha256": "4504c3a671696616b486f6f81b964ce58dc472787babe2a7fb3794cead971d06",
+   "names": [
+    "ZG6.5"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "airlockzerogravity7mm",
+   "maker": "Airlock",
+   "model": "Zero Gravity 7mm",
+   "chambering": "7mm",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    "7mm"
+   ],
+   "guide": true,
+   "guideId": "airlockzerogravity7mm",
+   "guideSha256": "4037bdd4362ba26bb5284f51ba039842286fcda817b68056d7af9e3b2af91535",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"7mm\"],\"rs\":\"maximum caliber 7mm, by barrel length\"}",
+   "calSha256": "c7de8e3419df9bffb07b57cb198a397dce5e1486c31c4a0606ad395d9acd4168",
+   "names": [
+    "ZG7"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "btvers36ti",
+   "maker": "B&T",
+   "model": "VERS36 Ti",
+   "chambering": ".36 cal",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".36 cal"
+   ],
+   "guide": true,
+   "guideId": "btvers36ti",
+   "guideSha256": "9c6e9e49708a9d948b7f75c0ac0a0c12f254544b03fb28a13cd75319c3e2e54c",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".36 cal\"],\"rs\":\"Rated Up To .360; .223 REM/5.56 NATO (barrels down to 10\\\"), .308 WIN/7.62 NATO (16\\\"), .300 WM (20\\\"), .338 LM (18\\\")\",\"rt\":\".338 Lapua\"}",
+   "calSha256": "ce4ab1109ff20eeb60456775e93e0dd0cebdde291f71191cbe21f6b18b78ca53",
+   "names": [
+    "Print-X VERS36"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "stingerworxevohunter65",
+   "maker": "StingerWorx",
+   "model": "EVO Hunter 65",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "stingerworxevohunter65",
+   "guideSha256": "56ddf73f52a92c0ac5dfe8de06225017236833f07fd70899f2330e292ad93b96",
+   "bestPractices": true,
+   "cal": "{\"rl\":[\"6.5 Creedmoor\"]}",
+   "calSha256": "b4b226d0442033039703c10e19cc43373f6371658fc903f3837b00003357df43",
+   "names": [
+    "EVO Hunter – 65"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "stingerworxevohunter30",
+   "maker": "StingerWorx",
+   "model": "EVO Hunter 30",
+   "chambering": ".30 cal",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".30 cal"
+   ],
+   "guide": true,
+   "guideId": "stingerworxevohunter30",
+   "guideSha256": "d66261c32ede6b91ba535accaf435ac93956ac94180e7c431f57891f0e3f1300",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".30 cal\"],\"rs\":\"5.56x45 / .223 (10\\\" and longer), 6.8 SPC, 7.62x51, .308 (12\\\"), 300 Win (18\\\"); not full-auto rated\",\"rt\":\".300 Win Mag\"}",
+   "calSha256": "5226dff7121511834f115678f761b6633b160b546bb9f48d755282836badc98b",
+   "names": [
+    "EVO Hunter – 30"
+   ],
+   "calV": 38
+  },
+  {
+   "id": "czduty40",
+   "maker": "CZ",
+   "model": "DUTY 4.0",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-CZ-DUTY40",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "czduty40",
+   "guideSha256": "15ec8471bbf3736584e279f732b37b283638497c4433d1c1497f4b06713ec89e",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "CZ DUTY 4.0 C",
+    "CZ DUTY 4.0 F",
+    "DUTY 4\" C"
+   ],
+   "calV": 39
+  },
+  {
+   "id": "czduty40ms",
+   "maker": "CZ",
+   "model": "DUTY 4.0 MS",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-CZ-DUTY40MS",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "czduty40ms",
+   "guideSha256": "25615c423c22541479384e951445eaa636d365c22871588127ae8f03719b9528",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "CZ DUTY 4.0 C MS",
+    "CZ DUTY 4.0 F MS"
+   ],
+   "calV": 39
+  },
+  {
+   "id": "sigsauer516g3",
+   "maker": "SIG Sauer",
+   "model": "516G3",
+   "chambering": "—",
+   "category": "AR-pattern rifle (piston)",
+   "family": "NEW-SIGSAUER-516G3",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "sigsauer516g3",
+   "guideSha256": "185299f68f6f12bde90db55a0dfbe0ce714aee786827a310f2bc2d049b57d6c5",
+   "names": [
+    "SIG516 G3",
+    "SIG 516G3"
+   ]
+  },
+  {
+   "id": "seekinsprecisionsic",
+   "maker": "Seekins Precision",
+   "model": "SIC",
+   "chambering": "multi",
+   "category": "Bolt-action rifle",
+   "family": "NEW-SEEKINSPRE-SIC",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    ".300 Norma",
+    ".338 Norma Mag",
+    ".338 Lapua"
+   ],
+   "guide": true,
+   "guideId": "seekinsprecisionsic",
+   "guideSha256": "f82037f90531585545a202061aff7134500ffe6473158522728b39443301ab4c",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\".300 Norma\",\".338 Norma Mag\",\".338 Lapua\"]}",
+   "calSha256": "ca5670244ba0b2bb1967dd7567efbaaeb5fd1a1d4a392314747fa76a06b02efb",
+   "names": [
+    "Seekins Interchangeable Caliber"
+   ],
+   "calV": 39
+  },
+  {
+   "id": "tristarviperg3",
+   "maker": "TriStar",
+   "model": "Viper G3",
+   "chambering": "multi",
+   "category": "Semi-auto shotgun",
+   "family": "NEW-TRISTAR-VIPERG3",
+   "tier": 3,
+   "group": "Shotguns",
+   "chamberings": [
+    "12 GA",
+    "20 GA",
+    "28 GA",
+    ".410"
+   ],
+   "guide": true,
+   "guideId": "tristarviperg3",
+   "guideSha256": "b2b04a4adf73f303e01c3ab46435df9a1e8972dc86ac5ab68da49a421c67f433",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\",\"28 GA\",\".410\"]}",
+   "calSha256": "a44e9ae04da87074f5a24a92e14ea2c10bd2a7778aa8854eb4f086064f3269b7",
+   "names": [
+    "Viper G3 Turkey",
+    "Viper G3 Pro",
+    "Viper G3 Sporting",
+    "Viper G3 Compact"
+   ],
+   "calV": 39
+  },
+  {
+   "id": "retayace",
+   "maker": "Retay",
+   "model": "ACE",
+   "chambering": "multi",
+   "category": "Semi-auto shotgun",
+   "family": "NEW-RETAY-ACE",
+   "tier": 3,
+   "group": "Shotguns",
+   "chamberings": [
+    "12 GA",
+    "20 GA",
+    "28 GA"
+   ],
+   "guide": true,
+   "guideId": "retayace",
+   "guideSha256": "65bc98b40cd57d3ee7a690bf810d90b473c52bc46ddb8081424537e6e89a78da",
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\",\"28 GA\"]}",
+   "calSha256": "23295db2cc1a61925b8ab066032243399c6e13e91a418392454800aa36f38fd4",
+   "names": [
+    "ACE-R",
+    "ACE Paloma",
+    "ACE Sporting",
+    "ACE Upland Ultralight",
+    "Air Control Extreme"
+   ],
+   "calV": 39
+  },
+  {
+   "id": "sigsauerhexium762",
+   "maker": "SIG Sauer",
+   "model": "HEXIUM 7.62",
+   "chambering": ".30 cal",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".30 cal"
+   ],
+   "guide": true,
+   "guideId": "sigsauerhexium762",
+   "guideSha256": "cc7a0a70352a063c92f0ff4603ad5645de2caf648b9754c75242ebb62f58e9f4",
+   "cal": "{\"chs\":[\".30 cal\"]}",
+   "calSha256": "3a2b0fdd1a4e113aabe828c1fe71a577d39ad905e962ff3da626f82a84a9a764",
+   "names": [
+    "HEXIUM 762"
+   ],
+   "calV": 39
+  },
+  {
+   "id": "sigsauertincan",
+   "maker": "SIG Sauer",
+   "model": "TiN CAN",
+   "chambering": ".30 cal",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [
+    ".30 cal"
+   ],
+   "guide": true,
+   "guideId": "sigsauertincan",
+   "guideSha256": "67833732969f746f9b4df0425ef18329dce93beae6a551d78c651c7c0bd99574",
+   "cal": "{\"chs\":[\".30 cal\"]}",
+   "calSha256": "3a2b0fdd1a4e113aabe828c1fe71a577d39ad905e962ff3da626f82a84a9a764",
+   "names": [
+    "TiN CAN .30",
+    "TINCAN"
+   ],
+   "calV": 39
+  },
+  {
+   "id": "rostmartinrm1c",
+   "maker": "Rost Martin",
+   "model": "RM1C",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ROSTMARTIN-RM1C",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "rostmartinrm1c",
+   "guideSha256": "24191853d783a128f57827ac3856ba0f20d9ec2c2f823380a30c4291d1cdcecf",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "Rostmartin"
+   ],
+   "calV": 62
+  },
+  {
+   "id": "rostmartinrm1s",
+   "maker": "Rost Martin",
+   "model": "RM1S",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "NEW-ROSTMARTIN-RM1S",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "rostmartinrm1s",
+   "guideSha256": "583e78a830f202423a25fa972b0f8ddcb42b14be6268906bc05834abe4ad08e5",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "Rostmartin"
+   ],
+   "calV": 62
+  },
+  {
+   "id": "tunacansfat9s",
+   "maker": "Tuna Cans",
+   "model": "FAT9 S",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "tunacansfat9s",
+   "guideSha256": "82ef7b99f0d8faeb403ce728bc68174e41675a7dff4e4d44f1c876e577440eb7",
+   "cal": "{\"rl\":[\"9mm\",\".380 ACP\",\"Subsonic .357\",\".300 BLK\"],\"rc\":{\".300 BLK\":\"Semi-Auto & Bolt-Action Only\"}}",
+   "calSha256": "777365d2b04b912d1b4ccddf8c0b1ec8695f068105cfac6aa96fb0452eeaed9f",
+   "names": [
+    "LIMITED BLACK FAT9 S",
+    "LIMITED FDE FAT9 S"
+   ],
+   "calV": 66
+  },
+  {
+   "id": "tunacansfat9l",
+   "maker": "Tuna Cans",
+   "model": "FAT9 L",
+   "chambering": "multi",
+   "category": "Suppressor",
+   "family": "SUP-SEALED",
+   "tier": 3,
+   "group": "Suppressors",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "tunacansfat9l",
+   "guideSha256": "3f776cdf1349ae9796d7cbc0b3842905e188d5af65dd5c88fe8cba90f13cc237",
+   "cal": "{\"rl\":[\"9mm\",\".380 ACP\",\"Subsonic .357\",\".300 BLK\"],\"rc\":{\".300 BLK\":\"Semi-Auto & Bolt-Action Only\"}}",
+   "calSha256": "777365d2b04b912d1b4ccddf8c0b1ec8695f068105cfac6aa96fb0452eeaed9f",
+   "names": [
+    "LIMITED BLACK FAT9 L",
+    "LIMITED FDE FAT9 L"
+   ],
+   "calV": 66
+  },
+  {
+   "id": "tunacansfishsticksd",
+   "maker": "Tuna Cans",
+   "model": "FishstickSD",
+   "chambering": "5.56",
+   "category": "AR-pattern rifle",
+   "family": "NEW-TUNACANS-FISHSTICKSD",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [
+    "5.56 / .223"
+   ],
+   "guide": true,
+   "guideId": "tunacansfishsticksd",
+   "guideSha256": "c4885326f8abac0cfcdb3c46356f0be6fdce5ecb8d63e0c9a927a343643d224c",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"5.56 / .223\"]}",
+   "calSha256": "0a14a58185a59bf7b8cbb05dfcb3652cbd2be162d67efade3ed87034c295930d",
+   "names": [
+    "FishStickSD",
+    "Fishstick SD",
+    "Tuna Cans AR15 SBR"
+   ],
+   "calV": 69
+  },
+  {
+   "id": "taurusgx2",
+   "maker": "Taurus",
+   "model": "GX2",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "TAURUS-GX2",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "taurusgx2",
+   "guideSha256": "56c7957cde69c7ba3281373001987a5a488b2dc037380cc0f111d6a80f5fe5e6",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "GX2 Black",
+    "GX2 Cyan",
+    "GX2 Dark Purple",
+    "GX2 Grey",
+    "GX2 Light Purple",
+    "GX2 OG",
+    "GX2 Olive Green",
+    "GX2 Tan",
+    "GX2 TORO",
+    "GX2 Stainless",
+    "GX2 10 Round"
+   ],
+   "calV": 72
+  },
+  {
+   "id": "taurusgx2cama",
+   "maker": "Taurus",
+   "model": "GX2 CA/MA",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "TAURUS-GX2",
+   "tier": 2,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "taurusgx2cama",
+   "guideSha256": "9b489f4877a8e807d806aa8a95eb3e20bc60e4e419bd290bfd1738664d2fa5bb",
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "GX2 California Massachusetts",
+    "GX2 CA"
+   ],
+   "calV": 72
   },
   {
    "id": "gewehr88",
@@ -38,6 +3473,14 @@
    "guideSha256": "a12f605914b358f60fbd64e528a4a5109c21e1e6af3e5ea86692042e231c8dbd",
    "cal": "{\"chs\":[\"8x57 J (original .318 bore)\",\"8x57 JS (rebored, marked S)\"]}",
    "calSha256": "585fb9089e90d0af8a24630278fd9e225f9f08e9837caf10924a345e3cd90d37",
+   "names": [
+    "Gew 88",
+    "Gewehr 1888",
+    "Commission Rifle",
+    "Kommissionsgewehr",
+    "Gewher 88",
+    "Gew 88-05"
+   ],
    "calV": 73
   },
   {
@@ -58,6 +3501,12 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "17-22 G3 MOD-CA",
+    "LE17-22",
+    "Glock 17 22 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -78,6 +3527,12 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "17-22 G4-G5 MOD-CA",
+    "LE17-22",
+    "Glock 17 22 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -98,6 +3553,11 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "17-22 G6 MOD-CA",
+    "Glock 17 22 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -118,6 +3578,12 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "19-23 G3 MOD-CA",
+    "LE19-23",
+    "Glock 19 23 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -138,6 +3604,12 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "19-23 G4-G5 MOD-CA",
+    "LE19-23",
+    "Glock 19 23 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -158,6 +3630,11 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "19-23 G6 MOD-CA",
+    "Glock 19 23 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -178,6 +3655,13 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "26-27MOD",
+    "26-27MOD-CA",
+    "LE26-27",
+    "Glock 26 27 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -198,6 +3682,14 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "19XG5MOD",
+    "19X-G45MOD-CA",
+    "19XG5MOD-CA",
+    "Glock 19X conversion",
+    "Glock 45 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -218,6 +3710,12 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "PSA Dagger CA",
+    "DaggerCA",
+    "PSA Dagger 22 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -238,6 +3736,11 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "RXM-MOD-CA",
+    "RXM 22 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -258,6 +3761,10 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "Glock 20 21 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -277,6 +3784,11 @@
    "guideSha256": "e9d8450014c94073040dccf3a8adebfa0f3ed7f0cf60330b7f1bf5d9ebb6abf6",
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "1911SD",
+    "1911 22 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -296,6 +3808,11 @@
    "guideSha256": "8fd54b4b8929c79aab194c186d98cc777f97fcbf7ce4d7e2083ebf7a7b70ae19",
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "1911Target",
+    "1911 22 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -315,6 +3832,11 @@
    "guideSha256": "91a29ca2a4a1f5b150974cf71de1ac780414f299753ab656569aa56c23333d68",
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "1911 Commander 22 conversion",
+    "1911 22 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -335,6 +3857,11 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "940-4",
+    "Springfield XD 22 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -355,6 +3882,11 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "940-4M",
+    "Springfield XDM 22 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -375,6 +3907,11 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "XD45_22",
+    "Springfield XD 45 22 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -395,6 +3932,11 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "XDM45_22M",
+    "Springfield XDM 45 22 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 77
   },
   {
@@ -409,7 +3951,13 @@
    "chamberings": [],
    "guide": true,
    "guideId": "winchester120",
-   "guideSha256": "577bdd59c2ba122f778e0d121a2d2ca4206a0783a49fed3be6c018e43f11fb1e"
+   "guideSha256": "577bdd59c2ba122f778e0d121a2d2ca4206a0783a49fed3be6c018e43f11fb1e",
+   "names": [
+    "Winchester 120",
+    "Winchester Ranger",
+    "Ranger 120",
+    "Winchester 1200"
+   ]
   },
   {
    "id": "advantagearms1911miniconversionkitwthreadedbarrel",
@@ -428,6 +3976,15 @@
    "guideSha256": "665a2196ae1ab4ab8e45fb7bf65b7f2711b17a706887c4c531991e2cac5104d7",
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "1911M-Threaded",
+    "1911 Mini Conversion Kit with Threaded Barrel",
+    "1911 Mini Conversion Kit -CA",
+    "1911M-CA",
+    "1911 Mini 22 conversion",
+    "1911 22 conversion",
+    "Advantage Arms 22"
+   ],
    "calV": 78
   },
   {
@@ -448,6 +4005,14 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "2011TargetWideBody",
+    "2011 STI or Para Wide Body Target Conversion Kit",
+    "2011 conversion",
+    "STI 2011",
+    "Para wide body",
+    "Advantage Arms 22"
+   ],
    "calV": 78
   },
   {
@@ -468,6 +4033,14 @@
    "bestPractices": true,
    "cal": "{\"chs\":[\".22 LR\"]}",
    "calSha256": "72425d29707bc933fb12fd1cdf3788137f7a3bb6b41a0e6d049cc6414e4659cb",
+   "names": [
+    "2011STWideBody",
+    "2011 STI or Para Wide Body Standard Conversion Kit",
+    "2011 conversion",
+    "STI 2011",
+    "Para wide body",
+    "Advantage Arms 22"
+   ],
    "calV": 78
   },
   {
@@ -509,6 +4082,9 @@
    "guideSha256": "649d309d0b9ea99e3dc634441e5565d4761f59dc8df228f4d2b89cad3808f8a4",
    "cal": "{\"chs\":[\".45 ACP\",\"10mm\",\"9mm\"]}",
    "calSha256": "72dcad00b0ea8f08d08f0d5486ca56269e9331bb6bdd3f1a85627b1fae9ed311",
+   "names": [
+    "CQB Elite High Polish Blue"
+   ],
    "calV": 79
   },
   {
@@ -529,6 +4105,9 @@
    "guideSha256": "79294cd93e01b22fe19c93d2a2b35de021911674af72fb26c52bb6d15c197c7f",
    "cal": "{\"chs\":[\".45 ACP\",\"9mm\"]}",
    "calSha256": "c4695fb564f026baed457802b65bb9e2e45281e458544081cbb6d1c710c0365a",
+   "names": [
+    "Supergrade Commander Special Two-Tone"
+   ],
    "calV": 79
   },
   {
@@ -550,6 +4129,9 @@
    "guideSha256": "090639e6210b6f3d23d13ee005e4833315c146d7d9a904d0e55aee2bcacca99e",
    "cal": "{\"chs\":[\".45 ACP\",\"10mm\",\"9mm\"]}",
    "calSha256": "72dcad00b0ea8f08d08f0d5486ca56269e9331bb6bdd3f1a85627b1fae9ed311",
+   "names": [
+    "Tactical Supergrade Mirror Polish Blue Slide Stainless Frame"
+   ],
    "calV": 79
   }
  ],
