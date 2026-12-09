@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 28 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 28,
- "to": 81,
+ "to": 82,
  "rows": [
   {
    "id": "radianmodel1",
@@ -1305,6 +1305,9 @@
    "guideSha256": "2277c09b3812064efd1c0909997b5fe9ebcc0a80269ccad0c68a273ab47c21d8",
    "cal": "{\"chs\":[\"9mm\"]}",
    "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "M9"
+   ],
    "calV": 34
   },
   {
@@ -5050,6 +5053,11 @@
    "guideSha256": "526b845d9491a75afe9670152914acbeb0316d5390378dc674b89d9e90c3be28",
    "cal": "{\"chs\":[\"5.56 / .223\"]}",
    "calSha256": "0a14a58185a59bf7b8cbb05dfcb3652cbd2be162d67efade3ed87034c295930d",
+   "names": [
+    "M4",
+    "M4A1",
+    "M4 Carbine"
+   ],
    "calV": 34
   },
   {
@@ -5184,6 +5192,9 @@
    "guideSha256": "de0fd9294765c12b15b4ce7893b6f965b8a452ab87a52cd413b235d3668669c2",
    "cal": "{\"chs\":[\".308 Win\"]}",
    "calSha256": "0241f85b56730199e92cf7a836098bd9e2edec831193bc588700d9ee8e32d2d1",
+   "names": [
+    "M14"
+   ],
    "calV": 34
   },
   {
@@ -5899,6 +5910,9 @@
    "guideSha256": "e47865028e79d8d111a56b9934886154ff0e871ec1de45dbb2fc3dd3291fd80d",
    "cal": "{\"chs\":[\"12 GA\"]}",
    "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
+   "names": [
+    "M1014"
+   ],
    "calV": 34
   },
   {
@@ -8488,6 +8502,10 @@
    "guideSha256": "f13dbac3082ce7783e194d2359be5a87489fb49e550ad06fbcee4f573b12198f",
    "cal": "{\"chs\":[\"6.8x51\",\".308 Win\"]}",
    "calSha256": "552ce0906313757ff1f5d270d3a0d8d331c9bf87a65c1265e6fea6bc21b22804",
+   "names": [
+    "M7",
+    "XM7"
+   ],
    "calV": 34
   },
   {
@@ -8526,6 +8544,11 @@
    "guideSha256": "6b08f47cf679eab54adbda4a6bc2b422908b34824a9d786dcd4dbd58d8c5a900",
    "cal": "{\"chs\":[\"5.56 / .223\"]}",
    "calSha256": "0a14a58185a59bf7b8cbb05dfcb3652cbd2be162d67efade3ed87034c295930d",
+   "names": [
+    "M16",
+    "M16A2",
+    "M16A4"
+   ],
    "calV": 34
   },
   {
@@ -8893,6 +8916,9 @@
    "guideSha256": "493bfde12c098db31395006c22eedf0bf7a79e11ab10cc9a4d76508374cc29e3",
    "cal": "{\"chs\":[\"5.56 / .223\"]}",
    "calSha256": "0a14a58185a59bf7b8cbb05dfcb3652cbd2be162d67efade3ed87034c295930d",
+   "names": [
+    "Mk 16"
+   ],
    "calV": 34
   },
   {
@@ -8912,6 +8938,9 @@
    "guideSha256": "630f1e1453e295a9a0a58014fabc2a7c32933dc286fa8e983e24b5570b459bac",
    "cal": "{\"chs\":[\".308 Win\"]}",
    "calSha256": "0241f85b56730199e92cf7a836098bd9e2edec831193bc588700d9ee8e32d2d1",
+   "names": [
+    "Mk 17"
+   ],
    "calV": 34
   },
   {
@@ -9984,6 +10013,9 @@
    "guideSha256": "2d2b0985992e013784b1238aa3c51e0a123a74598e946ad2e42eeb67016f5c47",
    "cal": "{\"chs\":[\"12 GA\"]}",
    "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
+   "names": [
+    "M590A1"
+   ],
    "calV": 34
   },
   {
@@ -12741,6 +12773,9 @@
    "guideSha256": "2fb94fe3d0a32e0fcbddf888b02ac3fa7e6d79017451fcc22eb4e2a0a0a9b443",
    "cal": "{\"chs\":[\".308 Win\"]}",
    "calSha256": "0241f85b56730199e92cf7a836098bd9e2edec831193bc588700d9ee8e32d2d1",
+   "names": [
+    "M110"
+   ],
    "calV": 34
   },
   {
