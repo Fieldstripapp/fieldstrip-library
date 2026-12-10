@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 15 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 15,
- "to": 82,
+ "to": 83,
  "rows": [
   {
    "id": "radianmodel1",
@@ -657,6 +657,10 @@
    "guideSha256": "174ef45eb489c6320cfadfc3563e802b21740d99269a4348e42d6af39c52e2eb",
    "cal": "{\"chs\":[\"5.56 / .223\"]}",
    "calSha256": "0a14a58185a59bf7b8cbb05dfcb3652cbd2be162d67efade3ed87034c295930d",
+   "names": [
+    "M27",
+    "M27 IAR"
+   ],
    "calV": 34
   },
   {
@@ -1576,6 +1580,10 @@
    "guideSha256": "60269d33218478315c33be40a2db567b35fc623a6a8fed2a07c2a51113613e35",
    "cal": "{\"chs\":[\".308 Win\",\".30-06\",\"6.5 Creedmoor\"]}",
    "calSha256": "834547558c3cc6af3414f9b49a707e97c60a5b9b5948615994c7af00b240b859",
+   "names": [
+    "M24",
+    "M40"
+   ],
    "calV": 34
   },
   {
@@ -3965,6 +3973,9 @@
    "guideSha256": "1a62249541f4ded586987765179f9b634472d9becf78c1c225ec3e661d706446",
    "cal": "{\"chs\":[\"9mm\"]}",
    "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "Mk 25"
+   ],
    "calV": 34
   },
   {
