@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 28 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 28,
- "to": 84,
+ "to": 85,
  "rows": [
   {
    "id": "radianmodel1",
@@ -5838,77 +5838,82 @@
    "id": "mossberg590shockwave",
    "maker": "Mossberg",
    "model": "590 Shockwave",
-   "chambering": "12 GA",
+   "chambering": "12 GA/20 GA/.410",
    "category": "Pump shotgun",
    "family": "PUMP-590",
    "tier": 2,
    "group": "Shotguns",
    "chamberings": [
-    "12 GA"
+    "12 GA",
+    "20 GA",
+    ".410"
    ],
    "guide": true,
    "guideId": "mossberg590shockwave",
    "guideSha256": "2a46a2b596d36bd00480c1eee9e7b915e941c307b66455aed1a69621fb4dcf52",
-   "cal": "{\"chs\":[\"12 GA\"]}",
-   "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
-   "calV": 34
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\",\".410\"]}",
+   "calSha256": "8ffa741dc81da438217bb9e1bfff77d7cb02adca555b430f3ce20021d4aa23b7",
+   "calV": 85
   },
   {
    "id": "winchestersxp",
    "maker": "Winchester",
    "model": "SXP",
-   "chambering": "12 GA",
+   "chambering": "12 GA/20 GA",
    "category": "Pump shotgun",
    "family": "PUMP-SXP",
    "tier": 2,
    "group": "Shotguns",
    "chamberings": [
-    "12 GA"
+    "12 GA",
+    "20 GA"
    ],
    "guide": true,
    "guideId": "winchestersxp",
    "guideSha256": "cb5b46863a883988651112cba0faf273d75921f1cfe07afff340bf6c15747566",
-   "cal": "{\"chs\":[\"12 GA\"]}",
-   "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
-   "calV": 34
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
+   "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "calV": 85
   },
   {
    "id": "benellinova",
    "maker": "Benelli",
    "model": "Nova",
-   "chambering": "12 GA",
+   "chambering": "12 GA/20 GA",
    "category": "Pump shotgun",
    "family": "PUMP-NOVA",
    "tier": 2,
    "group": "Shotguns",
    "chamberings": [
-    "12 GA"
+    "12 GA",
+    "20 GA"
    ],
    "guide": true,
    "guideId": "benellinova",
    "guideSha256": "8aa645af2b93ec679e2999855abe22ff6e8f677b916d7a983a3d12da345fc777",
-   "cal": "{\"chs\":[\"12 GA\"]}",
-   "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
-   "calV": 34
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
+   "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "calV": 85
   },
   {
    "id": "stevens320",
    "maker": "Stevens",
    "model": "320",
-   "chambering": "12 GA",
+   "chambering": "12 GA/20 GA",
    "category": "Pump shotgun",
    "family": "PUMP-320",
    "tier": 2,
    "group": "Shotguns",
    "chamberings": [
-    "12 GA"
+    "12 GA",
+    "20 GA"
    ],
    "guide": true,
    "guideId": "stevens320",
    "guideSha256": "7424dadbfa3e770948bdbb4b4c40215cb91342cd77f0653d95b85030c7be62a1",
-   "cal": "{\"chs\":[\"12 GA\"]}",
-   "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
-   "calV": 34
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
+   "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "calV": 85
   },
   {
    "id": "benellim4",
@@ -6228,42 +6233,46 @@
    "id": "remington1100",
    "maker": "Remington",
    "model": "1100",
-   "chambering": "12 GA",
+   "chambering": "12 GA/20 GA/28 GA/.410",
    "category": "Semi-auto shotgun",
    "family": "SEMI-GAS-1100",
    "tier": 2,
    "group": "Shotguns",
    "chamberings": [
-    "12 GA"
+    "12 GA",
+    "20 GA",
+    "28 GA",
+    ".410"
    ],
    "guide": true,
    "guideId": "remington1100",
    "guideSha256": "f77c97b0821c18894fad1c140f0d2a0906977aa7979809ad89f0f32b4c877d31",
-   "cal": "{\"chs\":[\"12 GA\"]}",
-   "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
-   "calV": 34
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\",\"28 GA\",\".410\"]}",
+   "calSha256": "a44e9ae04da87074f5a24a92e14ea2c10bd2a7778aa8854eb4f086064f3269b7",
+   "calV": 85
   },
   {
    "id": "winchestersx4",
    "maker": "Winchester",
    "model": "SX4",
-   "chambering": "12 GA",
+   "chambering": "12 GA/20 GA",
    "category": "Semi-auto shotgun",
    "family": "SEMI-GAS-SX",
    "tier": 2,
    "group": "Shotguns",
    "chamberings": [
-    "12 GA"
+    "12 GA",
+    "20 GA"
    ],
    "guide": true,
    "guideId": "winchestersx4",
    "guideSha256": "eb1a108a497c320aaafac52604c5ebd64c86f8bc3d315c28dbac519e3d34816f",
-   "cal": "{\"chs\":[\"12 GA\"]}",
-   "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
+   "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
    "names": [
     "Super X4"
    ],
-   "calV": 34
+   "calV": 85
   },
   {
    "id": "stoegerm3000",
@@ -9357,39 +9366,41 @@
    "id": "weatherbyelement",
    "maker": "Weatherby",
    "model": "Element",
-   "chambering": "12 GA",
+   "chambering": "12 GA/20 GA",
    "category": "Semi-auto shotgun",
    "family": "SEMI-INERTIA",
    "tier": 3,
    "group": "Shotguns",
    "chamberings": [
-    "12 GA"
+    "12 GA",
+    "20 GA"
    ],
    "guide": true,
    "guideId": "weatherbyelement",
    "guideSha256": "5d23c47ca58622d26ea18943afe57569844c5c204ac4a81acc5937f4c80c3e0a",
-   "cal": "{\"chs\":[\"12 GA\"]}",
-   "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
-   "calV": 34
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
+   "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "calV": 85
   },
   {
    "id": "weatherbypa08",
    "maker": "Weatherby",
    "model": "PA-08",
-   "chambering": "12 GA",
+   "chambering": "12 GA/20 GA",
    "category": "Pump-action shotgun",
    "family": "PUMP-590",
    "tier": 3,
    "group": "Shotguns",
    "chamberings": [
-    "12 GA"
+    "12 GA",
+    "20 GA"
    ],
    "guide": true,
    "guideId": "weatherbypa08",
    "guideSha256": "343fba348a296850198c8f15732974310214fbb5a0fcb9061cd0bad10665f496",
-   "cal": "{\"chs\":[\"12 GA\"]}",
-   "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
-   "calV": 34
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
+   "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "calV": 85
   },
   {
    "id": "weatherbysa08",
@@ -10214,20 +10225,21 @@
    "id": "remington1187",
    "maker": "Remington",
    "model": "11-87",
-   "chambering": "12 GA",
+   "chambering": "12 GA/20 GA",
    "category": "Semi-auto shotgun",
    "family": "SEMI-GAS-1100",
    "tier": 3,
    "group": "Shotguns",
    "chamberings": [
-    "12 GA"
+    "12 GA",
+    "20 GA"
    ],
    "guide": true,
    "guideId": "remington1187",
    "guideSha256": "b2744b776fa4c3a4d40cb0b2d196c0e588416d798d1e55d7f309a7709d61d12a",
-   "cal": "{\"chs\":[\"12 GA\"]}",
-   "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
-   "calV": 34
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
+   "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "calV": 85
   },
   {
    "id": "remingtonv3",
@@ -10442,20 +10454,22 @@
    "id": "henrysingleshot",
    "maker": "Henry",
    "model": "Single Shot",
-   "chambering": "12 GA",
+   "chambering": "12 GA/20 GA/.410",
    "category": "Break-action shotgun",
    "family": "BREAK-SS",
    "tier": 3,
    "group": "Shotguns",
    "chamberings": [
-    "12 GA"
+    "12 GA",
+    "20 GA",
+    ".410"
    ],
    "guide": true,
    "guideId": "henrysingleshot",
    "guideSha256": "7e47daf65887ab371ea1f5767f394c8e965362215996275e9db15cc9ce9841b9",
-   "cal": "{\"chs\":[\"12 GA\"]}",
-   "calSha256": "3b3f3bc4692b2825de5aba972af10e9d5fbe667bde053b7b67ebf2747fd901c2",
-   "calV": 34
+   "cal": "{\"chs\":[\"12 GA\",\"20 GA\",\".410\"]}",
+   "calSha256": "8ffa741dc81da438217bb9e1bfff77d7cb02adca555b430f3ce20021d4aa23b7",
+   "calV": 85
   },
   {
    "id": "mossberggoldreserve",

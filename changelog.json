@@ -2,6 +2,33 @@
  "_doc": "One entry per published index version, newest first. `added` is the row ids whose guide first appeared at that version, so a client holding version N can ask for everything since N without a redesign.",
  "versions": [
   {
+   "version": 85,
+   "publishedAt": "2026-12-20",
+   "appCommit": "fae78ad3c71b1d279710d8d1df47470f0005b10d",
+   "counts": {
+    "catalogRows": 1352,
+    "guides": 1319,
+    "plates": 0
+   },
+   "added": [],
+   "changed": [],
+   "removed": [],
+   "platesAdded": [],
+   "rowsChanged": [
+    "mossberg590shockwave",
+    "winchestersxp",
+    "benellinova",
+    "stevens320",
+    "remington1100",
+    "winchestersx4",
+    "weatherbyelement",
+    "weatherbypa08",
+    "remington1187",
+    "henrysingleshot"
+   ],
+   "rowsRemoved": []
+  },
+  {
    "version": 84,
    "publishedAt": "2026-12-20",
    "appCommit": "8a78bb91436362354ac582710e10198490257432",
