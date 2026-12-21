@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 46 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 46,
- "to": 85,
+ "to": 86,
  "rows": [
   {
    "id": "centurionarmsc4",
@@ -772,6 +772,12 @@
    "guideSha256": "2a46a2b596d36bd00480c1eee9e7b915e941c307b66455aed1a69621fb4dcf52",
    "cal": "{\"chs\":[\"12 GA\",\"20 GA\",\".410\"]}",
    "calSha256": "8ffa741dc81da438217bb9e1bfff77d7cb02adca555b430f3ce20021d4aa23b7",
+   "names": [
+    "590 Shockwave 20ga",
+    "590 Shockwave 20 gauge",
+    "590 Shockwave 410ga",
+    "590 Shockwave 410 gauge"
+   ],
    "calV": 85
   },
   {
@@ -792,6 +798,10 @@
    "guideSha256": "cb5b46863a883988651112cba0faf273d75921f1cfe07afff340bf6c15747566",
    "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
    "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "names": [
+    "SXP 20ga",
+    "SXP 20 gauge"
+   ],
    "calV": 85
   },
   {
@@ -812,6 +822,10 @@
    "guideSha256": "8aa645af2b93ec679e2999855abe22ff6e8f677b916d7a983a3d12da345fc777",
    "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
    "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "names": [
+    "Nova 20ga",
+    "Nova 20 gauge"
+   ],
    "calV": 85
   },
   {
@@ -832,6 +846,10 @@
    "guideSha256": "7424dadbfa3e770948bdbb4b4c40215cb91342cd77f0653d95b85030c7be62a1",
    "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
    "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "names": [
+    "320 20ga",
+    "320 20 gauge"
+   ],
    "calV": 85
   },
   {
@@ -876,6 +894,14 @@
    "guideSha256": "f77c97b0821c18894fad1c140f0d2a0906977aa7979809ad89f0f32b4c877d31",
    "cal": "{\"chs\":[\"12 GA\",\"20 GA\",\"28 GA\",\".410\"]}",
    "calSha256": "a44e9ae04da87074f5a24a92e14ea2c10bd2a7778aa8854eb4f086064f3269b7",
+   "names": [
+    "1100 20ga",
+    "1100 20 gauge",
+    "1100 28ga",
+    "1100 28 gauge",
+    "1100 410ga",
+    "1100 410 gauge"
+   ],
    "calV": 85
   },
   {
@@ -897,7 +923,9 @@
    "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
    "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
    "names": [
-    "Super X4"
+    "Super X4",
+    "SX4 20ga",
+    "SX4 20 gauge"
    ],
    "calV": 85
   },
@@ -1248,6 +1276,10 @@
    "guideSha256": "5d23c47ca58622d26ea18943afe57569844c5c204ac4a81acc5937f4c80c3e0a",
    "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
    "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "names": [
+    "Element 20ga",
+    "Element 20 gauge"
+   ],
    "calV": 85
   },
   {
@@ -1268,6 +1300,10 @@
    "guideSha256": "343fba348a296850198c8f15732974310214fbb5a0fcb9061cd0bad10665f496",
    "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
    "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "names": [
+    "PA-08 20ga",
+    "PA-08 20 gauge"
+   ],
    "calV": 85
   },
   {
@@ -1380,6 +1416,10 @@
    "guideSha256": "b2744b776fa4c3a4d40cb0b2d196c0e588416d798d1e55d7f309a7709d61d12a",
    "cal": "{\"chs\":[\"12 GA\",\"20 GA\"]}",
    "calSha256": "06d8b1023793ced7d2e40dadbb66a3ff8cdd71acc184c7e7245a5acff5226894",
+   "names": [
+    "11-87 20ga",
+    "11-87 20 gauge"
+   ],
    "calV": 85
   },
   {
@@ -1401,6 +1441,12 @@
    "guideSha256": "7e47daf65887ab371ea1f5767f394c8e965362215996275e9db15cc9ce9841b9",
    "cal": "{\"chs\":[\"12 GA\",\"20 GA\",\".410\"]}",
    "calSha256": "8ffa741dc81da438217bb9e1bfff77d7cb02adca555b430f3ce20021d4aa23b7",
+   "names": [
+    "Single Shot 20ga",
+    "Single Shot 20 gauge",
+    "Single Shot 410ga",
+    "Single Shot 410 gauge"
+   ],
    "calV": 85
   },
   {
