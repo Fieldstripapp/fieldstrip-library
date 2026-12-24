@@ -1,7 +1,7 @@
 {
  "_doc": "Everything a client holding version 38 has not got. Rows are whole index records: merge by id, replacing any row already held.",
  "from": 38,
- "to": 86,
+ "to": 87,
  "rows": [
   {
    "id": "centurionarmsc4",
@@ -658,6 +658,31 @@
     "M4",
     "M4A1",
     "M4 Carbine"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "palmettostatearmorypsakgf3",
+   "maker": "Palmetto State Armory",
+   "model": "PSAK GF3",
+   "chambering": "7.62x39",
+   "category": "AK-pattern rifle",
+   "family": "AK",
+   "tier": 2,
+   "group": "Rifles",
+   "chamberings": [
+    "7.62x39"
+   ],
+   "guide": true,
+   "guideId": "palmettostatearmorypsakgf3",
+   "guideSha256": "5e4af1eda40a2e4d9ff156913f72fc56154b9475965d6849be7a10c22ee5cb32",
+   "cal": "{\"chs\":[\"7.62x39\"]}",
+   "calSha256": "dd8c2caf20869ddb5cdbffa6dc723c475fe9e60c0706b3b49878d54897ab1e96",
+   "names": [
+    "PSA AK47 Spiker",
+    "PSA Spiker",
+    "AK47 Spiker",
+    "Spiker AK"
    ],
    "calV": 34
   },
@@ -1820,6 +1845,30 @@
    "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
    "names": [
     "G49"
+   ],
+   "calV": 34
+  },
+  {
+   "id": "psadaggermicro",
+   "maker": "PSA",
+   "model": "Dagger Micro",
+   "chambering": "9mm",
+   "category": "Semi-auto pistol",
+   "family": "GLOCK",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [
+    "9mm"
+   ],
+   "guide": true,
+   "guideId": "psadaggermicro",
+   "guideSha256": "59ada8a0ba3bbda2d089f111761658853774d712a498de51a3684f36653f706d",
+   "bestPractices": true,
+   "cal": "{\"chs\":[\"9mm\"]}",
+   "calSha256": "58127f53f2eb9a22564813eafbd4d65d7cf8a8a8949ba59c4bec5f11d5929cbd",
+   "names": [
+    "Palmetto State Armory Dagger Micro",
+    "Palmetto Dagger Micro"
    ],
    "calV": 34
   },
@@ -5802,6 +5851,83 @@
     "G43X MOS"
    ],
    "calV": 81
+  },
+  {
+   "id": "palmettostatearmoryak556",
+   "maker": "Palmetto State Armory",
+   "model": "AK 556",
+   "chambering": "—",
+   "category": "Semi-auto rifle",
+   "family": "NEW-PALMETTOST-AK556",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "palmettostatearmoryak556",
+   "guideSha256": "4b9b7f3893e0cdde15157483aba0b0e04c1349f6827128ad915dbfed05a27c6d",
+   "names": [
+    "PSA AK 556"
+   ]
+  },
+  {
+   "id": "palmettostatearmoryolcan",
+   "maker": "Palmetto State Armory",
+   "model": "Olcan",
+   "chambering": "—",
+   "category": "Semi-auto rifle",
+   "family": "NEW-PALMETTOST-OLCAN",
+   "tier": 3,
+   "group": "Rifles",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "palmettostatearmoryolcan",
+   "guideSha256": "205d6bfee0f7c5c8172344d6462c65ee7aaa017eeb1cb6941a3c4b42c9cf47f6",
+   "names": [
+    "PSA Olcan",
+    "PSA JAKL Olcan",
+    "JAKL Olcan"
+   ]
+  },
+  {
+   "id": "palmettostatearmoryrock57compact",
+   "maker": "Palmetto State Armory",
+   "model": "Rock 5.7 Compact",
+   "chambering": "—",
+   "category": "Semi-auto pistol",
+   "family": "NEW-PALMETTOST-ROCK57COMPACT",
+   "tier": 3,
+   "group": "Pistols",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "palmettostatearmoryrock57compact",
+   "guideSha256": "d1c234fa3fea3df0922607fd30d2397a9de965a2d4395310696695cfbcff8dd5",
+   "names": [
+    "PSA Rock 5.7 Compact",
+    "5.7 Rock Compact",
+    "PSA 5.7 Rock Compact",
+    "PSA Rock Compact",
+    "Rock Compact"
+   ]
+  },
+  {
+   "id": "palmettostatearmory570",
+   "maker": "Palmetto State Armory",
+   "model": "570",
+   "chambering": "—",
+   "category": "Pump shotgun",
+   "family": "NEW-PALMETTOST-570",
+   "tier": 3,
+   "group": "Shotguns",
+   "chamberings": [],
+   "guide": true,
+   "guideId": "palmettostatearmory570",
+   "guideSha256": "b0d6bf3e89b17d53b2a6d5d7acaf0f44f71346fefa9c61e00598d76167e9a491",
+   "names": [
+    "PSA 570",
+    "PSA 570 Shotgun",
+    "Palmetto 570",
+    "570 Shotgun"
+   ]
   }
  ],
  "removed": []
